@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-Vtzi0lzFGQMZKIhL2XwfIEaeAyHRWEvjnXuuxgXyhBI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-LmR/VsvgA73l8HjluKOqUurhHKrHn2sXNtkeG1EaL40='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -133,8 +133,10 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <div class="ph"><h2 id="tT"></h2><button data-x>Hecho</button></div>
 <div class="kg" id="kgT"></div>
 <div class="ac"><button id="aImp">Importar audio</button><button id="aUndo">Deshacer</button><button id="aNorm">Subir volumen (normalizar)</button><button id="aClr" class="dz">Borrar pista</button></div>
-<h3>Doblar en estéreo hacia…</h3><div class="ac" id="dbl"></div>
-<p class="st">Crea una segunda toma «falsa» con un pequeño retraso y variaciones de tiempo, como si la hubieras tocado dos veces. Abre esta pista a la izquierda y la copia a la derecha: una guitarra suena ancha, en estéreo.</p>
+<h3>Doblar en estéreo hacia…</h3>
+<div class="row"><label for="dDel">Retraso de la copia</label><input type="range" id="dDel" min="0" max="40" step="1" aria-label="Retraso de la copia en milisegundos"><span class="mono" id="dDelV" style="width:64px;text-align:right">0 ms</span></div>
+<div class="ac" id="dbl"></div>
+<p class="st" id="dDelT"></p>
 <h3>Copiar esta pista en…</h3><div class="ac" id="cpy"></div>
 <h3>Fusionar esta pista en…</h3><div class="ac" id="mrg"></div>
 <p class="st">Fusionar mezcla las dos pistas con sus efectos en la pista de destino y deja esta libre para seguir grabando.</p>
@@ -203,12 +205,12 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Dos pistas a la vez:</b> con una interfaz estéreo, activa la opción en Ajustes. La entrada izquierda va a la pista armada y la derecha a la de al lado.</p>
 <p><b>Canal:</b> toca el número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (oscurece como una cinta gastada) y ECO (envío al eco con muelle). También: importar audio, deshacer, borrar y fusionar.</p>
 <p><b>Master:</b> VARI (varispeed), tiempo, repeticiones y nivel del eco, muelle y retorno.</p>
-<p><b>Doblar en estéreo:</b> en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una segunda toma artificial (retraso y pequeñas variaciones de tiempo) y abre las dos a izquierda y derecha. «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.</p>
+<p><b>Doblar en estéreo:</b> en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una copia que va exactamente a tiempo pero con la fase cambiada, y abre las dos a izquierda y derecha. Si quieres que suene más a «tocado dos veces», sube «Retraso de la copia» (0–40 ms). «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.</p>
 <p><b>Mandos:</b> arrastra arriba o abajo. Doble toque devuelve el valor inicial.</p>
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.7 (9 dic 2026).</p>
+<p><b>Versión:</b> 1.8 (9 dic 2026).</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
 </div></div>
 <div class="tst" id="tst" role="status"></div>
@@ -220,7 +222,7 @@ const $=s=>document.querySelector(s),N=4,COLS=['#ff6a2b','#3b6cff','#10a89c','#d
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false};
 const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7};
 const T=[...Array(N)].map((_,i)=>({i,data:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
-let ST={lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
+let ST={lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 const saveST=()=>{try{localStorage.setItem('c4st',JSON.stringify(ST))}catch(e){}};
 let S=null,ctx=null,M=null,playing=false,rec=false,pos=0,pos0=0,t0=0,nextBeat=0,armed=0;
 let inG=null,autoPk=0,recPos=0,recEnd=Infinity,rp=null,chunks=[],mic=null,micSrc=null,cap=null,inAn=null,monG=null,flushRes=null,dl=null,wl=null;
@@ -487,7 +489,7 @@ function openTrack(i){sel=i;const c=COLS[i],P=()=>S.t[i];$('#tT').innerHTML='<i 
   .forEach(o=>kg.appendChild(knob({...o,get:()=>P()[o.k],set:set(o.k),color:c},skp)));
   const mk=(id,fn)=>{const box=$(id);box.innerHTML='';T.forEach((t,j)=>{if(j===i)return;const b=document.createElement('button');b.textContent='Pista '+(j+1);b.disabled=!T[i].len;
     b.onclick=()=>{if(T[j].len&&b.dataset.c!=='1'){b.dataset.c='1';b.textContent='¿Sustituir '+(j+1)+'?';b.classList.add('dz');setTimeout(()=>{b.dataset.c='';b.textContent='Pista '+(j+1);b.classList.remove('dz')},3000);return}fn(i,j)};box.appendChild(b)})};
-  mk('#dbl',(a,b)=>copyTrack(a,b,true));mk('#cpy',(a,b)=>copyTrack(a,b,false));
+  mk('#dbl',(a,b)=>copyTrack(a,b,true));mk('#cpy',(a,b)=>copyTrack(a,b,false));paintDbl();
   $('#aUndo').disabled=!T[i].prev;const mg=$('#mrg');mg.innerHTML='';
   T.forEach((t,j)=>{if(j===i)return;const b=document.createElement('button');b.textContent='Pista '+(j+1);b.disabled=!T[i].len;b.onclick=()=>merge(i,j);mg.appendChild(b)});
   openSh('#shT')}
@@ -514,16 +516,25 @@ async function render(sel,o){
   sel.forEach(i=>{const t=T[i];if(!t.len)return;const n=chain(oc,mg,b&&b.in);setN(n,S.t[i],o.all?true:audible(i));if(o.center)n.pn.pan.value=0;if(!b)n.snd.gain.value=0;
     const bf=oc.createBuffer(1,t.len,t.sr);bf.getChannelData(0).set(t.data.subarray(0,t.len));const s=oc.createBufferSource();s.buffer=bf;s.playbackRate.value=vs;s.connect(n.in);s.start(0)});
   return oc.startRendering()}
-function adt(src,sr){ // doble artificial: retraso base 22 ms + deriva lenta y aleatoria (±5 ms), sin desfase acumulado
-  const n=src.length,o=new Float32Array(n),base=.022*sr,dep=.005*sr;let ph1=Math.random()*6.28,ph2=Math.random()*6.28,w=0,wt=0;
-  for(let i=0;i<n;i++){if(i%2048===0)wt=Math.random()*2-1;w+=(wt-w)*.0004;
-    const d=base+dep*(.55*Math.sin(ph1)+.25*Math.sin(ph2)+.35*w);ph1+=2*Math.PI*.17/sr;ph2+=2*Math.PI*.53/sr;
-    const x=i-d,j=Math.floor(x),f=x-j;o[i]=j<0?0:(src[j]*(1-f)+(j+1<n?src[j+1]:0)*f)}
+function paintDbl(){$('#dDel').value=ST.dbl;$('#dDelV').textContent=ST.dbl+' ms';
+  $('#dDelT').textContent=ST.dbl>0?'Copia con '+ST.dbl+' ms de retraso y pequeñas variaciones de tiempo, como si lo hubieras tocado dos veces. Más ancho, pero se nota el retraso en los golpes.':'Sin retraso: la copia va exactamente a tiempo; solo se cambia su fase para que el oído la note distinta. Esta pista va a la izquierda y la copia a la derecha.'}
+$('#dDel').oninput=e=>{ST.dbl=+e.target.value;saveST();paintDbl()};
+function adt(src,sr,ms){
+  const n=src.length,o=new Float32Array(n);
+  if(ms>0){ // copia retrasada: retraso base + deriva lenta y aleatoria (como tocarlo dos veces), sin desfase acumulado
+    const base=ms/1000*sr,dep=Math.min(ms,5)/1000*sr;let ph1=Math.random()*6.28,ph2=Math.random()*6.28,w=0,wt=0;
+    for(let i=0;i<n;i++){if(i%2048===0)wt=Math.random()*2-1;w+=(wt-w)*.0004;
+      const d=base+dep*(.55*Math.sin(ph1)+.25*Math.sin(ph2)+.35*w);ph1+=2*Math.PI*.17/sr;ph2+=2*Math.PI*.53/sr;
+      const x=i-d,j=Math.floor(x),f=x-j;o[i]=j<0?0:(src[j]*(1-f)+(j+1<n?src[j+1]:0)*f)}
+    return o}
+  // sin retraso: solo cambia la fase (cadena de filtros paso-todo de primer orden), el ataque no se mueve
+  o.set(src);const fs=[900,2600]; // graves en fase (compatible con mono), medios y agudos abiertos
+  for(const fc of fs){const t=Math.tan(Math.PI*fc/sr),a=(t-1)/(t+1);let x1=0,y1=0;for(let i=0;i<n;i++){const x=o[i],y=a*x+x1-a*y1;x1=x;y1=y;o[i]=y}}
   return o}
 async function copyTrack(a,b,dbl){
   if(playing)await stop();const ta=T[a],tb=T[b];if(!ta.len)return;closeSh();
   tb.prev=tb.len?{d:tb.data.slice(0,tb.len),sr:tb.sr}:{d:null,sr:tb.sr};
-  const d=ta.data.slice(0,ta.len);tb.data=dbl?adt(d,ta.sr):d;tb.len=tb.data.length;tb.sr=ta.sr;tb.buf=tb.pk=null;
+  const d=ta.data.slice(0,ta.len);tb.data=dbl?adt(d,ta.sr,ST.dbl):d;tb.len=tb.data.length;tb.sr=ta.sr;tb.buf=tb.pk=null;
   S.t[b]={...S.t[a],mute:false,solo:false};
   if(dbl){const p=Math.max(.75,Math.abs(S.t[a].pan));S.t[a].pan=-p;S.t[b].pan=p;S.t[b].hi=Math.max(-12,S.t[a].hi-1.5);S.t[b].lo=Math.min(12,S.t[a].lo+1)}
   apply();saveAud(b);refreshAll();
