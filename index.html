@@ -43,7 +43,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 #bSess span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #bNew{color:var(--rec);border-color:var(--rec)}
 </style>
-<header class="band"><img src="icon-192.png?v=16" alt="" width="44" height="44" style="border-radius:11px;flex:none"><h1>4koZinta</h1><button id="bHelp" aria-label="Ayuda">?</button><button id="bSet">Ajustes</button><button id="bExp">Exportar</button></header>
+<header class="band"><h1>4koZinta</h1><button id="bHelp" aria-label="Ayuda">?</button><button id="bSet">Ajustes</button><button id="bExp">Exportar</button></header>
 <div class="band sb" style="padding-top:0"><button id="bSess" aria-label="Sesiones"><span id="sName">Sesión</span><span aria-hidden="true">▾</span></button><button id="bNew">+ Nueva idea</button></div>
 
 <style>
@@ -68,9 +68,9 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 .msg{min-height:22px;font-size:14px;color:var(--mute);margin-top:6px}
 </style>
 <div class="band"><div class="tr">
-<button class="big" id="bZero" aria-label="Volver al inicio">⏮</button>
-<button class="big" id="bPlay" aria-label="Reproducir">▶</button>
-<button class="big" id="bStop" aria-label="Parar">■</button>
+<button class="big" id="bZero" aria-label="Volver al inicio">⏮︎</button>
+<button class="big" id="bPlay" aria-label="Reproducir">▶︎</button>
+<button class="big" id="bStop" aria-label="Parar">■︎</button>
 <button class="big" id="bRec" aria-label="Grabar">●</button>
 <span class="ctr mono" id="ctr">00:00.0</span>
 </div>
@@ -100,7 +100,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 .bt button{min-height:42px;font:700 14px "JetBrains Mono",monospace;padding:0}.bt .w{grid-column:span 2}
 .bt .r.on{background:var(--rec);border-color:var(--rec);color:#fff}.bt .s.on{background:#d9a400;border-color:#d9a400;color:#18181c}
 .ms .vi{font:600 12px "JetBrains Mono",monospace;color:var(--mute);text-align:center}
-@media(max-width:600px){.mix{grid-template-columns:repeat(4,minmax(0,1fr))}.ms{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}.ms .fm{height:110px;width:auto}.ms .nm{width:auto}.knob{width:40px;height:40px}.ctr{font-size:21px;padding:0}.tr{gap:6px}.tr .big{width:50px}#bRec{width:58px}.r2 button{padding:0 8px}#bMet{font-size:13px}h1{font-size:26px}header button{padding:0 9px}}
+@media(max-width:600px){.mix{grid-template-columns:repeat(4,minmax(0,1fr))}.ms{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}.ms .fm{height:110px;width:auto}.ms .nm{width:auto}.knob{width:40px;height:40px}.ctr{font-size:21px;padding:0}.tr{gap:6px}.tr .big{width:50px}#bRec{width:58px}.r2{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.r2 button{padding:0 6px}#bLoop,#bClick{grid-column:span 2}#bMet,#bPre{grid-column:span 3}#bMet{font-size:13px}h1{font-size:26px}header button{padding:0 9px}}
 </style>
 <div class="band mix" id="mix"></div>
 
@@ -214,7 +214,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.9 (9 dic 2026).</p>
+<p><b>Versión:</b> 1.10 (9 dic 2026).</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
 </div></div>
 <div class="tst" id="tst" role="status"></div>
