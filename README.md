@@ -1,5 +1,7 @@
 # 4koZinta
 
+![4koZinta](logo.png)
+
 Grabadora de 4 pistas para el móvil, pensada para capturar ideas musicales al momento. Funciona en el navegador y se instala en la pantalla de inicio como una app. No necesita cuenta ni conexión.
 
 ## Instalar en el iPhone
