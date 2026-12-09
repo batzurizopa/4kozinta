@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-sMbe7Fdy+HTwBGeLEwWW5ToU5n4dlXztbf2XXlMhlQc='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-K87YsjlM4Iw92yOD1SL0TtsihKGgSx69egnFx2bM4zA='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -61,6 +61,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 .bpm{width:64px;height:44px;font:700 16px "JetBrains Mono",monospace;text-align:center;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
 .r2{margin-top:8px;gap:6px}.r2 button{padding:0 10px}.r2 .bpm{width:58px}
 .inm{display:flex;align-items:center;gap:8px;margin-top:8px;font:600 13px "JetBrains Mono",monospace;color:var(--mute)}
+#bMic{font:700 13px "JetBrains Mono",monospace;padding:0 10px;min-width:84px}#bMic.on{background:var(--rec);border-color:var(--rec);color:#fff}
 .inm .bar{flex:1;height:8px;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden;position:relative}
 .inm .bar b{position:absolute;left:0;top:0;bottom:0;width:0;background:#2fae58}.inm .bar b.hot{background:var(--rec)}
 .msg{min-height:22px;font-size:14px;color:var(--mute);margin-top:6px}
@@ -74,7 +75,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 </div>
 <div class="tr r2"><button id="bA" aria-label="Marcar inicio del bucle">A</button><button id="bB" aria-label="Marcar final del bucle">B</button><button id="bLoop" aria-pressed="false">Bucle</button>
 <button id="bClick" aria-pressed="false" aria-label="Metrónomo">Clic</button><button id="bMet" class="mono" aria-label="Tempo y compás"><span id="metL">100 · 4/4</span></button><button id="bPre" aria-pressed="false">Cuenta</button></div>
-<div class="inm"><span id="inL">ENTRADA</span><div class="bar"><b id="inB"></b></div><span id="inS">—</span></div>
+<div class="inm"><button id="bMic" aria-pressed="false" aria-label="Micrófono">MIC OFF</button><span id="inL">ENTRADA</span><div class="bar"><b id="inB"></b></div><span id="inS">—</span></div>
 <div class="msg" id="msg"></div></div>
 
 <style>
@@ -162,6 +163,9 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p class="st" id="micSt"></p>
 <div class="row"><label for="mon">Escuchar la entrada mientras grabas (solo con auriculares con cable)</label><button id="mon" aria-pressed="false">No</button></div>
 <div class="row"><label for="monfx">Escucharla con los efectos de la pista armada: eco, muelle, EQ, compresor… La toma se graba limpia, sin efectos.</label><button id="monfx" aria-pressed="false">No</button></div>
+<h3>Micrófono</h3>
+<div class="row"><label for="keep">Dejar el micro abierto entre tomas. Si no, solo se enciende mientras grabas y se apaga al terminar.</label><button id="keep" aria-pressed="false">No</button></div>
+<p class="st">También puedes encenderlo o apagarlo cuando quieras con el botón MIC, junto al medidor de entrada. Al salir de la app, el micro se apaga siempre.</p>
 <h3>Grabar 2 pistas a la vez</h3>
 <div class="row"><label for="st2">Con una interfaz estéreo: la entrada izquierda va a la pista armada y la derecha a la de al lado.</label><button id="st2" aria-pressed="false">No</button></div>
 <h3>Latencia</h3>
@@ -187,6 +191,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Bucle:</b> marca A y B en el punto que suene y activa Bucle. Si grabas con el bucle activo, la toma se corta sola al llegar a B.</p>
 <p><b>Armar no es grabar:</b> R solo elige la pista de destino (lo ves en «ENTRADA → P1»). ▶ solo reproduce; para grabar pulsa ●.</p>
 <p><b>Metrónomo:</b> «Clic» lo enciende. El botón del tempo abre tap tempo, compás (4/4, 3/4, 2/4, 6/8), volumen y escucha previa. «Cuenta» toca un compás antes de grabar.</p>
+<p><b>Micrófono:</b> por defecto solo está encendido mientras grabas (el iPhone muestra un punto naranja). El botón MIC lo enciende o apaga cuando quieras; en Ajustes puedes dejarlo abierto entre tomas.</p>
 <p><b>Escucharte con efectos:</b> en Ajustes puedes oír la entrada con el eco, el muelle y la EQ de la pista armada. La toma se graba limpia.</p>
 <p><b>Dos pistas a la vez:</b> con una interfaz estéreo, activa la opción en Ajustes. La entrada izquierda va a la pista armada y la derecha a la de al lado.</p>
 <p><b>Canal:</b> toca el número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (oscurece como una cinta gastada) y ECO (envío al eco con muelle). También: importar audio, deshacer, borrar y fusionar.</p>
@@ -206,10 +211,10 @@ const $=s=>document.querySelector(s),N=4,COLS=['#ff6a2b','#3b6cff','#10a89c','#d
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false};
 const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7};
 const T=[...Array(N)].map((_,i)=>({i,data:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
-let ST={lat:null,mon:false,monfx:false,st2:false,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
+let ST={lat:null,mon:false,monfx:false,st2:false,keep:false,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 const saveST=()=>{try{localStorage.setItem('c4st',JSON.stringify(ST))}catch(e){}};
 let S=null,ctx=null,M=null,playing=false,rec=false,pos=0,pos0=0,t0=0,nextBeat=0,armed=0;
-let recPos=0,recEnd=Infinity,rp=null,chunks=[],mic=null,cap=null,inAn=null,monG=null,flushRes=null,dl=null,wl=null;
+let recPos=0,recEnd=Infinity,rp=null,chunks=[],mic=null,micSrc=null,cap=null,inAn=null,monG=null,flushRes=null,dl=null,wl=null;
 const toast=m=>{const e=$('#tst');e.textContent=m;e.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.display='none',3400)};
 const msg=m=>$('#msg').textContent=m;
 const framed=(()=>{try{return window.top!==window}catch(e){return true}})();
@@ -301,7 +306,7 @@ async function getMic(){
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomedia');
   const a={echoCancellation:false,noiseSuppression:false,autoGainControl:false,channelCount:ST.st2?{ideal:2}:1};if(ST.dev)a.deviceId={exact:ST.dev};
   let st;try{st=await navigator.mediaDevices.getUserMedia({audio:a})}catch(e){if(ST.dev&&e.name==='OverconstrainedError'){ST.dev='';delete a.deviceId;st=await navigator.mediaDevices.getUserMedia({audio:a})}else throw e}
-  mic=st;const src=ctx.createMediaStreamSource(st),z=ctx.createGain();z.gain.value=0;z.connect(ctx.destination);
+  mic=st;const src=micSrc=ctx.createMediaStreamSource(st),z=ctx.createGain();z.gain.value=0;z.connect(ctx.destination);
   monG=ctx.createGain();monG.gain.value=ST.mon?1:0;src.connect(monG);routeMon();
   const cc=(st.getAudioTracks()[0].getSettings?st.getAudioTracks()[0].getSettings():{}).channelCount;mic.stereo=ST.st2&&(cc==null||cc>=2);if(ST.st2&&!mic.stereo)toast('Tu entrada es mono: se grabará en una sola pista');
   if(cap){try{cap.disconnect()}catch(e){}}
@@ -313,7 +318,11 @@ async function getMic(){
   if(!cap){cap=ctx.createScriptProcessor(2048,2,1);cap.channelCountMode='explicit';cap.channelInterpretation='discrete';cap.kind='s';
     cap.onaudioprocess=e=>{const d=e.inputBuffer.getChannelData(0);let p=0;for(const v of d){const x=Math.abs(v);if(x>p)p=x}inPk=Math.max(inPk*.8,p);if(p>.98)inHold=Date.now();
       if(cap.on)chunks.push({f:Math.round(e.playbackTime*ctx.sampleRate)-2048,d:new Float32Array(d),d2:e.inputBuffer.numberOfChannels>1?new Float32Array(e.inputBuffer.getChannelData(1)):null})}}
-  src.connect(cap);cap.connect(z);listDevices();micStatus();return mic}
+  src.connect(cap);cap.connect(z);st.getAudioTracks().forEach(t=>t.addEventListener('ended',()=>{if(mic===st)closeMic()}));listDevices();micStatus();micUI();return mic}
+function closeMic(){if(rec)return;if(mic){mic.getTracks().forEach(t=>t.stop());mic=null}
+  for(const n of [micSrc,cap,monG]){if(n){try{n.disconnect()}catch(e){}}}if(cap&&cap.port)cap.port.onmessage=null;if(cap)cap.onaudioprocess=null;micSrc=cap=monG=null;inPk=0;micUI()}
+function micUI(){const on=!!mic,b=$('#bMic');b.textContent=on?'MIC ON':'MIC OFF';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);if(!on){$('#inB').style.width='0';$('#inS').textContent='—'}micStatus()}
+const autoClose=()=>{if(!ST.keep&&!rec)closeMic()};
 let framedWorkletBroken=false;
 const capOn=on=>{if(cap.kind==='w'){if(on)cap.port.postMessage(true);else return new Promise(r=>{flushRes=r;cap.port.postMessage(false);setTimeout(r,700)})}else cap.on=on;return Promise.resolve()};
 const latS=()=>(ST.lat!=null?ST.lat:Math.round(((ctx.baseLatency||0)+(ctx.outputLatency||0))*1000+20))/1000;
@@ -340,6 +349,7 @@ async function endRec(){
   const F0=ch[0].f,last=ch[ch.length-1],n=last.f+last.d.length-F0,all=new Float32Array(n),all2=r.tr2>=0?new Float32Array(n):null;
   ch.forEach(c=>{const o=c.f-F0;if(o>=0&&o+c.d.length<=n){all.set(c.d,o);if(all2&&c.d2)all2.set(c.d2,o)}});
   const s1=writeTake(r,r.tr,all,F0);if(all2)writeTake(r,r.tr2,all2,F0);
+  autoClose();
   if(!s1){msg('La toma era demasiado corta.');return}
   msg('Toma guardada en la pista '+(r.tr+1)+(all2?' y '+(r.tr2+1):'')+' ('+s1.toFixed(1)+' s).');
   if(playing){const p=now();stopSources();startSources(p)}draw()}
@@ -364,7 +374,7 @@ async function calibrate(){
   const sr=ctx.sampleRate,base=ctx.currentTime+.4,ts=[...Array(6)].map((_,k)=>base+k*.45);
   ts.forEach(t=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='square';o.frequency.value=1200;g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.03);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.04)});
   await new Promise(r=>setTimeout(r,(ts[5]-ctx.currentTime+.6)*1000));await capOn(false);
-  const ch=chunks;chunks=[];b.disabled=false;if(!ch.length){st.textContent='No llegó audio del micrófono.';return}
+  const ch=chunks;chunks=[];b.disabled=false;autoClose();if(!ch.length){st.textContent='No llegó audio del micrófono.';return}
   const F0=ch[0].f,last=ch[ch.length-1],all=new Float32Array(last.f+last.d.length-F0);ch.forEach(c=>{const o=c.f-F0;if(o>=0&&o+c.d.length<=all.length)all.set(c.d,o)});
   const res=[];for(const t of ts){const s=Math.round(t*sr)-F0,e=Math.min(all.length,s+Math.round(.42*sr));if(s<0||e<=s)continue;
     let mx=0;for(let i=s;i<e;i++)mx=Math.max(mx,Math.abs(all[i]));if(mx<.02)continue;
@@ -439,7 +449,7 @@ T.forEach((t,i)=>{
   meters.push(c.querySelector('.mt b'));
   const r=c.querySelector('.r'),m=c.querySelector('.m'),s=c.querySelector('.s');
   btnUI.push(()=>{r.classList.toggle('on',armed===i);m.classList.toggle('on',S.t[i].mute);s.classList.toggle('on',S.t[i].solo);r.setAttribute('aria-pressed',armed===i)});
-  r.onclick=()=>{if(rec)return;armed=armed===i?-1:i;refreshBtns();draw();routeMon();if(armed>=0&&!framed)getMic().catch(()=>{})};
+  r.onclick=()=>{if(rec)return;armed=armed===i?-1:i;refreshBtns();draw();routeMon();if(armed>=0&&!framed&&ST.keep)getMic().catch(()=>{})};
   m.onclick=()=>{S.t[i].mute=!S.t[i].mute;apply();refreshBtns();draw()};
   s.onclick=()=>{S.t[i].solo=!S.t[i].solo;apply();refreshBtns();draw()};
   c.querySelector('.nm').onclick=()=>openTrack(i)});
@@ -575,11 +585,13 @@ const paintLat=()=>{const v=ST.lat!=null?ST.lat:(ctx?Math.round(latS()*1000):60)
 $('#lat').oninput=e=>{ST.lat=+e.target.value;$('#latV').textContent=ST.lat+' ms';saveST()};
 $('#bCal').onclick=calibrate;
 $('#bPerm').onclick=async()=>{try{await getMic();toast('Micrófono listo')}catch(e){micFail(e)}};
-$('#dev').onchange=async e=>{ST.dev=e.target.value;saveST();if(mic){mic.getTracks().forEach(t=>t.stop());mic=null;try{await getMic();toast('Entrada cambiada')}catch(er){micFail(er)}}};
+$('#dev').onchange=async e=>{ST.dev=e.target.value;saveST();if(mic){closeMic();try{await getMic();toast('Entrada cambiada')}catch(er){micFail(er)}}};
 const tgl=(id,k,fn)=>{const b=$(id),paint=()=>{b.textContent=ST[k]?'Sí':'No';b.classList.toggle('on',ST[k]);b.setAttribute('aria-pressed',ST[k])};b.onclick=()=>{ST[k]=!ST[k];saveST();paint();fn&&fn()};paint()};
 tgl('#mon','mon',()=>{if(monG)monG.gain.value=ST.mon?1:0});
 tgl('#monfx','monfx',()=>{routeMon();if(ST.monfx&&!ST.mon)toast('Activa también «Escuchar la entrada»')});
-tgl('#st2','st2',async()=>{refreshBtns();draw();if(mic){mic.getTracks().forEach(t=>t.stop());mic=null;try{await getMic()}catch(e){micFail(e)}}});
+tgl('#st2','st2',async()=>{refreshBtns();draw();if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}});
+tgl('#keep','keep',()=>autoClose());
+$('#bMic').onclick=async()=>{if(rec){toast('No se puede apagar mientras grabas');return}if(mic){closeMic();toast('Micrófono apagado')}else{try{await getMic();toast(ST.keep?'Micrófono encendido':'Micrófono encendido. Se apagará al terminar la próxima toma.')}catch(e){micFail(e)}}};
 
 /* ---------- transporte ---------- */
 $('#bPlay').onclick=play;$('#bStop').onclick=stop;$('#bRec').onclick=recBtn;
@@ -607,7 +619,8 @@ $('#bExp').onclick=()=>{$('#eRdy').classList.remove('on');$('#eSt').textContent=
 $('#bSess').onclick=()=>{listSessions();openSh('#shS')};
 $('#bNew').onclick=newSession;$('#sNew').onclick=async()=>{closeSh();await newSession()};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;if(e.code==='Space'){e.preventDefault();playing?stop():play()}else if(e.key==='r'||e.key==='R')recBtn();else if(e.key==='Escape')closeSh()});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&rec){stop();toast('Grabación detenida al salir de la app')}});
+document.addEventListener('visibilitychange',async()=>{if(!document.hidden)return;if(rec){await stop();toast('Grabación detenida al salir de la app')}closeMic()});
+window.addEventListener('pagehide',()=>{if(!rec)closeMic()});
 
 const fmtT=s=>{const ng=s<0;s=Math.abs(s);return(ng?'-':'')+String(s/60|0).padStart(2,'0')+':'+String(s%60|0).padStart(2,'0')+'.'+((s*10|0)%10)};
 const lvl=a=>{const d=new Float32Array(a.fftSize);a.getFloatTimeDomainData(d);let m=0;for(const v of d){const x=v<0?-v:v;if(x>m)m=x}return m};
