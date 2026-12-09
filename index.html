@@ -2,11 +2,11 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-pso/DOfUzm9Og6W3Ka82EVWJroYW2dxAGEA0hg07aZg='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-Dm9iYNZ+wIHZzqlO2Tz6gaBWCLkjNJdmq9o/qptGZ7I='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
-<meta name="theme-color" content="#141417">
+<meta name="theme-color" content="#f4ecdc">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -220,8 +220,8 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.11 (9 dic 2026).</p>
-<p><b>Aspecto:</b> en Ajustes eliges Automático (como el sistema), Claro, Oscuro o Riso (los colores del logo).</p>
+<p><b>Versión:</b> 1.12 (9 dic 2026).</p>
+<p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
 </div></div>
 <div class="tst" id="tst" role="status"></div>
@@ -234,7 +234,7 @@ const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).tri
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false};
 const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4};
 const T=[...Array(N)].map((_,i)=>({i,data:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
-let ST={look:'auto',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
+let ST={look:'riso',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 const saveST=()=>{try{localStorage.setItem('c4st',JSON.stringify(ST))}catch(e){}};
 let S=null,ctx=null,M=null,playing=false,rec=false,pos=0,pos0=0,t0=0,nextBeat=0,armed=0;
 let inG=null,autoPk=0,recPos=0,recEnd=Infinity,rp=null,chunks=[],mic=null,micSrc=null,cap=null,inAn=null,monG=null,flushRes=null,dl=null,wl=null;
@@ -643,7 +643,7 @@ tgl('#monfx','monfx',()=>{routeMon();if(ST.monfx&&!ST.mon)toast('Activa también
 tgl('#st2','st2',async()=>{refreshBtns();draw();if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}});
 tgl('#keep','keep',()=>autoClose());
 tgl('#agc','agc',async()=>{if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}});
-const LOOKS=[['auto','Automático'],['light','Claro'],['dark','Oscuro'],['riso','Riso']];
+const LOOKS=[['riso','Riso'],['auto','Automático'],['light','Claro'],['dark','Oscuro']];
 function applyLook(){const r=document.documentElement;if(ST.look&&ST.look!=='auto')r.dataset.look=ST.look;else delete r.dataset.look;
   const m=document.querySelector('meta[name=theme-color]');if(m)m.content=cssv('--bg')||'#141417';
   const box=$('#looks');if(box&&!box.childElementCount)LOOKS.forEach(([k,t])=>{const b=document.createElement('button');b.dataset.k=k;b.textContent=t;b.onclick=()=>{ST.look=k;saveST();applyLook()};box.appendChild(b)});
