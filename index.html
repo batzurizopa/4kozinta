@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-si6Mm1JDEotmRoEtJLSygkNWemY7IQdjugthpjMhAJQ='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-sMbe7Fdy+HTwBGeLEwWW5ToU5n4dlXztbf2XXlMhlQc='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -16,7 +16,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="referrer" content="no-referrer">
 <link rel="license" href="LICENSE">
-<style>@font-face{font-family:Archivo;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/archivo-latin-400-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/archivo-latin-600-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/archivo-latin-800-normal.woff2) format('woff2')}@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2')}</style>
+<style>@font-face{font-family:Archivo;font-style:normal;font-weight:400;font-display:swap;src:url(archivo-latin-400-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-style:normal;font-weight:600;font-display:swap;src:url(archivo-latin-600-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-style:normal;font-weight:800;font-display:swap;src:url(archivo-latin-800-normal.woff2) format('woff2')}@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url(jetbrains-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:700;font-display:swap;src:url(jetbrains-mono-latin-700-normal.woff2) format('woff2')}</style>
 <style>
 /* VOICE: un aparato de estudio de bolsillo: directo, táctil, sin adornos.
    IDEA: una portaestudio de casete de 4 pistas: cinta arriba, transporte, mesa abajo.
@@ -517,7 +517,7 @@ function zip(files){const enc=new TextEncoder(),parts=[],cd=[],dt=new Date(),dd=
 function unzip(u8){const v=new DataView(u8.buffer,u8.byteOffset,u8.byteLength),out={},dec=new TextDecoder();let o=0;
   while(o+30<=u8.length&&v.getUint32(o,true)===0x04034b50){const m=v.getUint16(o+8,true),sz=v.getUint32(o+18,true),nl=v.getUint16(o+26,true),xl=v.getUint16(o+28,true),nm=dec.decode(u8.subarray(o+30,o+30+nl)),s=o+30+nl+xl;if(m!==0)throw new Error('zip');out[nm]=u8.subarray(s,s+sz);o=s+sz}return out}
 const safe=s=>s.replace(/[^\p{L}\p{N} ._-]/gu,'').trim().slice(0,60)||'4koZinta';
-const loadLame=()=>window.lamejs?Promise.resolve():new Promise((ok,ko)=>{const s=document.createElement('script');s.src='vendor/lame.min.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
+const loadLame=()=>window.lamejs?Promise.resolve():new Promise((ok,ko)=>{const s=document.createElement('script');s.src='lame.min.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
 async function mp3(buf){await loadLame();const enc=new lamejs.Mp3Encoder(2,buf.sampleRate,192),l=buf.getChannelData(0),r=buf.getChannelData(1),parts=[];
   const i16=(x,s,e)=>{const o=new Int16Array(e-s);for(let i=s;i<e;i++){const v=Math.max(-1,Math.min(1,x[i]));o[i-s]=v<0?v*32768:v*32767}return o};
   for(let i=0;i<l.length;i+=1152*50){const e=Math.min(l.length,i+1152*50);parts.push(enc.encodeBuffer(i16(l,i,e),i16(r,i,e)));await new Promise(z=>setTimeout(z))}

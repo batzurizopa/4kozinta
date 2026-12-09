@@ -44,7 +44,7 @@ Si quieres usarla comercialmente, contacta con el autor a través de GitHub.
 
 ### Componentes de terceros
 
-- [lamejs](https://github.com/zhuker/lamejs) (codificador MP3): LGPL-3.0, sin modificar, en `vendor/lame.min.js`. Licencia: `licenses/lamejs-LGPL-3.0.txt`.
-- Fuentes [Archivo](https://github.com/Omnibus-Type/Archivo) y [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono): SIL Open Font License 1.1. Licencias en `licenses/`.
+- [lamejs](https://github.com/zhuker/lamejs) (codificador MP3): LGPL-3.0, sin modificar, en `lame.min.js`. Licencia: `LICENSE-lamejs-LGPL-3.0.txt`.
+- Fuentes [Archivo](https://github.com/Omnibus-Type/Archivo) y [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono): SIL Open Font License 1.1. Licencias en `LICENSE-Archivo-OFL-1.1.txt` y `LICENSE-JetBrainsMono-OFL-1.1.txt`.
 
 Estos componentes conservan sus propias licencias; la restricción no comercial se aplica solo al código de 4koZinta.
