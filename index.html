@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-LmR/VsvgA73l8HjluKOqUurhHKrHn2sXNtkeG1EaL40='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-7zemHLYiW/pJySu8hH4zIEBZuehVmXUrd+xYr8xXprg='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -184,10 +184,14 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 </div></div>
 
 <div class="sheet" id="shK"><div class="pn" role="dialog" aria-modal="true" aria-labelledby="kT">
-<div class="ph"><h2 id="kT">Metrónomo</h2><button data-x>Hecho</button></div>
+<div class="ph"><h2 id="kT">Tempo y bucle</h2><button data-x>Hecho</button></div>
 <div class="row"><button id="bpmD" aria-label="Bajar tempo">−</button><input class="bpm" id="bpm" type="number" inputmode="numeric" min="40" max="240" value="100" aria-label="Tempo en BPM" style="width:84px"><button id="bpmU" aria-label="Subir tempo">+</button><button id="bTap" style="flex:1 1 140px">Tap tempo</button></div>
 <div class="row"><label for="sig">Compás</label><select id="sig" style="flex:0 1 140px"><option value="4">4/4</option><option value="3">3/4</option><option value="2">2/4</option><option value="6">6/8</option></select></div>
 <div class="row"><label for="clv">Volumen del clic</label><input type="range" id="clv" min="0" max="1" step="0.01"></div>
+<h3>Duración del bucle</h3>
+<div class="ac" id="lbars"></div>
+<p class="st" id="lbT"></p>
+<h3>Clic</h3>
 <div class="row"><label for="bPrev">Escuchar el clic sin reproducir</label><button id="bPrev" aria-pressed="false">Escuchar</button></div>
 <p class="st">Toca «Tap tempo» al ritmo de la canción (4 toques o más). El primer tiempo de cada compás suena más agudo. «Cuenta» toca un compás entero antes de empezar a grabar.</p>
 </div></div>
@@ -196,7 +200,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Captura rápida:</b> pulsa ● y graba. Si no hay pista armada, se arma la primera libre. «+ Nueva idea» abre una sesión vacía; cada idea queda guardada en Sesiones.</p>
 <p><b>Overdub:</b> arma otra pista con R y pulsa ●. Escucharás lo grabado mientras tocas. Usa auriculares con cable: los Bluetooth añaden retraso.</p>
 <p><b>Pinchar (punch-in):</b> mientras suena, pulsa ● en el punto donde quieras regrabar y vuelve a pulsarlo para salir. Solo se sustituye ese tramo.</p>
-<p><b>Bucle:</b> marca A y B en el punto que suene y activa Bucle. Si grabas con el bucle activo, la toma se corta sola al llegar a B.</p>
+<p><b>Bucle:</b> se ajusta al tempo. En el botón del tempo eliges la duración: 1, 2, 4, 8 o 16 compases, o «Libre». Pulsa A mientras suena: el bucle empieza en el compás más cercano y termina solo. B ajusta la duración al compás donde lo pulses. En «Libre», A y B marcan los puntos exactos. Si grabas con el bucle activo, la toma se corta sola al llegar a B.</p>
 <p><b>Armar no es grabar:</b> R solo elige la pista de destino (lo ves en «ENTRADA → P1»). ▶ solo reproduce; para grabar pulsa ●.</p>
 <p><b>Metrónomo:</b> «Clic» lo enciende. El botón del tempo abre tap tempo, compás (4/4, 3/4, 2/4, 6/8), volumen y escucha previa. «Cuenta» toca un compás antes de grabar.</p>
 <p><b>Ganancia:</b> como el TRIM de una Portastudio. Sube GANANCIA hasta que la barra de entrada llegue a unos dos tercios al tocar fuerte, sin que salga CLIP. «Auto» la ajusta sola: pulsa y toca o canta lo más fuerte que vayas a hacerlo durante 3 segundos. Si una toma ya grabada quedó baja, abre su canal y pulsa «Subir volumen».</p>
@@ -210,7 +214,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.8 (9 dic 2026).</p>
+<p><b>Versión:</b> 1.9 (9 dic 2026).</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
 </div></div>
 <div class="tst" id="tst" role="status"></div>
@@ -220,7 +224,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 {
 const $=s=>document.querySelector(s),N=4,COLS=['#ff6a2b','#3b6cff','#10a89c','#d9a400'];
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false};
-const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7};
+const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4};
 const T=[...Array(N)].map((_,i)=>({i,data:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
 let ST={lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 const saveST=()=>{try{localStorage.setItem('c4st',JSON.stringify(ST))}catch(e){}};
@@ -407,6 +411,8 @@ function draw(){
   const ink=getComputedStyle(document.body).color,lh=(H-20)/N,px=W/vis;
   if(S.m.lb>S.m.la){g2.fillStyle=ink;g2.globalAlpha=S.m.loop?.12:.05;g2.fillRect(S.m.la*px,0,(S.m.lb-S.m.la)*px,H-20);g2.globalAlpha=S.m.loop?.8:.3;g2.fillRect(S.m.la*px,0,1.5,H-20);g2.fillRect(S.m.lb*px-1.5,0,1.5,H-20)}
   g2.font='600 11px "JetBrains Mono",monospace';g2.fillStyle=ink;g2.globalAlpha=.5;
+  if(S.m.click||(S.m.lbars&&S.m.loop)){const bs=S.m.sig*60/S.m.bpm,bp=bs*px;if(bp>=6){g2.fillStyle=ink;for(let k=0,x=0;x<=W;k++,x=k*bp){g2.globalAlpha=k%4===0?.22:.09;g2.fillRect(x,0,1,H-20)}}}
+  g2.globalAlpha=.5;
   const step=vis>180?30:vis>90?15:5;
   for(let s=0;s<=vis;s+=step){const x=s*px;g2.fillRect(x,H-20,1,5);if(W>380||s%(step*2)===0)g2.fillText((s/60|0)+':'+String(s%60).padStart(2,'0'),x+3,H-5)}
   g2.globalAlpha=1;
@@ -470,7 +476,7 @@ mix.appendChild(ms);fader(ms.querySelector('.fd'),()=>S.m.vol,v=>{S.m.vol=v;appl
 ms.querySelector('.nm').onclick=()=>openMaster();
 const mm=[...ms.querySelectorAll('.mt b')];
 function refreshBtns(){btnUI.forEach(f=>f());const tg=(id,on)=>{const b=$(id);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)};
-  tg('#bLoop',S.m.loop);tg('#bClick',S.m.click);tg('#bPre',S.m.pre);$('#bpm').value=S.m.bpm;$('#metL').textContent=S.m.bpm+' · '+(S.m.sig===6?'6/8':S.m.sig+'/4');$('#sig').value=String(S.m.sig);$('#clv').value=S.m.clv;
+  tg('#bLoop',S.m.loop);$('#bLoop').textContent=S.m.lbars?'Bucle · '+S.m.lbars:'Bucle';paintBars();tg('#bClick',S.m.click);tg('#bPre',S.m.pre);$('#bpm').value=S.m.bpm;$('#metL').textContent=S.m.bpm+' · '+(S.m.sig===6?'6/8':S.m.sig+'/4');$('#sig').value=String(S.m.sig);$('#clv').value=S.m.clv;
   const L=$('#inL');L.textContent=armed<0?'SIN PISTA ARMADA':'ENTRADA → P'+(armed+1)+(ST.st2?'+P'+(pair()+1):'');L.style.color=armed<0?'':'#ff3d17';
   const st=12*Math.log2(S.m.vs);$('#viL').textContent=Math.abs(st)<.05?'VARI 0':'VARI '+(st>0?'+':'')+st.toFixed(1)}
 function refreshAll(){$('#sName').textContent=S.name;paints.forEach(p=>p());refreshBtns();draw()}
@@ -647,15 +653,26 @@ $('#bMic').onclick=async()=>{if(rec){toast('No se puede apagar mientras grabas')
 /* ---------- transporte ---------- */
 $('#bPlay').onclick=play;$('#bStop').onclick=stop;$('#bRec').onclick=recBtn;
 $('#bZero').onclick=()=>{if(!rec)seek(S.m.loop?S.m.la:0)};
-$('#bA').onclick=()=>{S.m.la=Math.max(0,now());if(S.m.lb<=S.m.la)S.m.lb=S.m.la+S.m.sig*spb();apply();draw();toast('Inicio del bucle: '+fmtT(S.m.la))};
-$('#bB').onclick=()=>{const b=now();if(b<=S.m.la+.2){toast('B debe ir después de A');return}S.m.lb=b;S.m.loop=true;apply();refreshBtns();draw();toast('Bucle '+fmtT(S.m.la)+' – '+fmtT(S.m.lb))};
-$('#bLoop').onclick=()=>{S.m.loop=!S.m.loop;apply();refreshBtns();draw()};
+const barS=()=>S.m.sig*spb();
+const snapBar=t=>Math.max(0,Math.round(t/barS()))*barS();
+function fitLoop(){if(S.m.lbars){S.m.la=snapBar(S.m.la);S.m.lb=S.m.la+S.m.lbars*barS()}}
+function relocLoop(oldBar){if(!S.m.lbars)return;const k=Math.round(S.m.la/oldBar);S.m.la=k*barS();S.m.lb=S.m.la+S.m.lbars*barS()}
+const barNo=t=>Math.round(t/barS())+1;
+function paintBars(){const box=$('#lbars');if(!box)return;if(!box.childElementCount){[1,2,4,8,16,0].forEach(n=>{const b=document.createElement('button');b.dataset.n=n;b.textContent=n?n+(n===1?' compás':' compases'):'Libre';
+    b.onclick=()=>{S.m.lbars=n;if(n){fitLoop();S.m.loop=true}apply();refreshBtns();draw()};box.appendChild(b)})}
+  box.querySelectorAll('button').forEach(b=>{const on=+b.dataset.n===S.m.lbars;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  $('#lbT').textContent=S.m.lbars?S.m.lbars+(S.m.lbars===1?' compás':' compases')+' de '+(S.m.sig===6?'6/8':S.m.sig+'/4')+' a '+S.m.bpm+' BPM = '+(S.m.lb-S.m.la).toFixed(2)+' s. A coloca el inicio en el compás más cercano; el final se calcula solo. Si cambias el tempo, el bucle se ajusta.':'Libre: A y B marcan el inicio y el final donde los pulses, sin ajustarse al tempo.'}
+$('#bA').onclick=()=>{if(S.m.lbars){S.m.la=snapBar(now());S.m.lb=S.m.la+S.m.lbars*barS();S.m.loop=true;apply();refreshBtns();draw();toast('Bucle: compases '+barNo(S.m.la)+'–'+(barNo(S.m.lb)-1)+' ('+S.m.lbars+')');return}
+  S.m.la=Math.max(0,now());if(S.m.lb<=S.m.la)S.m.lb=S.m.la+barS();apply();draw();toast('Inicio del bucle: '+fmtT(S.m.la))};
+$('#bB').onclick=()=>{if(S.m.lbars){const n=Math.max(1,Math.round((now()-S.m.la)/barS()));S.m.lbars=n;S.m.lb=S.m.la+n*barS();S.m.loop=true;apply();refreshBtns();draw();toast('Bucle de '+n+(n===1?' compás':' compases'));return}
+  const b=now();if(b<=S.m.la+.2){toast('B debe ir después de A');return}S.m.lb=b;S.m.loop=true;apply();refreshBtns();draw();toast('Bucle '+fmtT(S.m.la)+' – '+fmtT(S.m.lb))};
+$('#bLoop').onclick=()=>{S.m.loop=!S.m.loop;if(S.m.loop&&S.m.lbars&&!(S.m.lb>S.m.la)){S.m.la=snapBar(now());S.m.lb=S.m.la+S.m.lbars*barS()}apply();refreshBtns();draw()};
 $('#bClick').onclick=()=>{S.m.click=!S.m.click;apply();refreshBtns();if(playing)nextBeat=Math.ceil(now()/spb())};
 $('#bPre').onclick=()=>{S.m.pre=!S.m.pre;apply();refreshBtns()};
-function setBpm(v){S.m.bpm=Math.min(240,Math.max(40,Math.round(+v||100)));apply();refreshBtns();if(playing)nextBeat=Math.ceil(now()/spb());if(prv)prvReset()}
+function setBpm(v){const ob=barS();S.m.bpm=Math.min(240,Math.max(40,Math.round(+v||100)));relocLoop(ob);apply();refreshBtns();if(playing)nextBeat=Math.ceil(now()/spb());if(prv)prvReset()}
 $('#bpm').addEventListener('change',()=>setBpm($('#bpm').value));
 $('#bpmD').onclick=()=>setBpm(S.m.bpm-1);$('#bpmU').onclick=()=>setBpm(S.m.bpm+1);
-$('#sig').onchange=e=>{S.m.sig=+e.target.value;apply();refreshBtns();if(prv)prvReset()};
+$('#sig').onchange=e=>{const ob=barS();S.m.sig=+e.target.value;relocLoop(ob);apply();refreshBtns();if(prv)prvReset()};
 $('#clv').oninput=e=>{S.m.clv=+e.target.value;apply()};
 let taps=[];$('#bTap').onclick=async()=>{ensure();await ctx.resume();const t=performance.now();if(taps.length&&t-taps[taps.length-1]>2000)taps=[];taps.push(t);if(taps.length>6)taps.shift();
   blip(ctx.currentTime+.005,taps.length===1);if(taps.length>=2){const iv=[];for(let k=1;k<taps.length;k++)iv.push(taps[k]-taps[k-1]);iv.sort((a,b)=>a-b);setBpm(60000/iv[iv.length>>1])}
