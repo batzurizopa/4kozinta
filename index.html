@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-2QAJ84vS4dl60JBEdNeydhNfVAnTwXcGmoirz+WfV7s='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-FDXeQgz1dJg1EVKDoSHYwnrHijfGrkvexGgJgrW4hBQ='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -181,8 +181,9 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <div class="row"><label for="keep">Dejar el micro abierto entre tomas. Si no, solo se enciende mientras grabas y se apaga al terminar.</label><button id="keep" aria-pressed="false">No</button></div>
 <p class="st">También puedes encenderlo o apagarlo cuando quieras con el botón MIC, junto al medidor de entrada. Al salir de la app, el micro se apaga siempre.</p>
 <div class="row"><label for="agc">Control automático de nivel del iPhone (sube las partes flojas y baja las fuertes; útil para voz, peor para música)</label><button id="agc" aria-pressed="false">No</button></div>
-<h3>Grabar 2 pistas a la vez</h3>
-<div class="row"><label for="st2">Con una interfaz estéreo: la entrada izquierda va a la pista armada y la derecha a la de al lado.</label><button id="st2" aria-pressed="false">No</button></div>
+<h3>Entrada estéreo</h3>
+<div class="ac" id="inModes"></div>
+<p class="st" id="inModeT"></p>
 <h3>Latencia</h3>
 <div class="row"><input type="range" id="lat" min="0" max="400" step="1" aria-label="Compensación de latencia en milisegundos"><span class="mono" id="latV" style="width:70px;text-align:right">0 ms</span><button id="bCal">Calibrar</button></div>
 <p class="st" id="calSt">Calibrar: quita los auriculares, sube el volumen y deja el móvil quieto. Sonarán 6 clics y 4koZinta medirá el retraso para que las tomas encajen con lo que ya hay grabado.</p>
@@ -213,7 +214,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Ganancia:</b> como el TRIM de una Portastudio. Sube GANANCIA hasta que la barra de entrada llegue a unos dos tercios al tocar fuerte, sin que salga CLIP. «Auto» la ajusta sola: pulsa y toca o canta lo más fuerte que vayas a hacerlo durante 3 segundos. Si una toma ya grabada quedó baja, abre su canal y pulsa «Subir volumen».</p>
 <p><b>Micrófono:</b> por defecto solo está encendido mientras grabas (el iPhone muestra un punto naranja). El botón MIC lo enciende o apaga cuando quieras; en Ajustes puedes dejarlo abierto entre tomas.</p>
 <p><b>Escucharte con efectos:</b> en Ajustes puedes oír la entrada con el eco, el muelle y la EQ de la pista armada. La toma se graba limpia.</p>
-<p><b>Dos pistas a la vez:</b> con una interfaz estéreo, activa la opción en Ajustes. La entrada izquierda va a la pista armada y la derecha a la de al lado.</p>
+<p><b>Grabar en estéreo:</b> con una interfaz o un micrófono estéreo, en Ajustes › Entrada estéreo elige «Estéreo en una pista» (la toma queda en estéreo en la pista armada) o «L y R en dos pistas» (izquierda a la pista armada, derecha a la de al lado). Las pistas estéreo llevan «ST» en la cinta. El micrófono del iPhone es mono.</p>
 <p><b>Canal:</b> toca el número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (oscurece como una cinta gastada) y ECO (envío al eco con muelle). También: importar audio, deshacer, borrar y fusionar.</p>
 <p><b>Master:</b> VARI (varispeed), tiempo, repeticiones y nivel del eco, muelle y retorno.</p>
 <p><b>Doblar en estéreo:</b> en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una copia que va exactamente a tiempo pero con la fase cambiada, y abre las dos a izquierda y derecha. Si quieres que suene más a «tocado dos veces», sube «Retraso de la copia» (0–40 ms). «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.</p>
@@ -221,7 +222,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.13 (10 dic 2026).</p>
+<p><b>Versión:</b> 1.14 (10 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
@@ -235,8 +236,9 @@ const $=s=>document.querySelector(s),N=4,COLS=['var(--c0)','var(--c1)','var(--c2
 const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false};
 const MD={vol:.8,vs:1,et:.32,efb:.35,eg:.8,spr:.35,ret:.7,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4};
-const T=[...Array(N)].map((_,i)=>({i,data:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
-let ST={look:'riso',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
+const T=[...Array(N)].map((_,i)=>({i,data:null,data2:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
+let ST={look:'riso',inMode:'mono',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
+if(ST.st2){ST.inMode='split';delete ST.st2}
 const saveST=()=>{try{localStorage.setItem('c4st',JSON.stringify(ST))}catch(e){}};
 let S=null,ctx=null,M=null,playing=false,rec=false,pos=0,pos0=0,t0=0,nextBeat=0,armed=0;
 let inG=null,autoPk=0,recPos=0,recEnd=Infinity,rp=null,chunks=[],mic=null,micSrc=null,cap=null,inAn=null,monG=null,flushRes=null,dl=null,wl=null;
@@ -244,6 +246,11 @@ const toast=m=>{const e=$('#tst');e.textContent=m;e.style.display='block';clearT
 const msg=m=>$('#msg').textContent=m;
 const framed=(()=>{try{return window.top!==window}catch(e){return true}})();
 const vg=v=>v*v*1.26, dbs=g=>g<.001?'-∞':(20*Math.log10(g)).toFixed(1);
+const snap=t=>t.len?{d:t.data.slice(0,t.len),d2:t.data2?t.data2.slice(0,t.len):null,sr:t.sr}:{d:null,d2:null,sr:t.sr};
+const setA=(t,d,d2,sr)=>{t.data=d||null;t.data2=d&&d2?d2:null;t.len=d?d.length:0;t.sr=sr||t.sr;t.buf=null;t.pk=null};
+const mkBuf=(ac,t)=>{const b=ac.createBuffer(t.data2?2:1,t.len,t.sr);b.getChannelData(0).set(t.data.subarray(0,t.len));if(t.data2)b.getChannelData(1).set(t.data2.subarray(0,t.len));return b};
+function chans(ab){const n=ab.length,nc=ab.numberOfChannels;if(nc>=2){const L=ab.getChannelData(0),Rr=ab.getChannelData(1);let df=0;for(let i=0;i<n;i+=7){const x=L[i]-Rr[i];if((x<0?-x:x)>1e-4){df=1;break}}
+  if(df)return{d:new Float32Array(L),d2:new Float32Array(Rr)}}const d=new Float32Array(n);for(let c=0;c<nc;c++){const x=ab.getChannelData(c);for(let i=0;i<n;i++)d[i]+=x[i]/nc}return{d,d2:null}}
 const dur=t=>t.len/t.sr, longest=()=>Math.max(0,...T.map(dur));
 const audible=i=>!S.t[i].mute&&(!S.t.some(x=>x.solo)||S.t[i].solo);
 const spb=()=>60/S.m.bpm;
@@ -254,14 +261,14 @@ const db=()=>dbp||(dbp=new Promise((ok,ko)=>{try{const r=indexedDB.open('cinta4b
 const op=async(st,mode,fn)=>{const d=await db();return new Promise((ok,ko)=>{const tx=d.transaction(st,mode),q=fn(tx.objectStore(st));tx.oncomplete=()=>ok(q&&q.result);tx.onerror=()=>ko(tx.error);tx.onabort=()=>ko(tx.error)})};
 const dget=(st,k)=>op(st,'readonly',s=>s.get(k)),dput=(st,k,v)=>op(st,'readwrite',s=>s.put(v,k)),ddel=(st,k)=>op(st,'readwrite',s=>s.delete(k)),dall=st=>op(st,'readonly',s=>s.getAll());
 const saveSess=()=>{clearTimeout(saveSess.h);saveSess.h=setTimeout(async()=>{S.dur=longest();S.upd=Date.now();try{await dput('sess',S.id,JSON.parse(JSON.stringify(S)))}catch(e){}},300)};
-const saveAud=async i=>{const t=T[i];try{await dput('aud',S.id+':'+i,t.len?{d:t.data.slice(0,t.len),sr:t.sr}:null)}catch(e){toast('No se pudo guardar el audio en el móvil')}saveSess()};
+const saveAud=async i=>{const t=T[i];try{await dput('aud',S.id+':'+i,t.len?{d:t.data.slice(0,t.len),d2:t.data2?t.data2.slice(0,t.len):null,sr:t.sr}:null)}catch(e){toast('No se pudo guardar el audio en el móvil')}saveSess()};
 const fmtD=ms=>{const d=new Date(ms);return d.toLocaleDateString('es-ES',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})};
 function norm(s){return{id:s.id,name:s.name||'Sin nombre',created:s.created||Date.now(),upd:s.upd||Date.now(),dur:s.dur||0,exp:s.exp||0,m:{...MD,...(s.m||{})},t:[...Array(N)].map((_,i)=>({...TD,...((s.t||[])[i]||{})}))}}
 function blank(){return norm({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:'Idea '+fmtD(Date.now()),created:Date.now()})}
 S=blank();
-async function newSession(){await stop();S=blank();T.forEach(t=>{t.data=null;t.len=0;t.prev=null;t.buf=null;t.pk=null});pos=0;armed=0;try{localStorage.setItem('c4last',S.id)}catch(e){}saveSess();refreshAll();msg('Nueva idea lista. Pulsa ● para grabar.')}
+async function newSession(){await stop();S=blank();T.forEach(t=>{setA(t,null);t.prev=null});pos=0;armed=0;try{localStorage.setItem('c4last',S.id)}catch(e){}saveSess();refreshAll();msg('Nueva idea lista. Pulsa ● para grabar.')}
 async function openSession(id){await stop();const s=await dget('sess',id);if(!s)return newSession();S=norm(s);
-  for(const t of T){t.prev=null;t.buf=null;t.pk=null;t.data=null;t.len=0;try{const v=await dget('aud',S.id+':'+t.i);if(v&&v.d){t.data=v.d;t.len=v.d.length;t.sr=v.sr}}catch(e){}}
+  for(const t of T){t.prev=null;setA(t,null);try{const v=await dget('aud',S.id+':'+t.i);if(v&&v.d)setA(t,v.d,v.d2,v.sr)}catch(e){}}
   pos=0;armed=Math.max(0,T.findIndex(t=>!t.len));try{localStorage.setItem('c4last',S.id)}catch(e){}refreshAll();msg('')}
 
 /* ---------- motor de audio ---------- */
@@ -301,7 +308,7 @@ const now=()=>playing&&ctx?pos0+(ctx.currentTime-t0)*S.m.vs:pos;
 function startSources(from){stopPrev();
   const vs=S.m.vs;t0=ctx.currentTime+.06;pos0=from;
   T.forEach(t=>{if(!t.len||from>=dur(t))return;
-    if(!t.buf){t.buf=ctx.createBuffer(1,t.len,t.sr);t.buf.getChannelData(0).set(t.data.subarray(0,t.len))}
+    if(!t.buf)t.buf=mkBuf(ctx,t);
     const s=ctx.createBufferSource();s.buffer=t.buf;s.playbackRate.value=vs;s.connect(t.n.in);
     if(from<0)s.start(t0+(-from)/vs,0);else s.start(t0,from);t.src=s});
   playing=true;nextBeat=Math.ceil(from/spb()-1e-6);$('#bPlay').classList.add('on');wake(true)}
@@ -329,11 +336,11 @@ async function getMic(){
   ensure();await ctx.resume();
   if(mic&&mic.getAudioTracks().some(t=>t.readyState==='live'))return mic;
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomedia');
-  const a={echoCancellation:false,noiseSuppression:false,autoGainControl:!!ST.agc,channelCount:ST.st2?{ideal:2}:1};if(ST.dev)a.deviceId={exact:ST.dev};
+  const a={echoCancellation:false,noiseSuppression:false,autoGainControl:!!ST.agc,channelCount:ST.inMode!=='mono'?{ideal:2}:1};if(ST.dev)a.deviceId={exact:ST.dev};
   let st;try{st=await navigator.mediaDevices.getUserMedia({audio:a})}catch(e){if(ST.dev&&e.name==='OverconstrainedError'){ST.dev='';delete a.deviceId;st=await navigator.mediaDevices.getUserMedia({audio:a})}else throw e}
   mic=st;const raw=micSrc=ctx.createMediaStreamSource(st),src=inG=ctx.createGain(),z=ctx.createGain();inG.gain.value=Math.pow(10,ST.gain/20);raw.connect(inG);z.gain.value=0;z.connect(ctx.destination);
   monG=ctx.createGain();monG.gain.value=ST.mon?1:0;src.connect(monG);routeMon();
-  const cc=(st.getAudioTracks()[0].getSettings?st.getAudioTracks()[0].getSettings():{}).channelCount;mic.stereo=ST.st2&&(cc==null||cc>=2);if(ST.st2&&!mic.stereo)toast('Tu entrada es mono: se grabará en una sola pista');
+  const cc=(st.getAudioTracks()[0].getSettings?st.getAudioTracks()[0].getSettings():{}).channelCount;mic.stereo=ST.inMode!=='mono'&&(cc==null||cc>=2);if(ST.inMode!=='mono'&&!mic.stereo)toast('Tu entrada es mono: se grabará en mono');
   if(cap){try{cap.disconnect()}catch(e){}}
   if(ctx.audioWorklet&&!framedWorkletBroken){try{
     if(!getMic.mod){await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([WSRC],{type:'application/javascript'})));getMic.mod=1}
@@ -363,32 +370,33 @@ async function recBtn(){
   if(playing){recPos=Math.max(0,now()+.05)}
   else{recPos=pos;startSources(S.m.pre?pos-S.m.sig*spb():pos)}
   recEnd=S.m.loop&&S.m.lb>S.m.la&&recPos<S.m.lb?S.m.lb:Infinity;
-  rp={pos0,t0,vs:S.m.vs,tr:armed,tr2:mic.stereo?pair():-1,lat:latS(),sr:ctx.sampleRate};
+  rp={pos0,t0,vs:S.m.vs,tr:armed,tr2:mic.stereo&&ST.inMode==='split'?pair():-1,st:mic.stereo&&ST.inMode==='st',lat:latS(),sr:ctx.sampleRate};
   tipAir();
   rec=true;await capOn(true);$('#bRec').classList.add('on');wake(true);
-  msg((S.m.pre&&pos0<recPos?'Cuenta… ':'')+'Grabando en la pista '+(armed+1)+(rp.tr2>=0?' y '+(rp.tr2+1):'')+(recEnd<Infinity?' hasta B':'')+'.')}
+  msg((S.m.pre&&pos0<recPos?'Cuenta… ':'')+'Grabando en la pista '+(armed+1)+(rp.tr2>=0?' y '+(rp.tr2+1):'')+(rp.st?' (estéreo)':'')+(recEnd<Infinity?' hasta B':'')+'.')}
 function resample(d,ratio){if(Math.abs(ratio-1)<1e-6)return d;const o=new Float32Array(Math.floor(d.length*ratio)),st=1/ratio;for(let i=0;i<o.length;i++){const x=i*st,j=x|0,f=x-j;o[i]=d[j]*(1-f)+(d[j+1]||0)*f}return o}
 async function endRec(){
   if(!rec)return;rec=false;$('#bRec').classList.remove('on');await capOn(false);
   const ch=chunks;chunks=[];const r=rp;if(!ch.length||!r)return;
-  const F0=ch[0].f,last=ch[ch.length-1],n=last.f+last.d.length-F0,all=new Float32Array(n),all2=r.tr2>=0?new Float32Array(n):null;
+  const F0=ch[0].f,last=ch[ch.length-1],n=last.f+last.d.length-F0,all=new Float32Array(n),all2=r.tr2>=0||r.st?new Float32Array(n):null;
   ch.forEach(c=>{const o=c.f-F0;if(o>=0&&o+c.d.length<=n){all.set(c.d,o);if(all2&&c.d2)all2.set(c.d2,o)}});
-  const s1=writeTake(r,r.tr,all,F0);if(all2)writeTake(r,r.tr2,all2,F0);
+  let st2=all2&&r.st;if(st2){let df=0;for(let i=0;i<n;i+=5){const x=all[i]-all2[i];if((x<0?-x:x)>1e-4){df=1;break}}if(!df)st2=null}
+  const s1=writeTake(r,r.tr,all,F0,st2?all2:null);if(all2&&r.tr2>=0)writeTake(r,r.tr2,all2,F0,null);
   autoClose();
   if(!s1){msg('La toma era demasiado corta.');return}
-  msg('Toma guardada en la pista '+(r.tr+1)+(all2?' y '+(r.tr2+1):'')+' ('+s1.toFixed(1)+' s).');
+  msg('Toma guardada en la pista '+(r.tr+1)+(all2&&r.tr2>=0?' y '+(r.tr2+1):'')+(st2?' en estéreo':'')+' ('+s1.toFixed(1)+' s).');
   if(playing){const p=now();stopSources();startSources(p)}draw()}
-function writeTake(r,ti,all,F0){
-  const sr=r.sr,tape0=r.pos0+(F0/sr-r.t0-r.lat)*r.vs,take=resample(all,r.vs),t=T[ti];
-  if(t.len&&t.sr!==sr){t.data=resample(t.data.subarray(0,t.len),sr/t.sr);t.len=t.data.length;t.sr=sr}
+function writeTake(r,ti,all,F0,all2){
+  const sr=r.sr,tape0=r.pos0+(F0/sr-r.t0-r.lat)*r.vs,take=resample(all,r.vs),take2=all2?resample(all2,r.vs):null,t=T[ti];
+  if(t.len&&t.sr!==sr){const q=sr/t.sr;t.data=resample(t.data.subarray(0,t.len),q);if(t.data2)t.data2=resample(t.data2.subarray(0,t.len),q);t.len=t.data.length;t.sr=sr}
   const at=Math.round(tape0*sr),s0=Math.round(recPos*sr),e0=recEnd<Infinity?Math.round(recEnd*sr):Infinity;
   let a=Math.max(0,s0-at),b=take.length;if(e0<Infinity)b=Math.min(b,e0-at);if(b<=a)return 0;
-  const seg=take.subarray(a,b),w=at+a;
-  for(let i=0;i<Math.min(240,seg.length);i++){const g=i/240;seg[i]*=g;seg[seg.length-1-i]*=g}
-  t.prev=t.len?{d:t.data.slice(0,t.len),sr:t.sr}:{d:null,sr};t.sr=sr;
-  const need=w+seg.length;if(!t.data||t.data.length<need){const d=new Float32Array(Math.max(need,Math.round(need*1.2)));if(t.data)d.set(t.data.subarray(0,t.len));t.data=d}
-  t.data.set(seg,w);t.len=Math.max(t.len,need);t.buf=null;t.pk=null;
-  if(t.data.length>t.len*1.5)t.data=t.data.slice(0,t.len);
+  const seg=take.subarray(a,b),seg2=take2?take2.subarray(a,b):null,w=at+a;
+  for(let i=0;i<Math.min(240,seg.length);i++){const g=i/240;seg[i]*=g;seg[seg.length-1-i]*=g;if(seg2){seg2[i]*=g;seg2[seg2.length-1-i]*=g}}
+  t.prev=snap(t);t.sr=sr;const mk2=!!seg2&&!t.data2;
+  const need=w+seg.length,grow=a=>{if(!a||a.length<need){const d=new Float32Array(Math.max(need,Math.round(need*1.2)));if(a)d.set(a.subarray(0,t.len));return d}return a};t.data=grow(t.data);if(t.data2)t.data2=grow(t.data2);if(mk2){const d2=new Float32Array(t.data.length);d2.set(t.data.subarray(0,t.len));t.data2=d2}
+  t.data.set(seg,w);if(t.data2)t.data2.set(seg2||seg,w);t.len=Math.max(t.len,need);t.buf=null;t.pk=null;
+  if(t.data.length>t.len*1.5){t.data=t.data.slice(0,t.len);if(t.data2)t.data2=t.data2.slice(0,t.len)}
   saveAud(ti);return seg.length/sr}
 function tipAir(){if(framed)return;let d='';try{d=localStorage.getItem('c4tip')||''}catch(e){}const today=new Date().toDateString();if(d===today)return;try{localStorage.setItem('c4tip',today)}catch(e){}
   setTimeout(()=>toast('Consejo: activa el modo avión para que llamadas y notificaciones no corten la toma.'),400)}
@@ -411,7 +419,7 @@ async function calibrate(){
 /* ---------- cinta ---------- */
 const cv=$('#cv'),g2=cv.getContext('2d');let W=0,H=0,vis=30;
 function peaks(t,w){if(t.pk&&t.pk.w===w&&t.pk.v===vis&&t.pk.l===t.len)return t.pk.a;const a=new Float32Array(w),spp=vis*t.sr/w;
-  for(let x=0;x<w;x++){const s=Math.floor(x*spp),e=Math.min(t.len,Math.floor((x+1)*spp));let m=0;for(let i=s;i<e;i+=3){const v=Math.abs(t.data[i]);if(v>m)m=v}a[x]=m}
+  for(let x=0;x<w;x++){const s=Math.floor(x*spp),e=Math.min(t.len,Math.floor((x+1)*spp));let m=0;const d2=t.data2;for(let i=s;i<e;i+=3){let v=Math.abs(t.data[i]);if(d2){const v2=Math.abs(d2[i]);if(v2>v)v=v2}if(v>m)m=v}a[x]=m}
   t.pk={w,v:vis,l:t.len,a};return a}
 function draw(){
   if(!S)return;const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;if(!r.width)return;
@@ -430,7 +438,7 @@ function draw(){
     g2.fillStyle=cssv('--c'+i);g2.globalAlpha=audible(i)?1:.3;
     if(t.len){const pk=peaks(t,Math.max(1,Math.round(W))),w=Math.min(pk.length,Math.ceil(dur(t)*px));for(let x=0;x<w;x++){const h=Math.max(.5,Math.min(1,pk[x])*(lh/2-3));g2.fillRect(x,mid-h,1,h*2)}}
     if(rec&&rp&&(rp.tr===i||rp.tr2===i)&&n>recPos){g2.fillStyle=cssv('--rec');g2.globalAlpha=.3;g2.fillRect(recPos*px,y+2,(Math.min(n,recEnd)-recPos)*px,lh-4)}
-    g2.globalAlpha=1;g2.fillStyle=ink;g2.fillText(String(i+1),6,y+14);if(armed===i||(ST.st2&&pair()===i)){g2.fillStyle=cssv('--rec');g2.beginPath();g2.arc(22,y+10,4,0,7);g2.fill()}});
+    g2.globalAlpha=1;g2.fillStyle=ink;const lb=String(i+1)+(t.data2&&t.len?'  ST':'');g2.fillText(lb,6,y+14);if(armed===i||(ST.inMode==='split'&&pair()===i)){g2.fillStyle=cssv('--rec');g2.beginPath();g2.arc(14+g2.measureText(lb).width,y+10,4,0,7);g2.fill()}});
   const hx=Math.max(0,Math.min(W-1,n*px));g2.fillStyle=rec?cssv('--rec'):ink;g2.fillRect(hx-1,0,2,H-20);g2.beginPath();g2.moveTo(hx-6,0);g2.lineTo(hx+6,0);g2.lineTo(hx,8);g2.fill()}
 new ResizeObserver(()=>draw()).observe(cv);
 {let dn=false;const at=e=>{const r=cv.getBoundingClientRect();return Math.max(0,(e.clientX-r.left)/r.width*vis)};
@@ -487,7 +495,7 @@ ms.querySelector('.nm').onclick=()=>openMaster();
 const mm=[...ms.querySelectorAll('.mt b')];
 function refreshBtns(){btnUI.forEach(f=>f());const tg=(id,on)=>{const b=$(id);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)};
   tg('#bLoop',S.m.loop);$('#bLoop').textContent=S.m.lbars?'Bucle · '+S.m.lbars:'Bucle';paintBars();tg('#bClick',S.m.click);tg('#bPre',S.m.pre);$('#bpm').value=S.m.bpm;$('#metL').textContent=S.m.bpm+' · '+(S.m.sig===6?'6/8':S.m.sig+'/4');$('#sig').value=String(S.m.sig);$('#clv').value=S.m.clv;
-  const L=$('#inL');L.textContent=armed<0?'SIN PISTA ARMADA':'ENTRADA → P'+(armed+1)+(ST.st2?'+P'+(pair()+1):'');L.style.color=armed<0?'':'var(--rec)';
+  const L=$('#inL');L.textContent=armed<0?'SIN PISTA ARMADA':'ENTRADA → P'+(armed+1)+(ST.inMode==='split'?'+P'+(pair()+1):ST.inMode==='st'?' ST':'');L.style.color=armed<0?'':'var(--rec)';
   const st=12*Math.log2(S.m.vs);$('#viL').textContent=Math.abs(st)<.05?'VARI 0':'VARI '+(st>0?'+':'')+st.toFixed(1)}
 function refreshAll(){$('#sName').textContent=S.name;paints.forEach(p=>p());refreshBtns();draw()}
 
@@ -514,15 +522,15 @@ function openMaster(){const kg=$('#kgM');kg.innerHTML='';skp=[];const set=k=>v=>
    {label:'TIEMPO',k:'et',min:.06,max:.9,log:1,def:MD.et,fmt:v=>Math.round(v*1000)+'ms'},{label:'REPET',k:'efb',min:0,max:.88,def:MD.efb,fmt:pct},
    {label:'ECO',k:'eg',min:0,max:1,def:MD.eg,fmt:pct},{label:'MUELLE',k:'spr',min:0,max:1,def:MD.spr,fmt:pct},{label:'RETORNO',k:'ret',min:0,max:1,def:MD.ret,fmt:pct}]
   .forEach(o=>kg.appendChild(knob({get:()=>S.m[o.k],set:set(o.k),color:'var(--rec)',...o},skp)));openSh('#shM')}
+const reTrack=()=>{if(curSheet&&curSheet.id==='shT')openTrack(sel)};
 $('#aImp').onclick=()=>{fiMode='track';fi.click()};
 fi.onchange=async()=>{const f=fi.files[0],i=sel;fi.value='';if(!f)return;if(f.size>1.5e9){toast('Archivo demasiado grande');return}ensure();
-  try{const ab=await ctx.decodeAudioData(await f.arrayBuffer()),n=ab.length,d=new Float32Array(n),nc=ab.numberOfChannels;
-    for(let c=0;c<nc;c++){const x=ab.getChannelData(c);for(let k=0;k<n;k++)d[k]+=x[k]/nc}
-    if(playing)await stop();const t=T[i];t.prev=t.len?{d:t.data.slice(0,t.len),sr:t.sr}:{d:null,sr:t.sr};t.data=d;t.len=n;t.sr=ab.sampleRate;t.buf=null;t.pk=null;
-    saveAud(i);draw();$('#aUndo').disabled=false;toast('Audio cargado en la pista '+(i+1))}
+  try{const ab=await ctx.decodeAudioData(await f.arrayBuffer()),c2=chans(ab);
+    if(playing)await stop();const t=T[i];t.prev=snap(t);setA(t,c2.d,c2.d2,ab.sampleRate);
+    saveAud(i);draw();reTrack();toast('Audio cargado en la pista '+(i+1))}
   catch(e){toast('No se pudo leer ese archivo de audio')}};
-$('#aUndo').onclick=async()=>{const t=T[sel];if(!t.prev)return;if(playing)await stop();t.data=t.prev.d;t.len=t.data?t.data.length:0;t.sr=t.prev.sr;t.prev=null;t.buf=null;t.pk=null;saveAud(sel);$('#aUndo').disabled=true;draw();toast('Deshecho')};
-$('#aClr').onclick=async()=>{const t=T[sel];if(!t.len)return;if(playing)await stop();t.prev={d:t.data.slice(0,t.len),sr:t.sr};t.data=null;t.len=0;t.buf=null;t.pk=null;saveAud(sel);$('#aUndo').disabled=false;draw();toast('Pista '+(sel+1)+' borrada. Puedes deshacer.')};
+$('#aUndo').onclick=async()=>{const t=T[sel];if(!t.prev)return;if(playing)await stop();setA(t,t.prev.d,t.prev.d2,t.prev.sr);t.prev=null;saveAud(sel);draw();reTrack();toast('Deshecho')};
+$('#aClr').onclick=async()=>{const t=T[sel];if(!t.len)return;if(playing)await stop();t.prev=snap(t);setA(t,null);saveAud(sel);draw();reTrack();toast('Pista '+(sel+1)+' borrada. Puedes deshacer.')};
 
 /* ---------- render offline ---------- */
 async function render(sel,o){
@@ -530,7 +538,7 @@ async function render(sel,o){
   const sr=o.sr||48000,oc=new OfflineAudioContext(2,Math.ceil((L/vs+(o.tail?2.5:.05))*sr),sr),mg=oc.createGain();mg.gain.value=o.master?vg(S.m.vol):1;mg.connect(oc.destination);
   const b=o.fx?bus(oc,mg):null;if(b)setBus(b,S.m);
   sel.forEach(i=>{const t=T[i];if(!t.len)return;const n=chain(oc,mg,b&&b.in);setN(n,S.t[i],o.all?true:audible(i));if(o.center)n.pn.pan.value=0;if(!b)n.snd.gain.value=0;
-    const bf=oc.createBuffer(1,t.len,t.sr);bf.getChannelData(0).set(t.data.subarray(0,t.len));const s=oc.createBufferSource();s.buffer=bf;s.playbackRate.value=vs;s.connect(n.in);s.start(0)});
+    const bf=mkBuf(oc,t);const s=oc.createBufferSource();s.buffer=bf;s.playbackRate.value=vs;s.connect(n.in);s.start(0)});
   return oc.startRendering()}
 function paintDbl(){$('#dDel').value=ST.dbl;$('#dDelV').textContent=ST.dbl+' ms';
   $('#dDelT').textContent=ST.dbl>0?'Copia con '+ST.dbl+' ms de retraso y pequeñas variaciones de tiempo, como si lo hubieras tocado dos veces. Más ancho, pero se nota el retraso en los golpes.':'Sin retraso: la copia va exactamente a tiempo; solo se cambia su fase para que el oído la note distinta. Esta pista va a la izquierda y la copia a la derecha.'}
@@ -549,17 +557,17 @@ function adt(src,sr,ms){
   return o}
 async function copyTrack(a,b,dbl){
   if(playing)await stop();const ta=T[a],tb=T[b];if(!ta.len)return;closeSh();
-  tb.prev=tb.len?{d:tb.data.slice(0,tb.len),sr:tb.sr}:{d:null,sr:tb.sr};
-  const d=ta.data.slice(0,ta.len);tb.data=dbl?adt(d,ta.sr,ST.dbl):d;tb.len=tb.data.length;tb.sr=ta.sr;tb.buf=tb.pk=null;
+  tb.prev=snap(tb);
+  const d=ta.data.slice(0,ta.len),d2=ta.data2?ta.data2.slice(0,ta.len):null;setA(tb,dbl?adt(d,ta.sr,ST.dbl):d,d2?(dbl?adt(d2,ta.sr,ST.dbl):d2):null,ta.sr);
   S.t[b]={...S.t[a],mute:false,solo:false};
   if(dbl){const p=Math.max(.75,Math.abs(S.t[a].pan));S.t[a].pan=-p;S.t[b].pan=p;S.t[b].hi=Math.max(-12,S.t[a].hi-1.5);S.t[b].lo=Math.min(12,S.t[a].lo+1)}
   apply();saveAud(b);refreshAll();
   toast(dbl?'Pista '+(a+1)+' doblada en la '+(b+1)+': '+(a+1)+' a la izquierda, '+(b+1)+' a la derecha.':'Pista '+(a+1)+' copiada en la '+(b+1)+'.')}
 async function merge(a,b){
   if(playing)await stop();closeSh();toast('Fusionando…');
-  try{const out=await render([a,b],{vs:1,all:true,center:true,sr:T[a].sr||48000});const L=out.getChannelData(0),R=out.getChannelData(1),d=new Float32Array(L.length);for(let i=0;i<d.length;i++)d[i]=(L[i]+R[i])*Math.SQRT1_2;
-    const tb=T[b],ta=T[a];tb.prev=tb.len?{d:tb.data.slice(0,tb.len),sr:tb.sr}:{d:null,sr:tb.sr};ta.prev={d:ta.data.slice(0,ta.len),sr:ta.sr};
-    tb.data=d;tb.len=d.length;tb.sr=out.sampleRate;tb.buf=tb.pk=null;ta.data=null;ta.len=0;ta.buf=ta.pk=null;
+  try{const out=await render([a,b],{vs:1,all:true,center:true,sr:T[a].sr||48000});const L=out.getChannelData(0),R=out.getChannelData(1),stm=!!(T[a].data2||T[b].data2);let d,d2=null;if(stm){d=new Float32Array(L);d2=new Float32Array(R)}else{d=new Float32Array(L.length);for(let i=0;i<d.length;i++)d[i]=(L[i]+R[i])*Math.SQRT1_2}
+    const tb=T[b],ta=T[a];tb.prev=snap(tb);ta.prev=snap(ta);
+    setA(tb,d,d2,out.sampleRate);setA(ta,null);
     S.t[b]={...TD,vol:S.t[b].vol};S.t[a].mute=S.t[a].solo=false;apply();saveAud(a);saveAud(b);armed=a;refreshAll();toast('Pistas '+(a+1)+' y '+(b+1)+' fusionadas en la '+(b+1)+'. La '+(a+1)+' queda libre.')}
   catch(e){toast('No se pudo fusionar')}}
 
@@ -605,7 +613,7 @@ document.querySelectorAll('[data-e]').forEach(b=>b.onclick=async()=>{
     else if(k==='stems'){const fs=[];for(let i=0;i<N;i++){if(!T[i].len)continue;st.textContent='Pista '+(i+1)+'…';const out=await render([i],{fx:true,all:true,tail:true});fs.push({name:base+' pista '+(i+1)+'.wav',data:wav([out.getChannelData(0),out.getChannelData(1)],out.sampleRate)})}
       ready={blob:zip(fs),name:base+' pistas.zip'}}
     else{const fs=[{name:'session.json',data:new TextEncoder().encode(JSON.stringify({app:'cinta4',v:2,name:S.name,created:S.created,m:S.m,t:S.t}))}];
-      T.forEach(t=>{if(t.len)fs.push({name:'track'+(t.i+1)+'.wav',data:wav([t.data.subarray(0,t.len)],t.sr)})});ready={blob:zip(fs),name:base+' sesion.zip'};S.exp=Date.now();saveSess()}
+      T.forEach(t=>{if(t.len)fs.push({name:'track'+(t.i+1)+'.wav',data:wav(t.data2?[t.data.subarray(0,t.len),t.data2.subarray(0,t.len)]:[t.data.subarray(0,t.len)],t.sr)})});ready={blob:zip(fs),name:base+' sesion.zip'};S.exp=Date.now();saveSess()}
     const mb=(ready.blob.size/1048576).toFixed(1);st.textContent='Listo: '+ready.name+' ('+mb+' MB).';$('#eGo').textContent=dl?'Guardar archivo':'Compartir o guardar';rd.classList.add('on')}
   catch(e){st.textContent=k==='mp3'?'No se pudo crear el MP3. Prueba con WAV.':'No se pudo exportar.'}
   document.querySelectorAll('[data-e]').forEach(x=>x.disabled=false)});
@@ -614,18 +622,17 @@ $('#sImpA').onclick=()=>$('#fm').click();
 $('#fm').onchange=async()=>{const fs=[...$('#fm').files].filter(f=>f.size>0&&f.size<1.5e9);$('#fm').value='';if(!fs.length)return;ensure();if(playing)await stop();
   const st=$('#impSt');let ok=0,bad=0,last=null;fs.sort((a,b)=>(a.lastModified||0)-(b.lastModified||0));
   for(const [k,f] of fs.entries()){st.textContent='Importando '+(k+1)+' de '+fs.length+': '+f.name;
-    try{const ab=await ctx.decodeAudioData(await f.arrayBuffer()),n=ab.length,d=new Float32Array(n),nc=ab.numberOfChannels;
-      for(let c=0;c<nc;c++){const x=ab.getChannelData(c);for(let i=0;i<n;i++)d[i]+=x[i]/nc}
+    try{const ab=await ctx.decodeAudioData(await f.arrayBuffer()),n=ab.length,c2=chans(ab);
       const when=f.lastModified||Date.now(),s2=norm({id:Date.now().toString(36)+k+Math.random().toString(36).slice(2,5),name:(f.name.replace(/\.[^.]+$/,'')||'Grabación').slice(0,80),created:when});
       s2.dur=n/ab.sampleRate;s2.upd=Date.now();
-      await dput('aud',s2.id+':0',{d,sr:ab.sampleRate});for(let i=1;i<N;i++)await dput('aud',s2.id+':'+i,null);await dput('sess',s2.id,s2);ok++;last=s2.id}
+      await dput('aud',s2.id+':0',{d:c2.d,d2:c2.d2,sr:ab.sampleRate});for(let i=1;i<N;i++)await dput('aud',s2.id+':'+i,null);await dput('sess',s2.id,s2);ok++;last=s2.id}
     catch(e){bad++}}
   st.textContent=ok+(ok===1?' grabación importada':' grabaciones importadas')+(bad?' · '+bad+(bad===1?' no se pudo leer':' no se pudieron leer'):'')+'. Cada una es una idea nueva en esta lista.';
   if(last){await listSessions();toast(ok+' importada'+(ok===1?'':'s'))}};
 $('#fz').onchange=async()=>{const f=$('#fz').files[0];$('#fz').value='';if(!f)return;if(f.size>1.5e9){toast('Archivo demasiado grande');return}ensure();
   try{const z=unzip(new Uint8Array(await f.arrayBuffer()));if(!z['session.json']||z['session.json'].length>1e5)throw 0;const js=JSON.parse(new TextDecoder().decode(z['session.json']));if(!js||js.app!=='cinta4'||typeof js!=='object')throw 0;js.name=String(js.name||'').slice(0,80);
     await stop();const s=norm({...js,id:Date.now().toString(36)+'i',name:js.name||f.name});
-    for(let i=0;i<N;i++){const w=z['track'+(i+1)+'.wav'];let v=null;if(w){const ab=await ctx.decodeAudioData(w.slice().buffer);v={d:new Float32Array(ab.getChannelData(0)),sr:ab.sampleRate}}await dput('aud',s.id+':'+i,v)}
+    for(let i=0;i<N;i++){const w=z['track'+(i+1)+'.wav'];let v=null;if(w){const ab=await ctx.decodeAudioData(w.slice().buffer);const c2=chans(ab);v={d:c2.d,d2:c2.d2,sr:ab.sampleRate}}await dput('aud',s.id+':'+i,v)}
     await dput('sess',s.id,s);await openSession(s.id);closeSh();toast('Sesión importada')}
   catch(e){toast('Ese archivo no es una sesión de 4koZinta')}};
 async function listSessions(){const ul=$('#sList');let all=[];try{all=await dall('sess')}catch(e){}all.sort((a,b)=>(b.upd||0)-(a.upd||0));ul.innerHTML='';
@@ -654,7 +661,12 @@ $('#dev').onchange=async e=>{ST.dev=e.target.value;saveST();if(mic){closeMic();t
 const tgl=(id,k,fn)=>{const b=$(id),paint=()=>{b.textContent=ST[k]?'Sí':'No';b.classList.toggle('on',ST[k]);b.setAttribute('aria-pressed',ST[k])};b.onclick=()=>{ST[k]=!ST[k];saveST();paint();fn&&fn()};paint()};
 tgl('#mon','mon',()=>{if(monG)monG.gain.value=ST.mon?1:0});
 tgl('#monfx','monfx',()=>{routeMon();if(ST.monfx&&!ST.mon)toast('Activa también «Escuchar la entrada»')});
-tgl('#st2','st2',async()=>{refreshBtns();draw();if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}});
+const IMODES=[['mono','Mono'],['st','Estéreo en una pista'],['split','L y R en dos pistas']];
+function paintInModes(){const box=$('#inModes');if(!box)return;if(!box.childElementCount)IMODES.forEach(([k,t])=>{const b=document.createElement('button');b.dataset.k=k;b.textContent=t;
+    b.onclick=async()=>{ST.inMode=k;saveST();paintInModes();refreshBtns();draw();if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}};box.appendChild(b)});
+  box.querySelectorAll('button').forEach(b=>{const on=b.dataset.k===ST.inMode;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  $('#inModeT').textContent={mono:'Cada toma se graba en mono. Es lo normal con el micrófono del iPhone.',st:'Con una interfaz o un micrófono estéreo, la toma se guarda en estéreo en la pista armada (izquierda y derecha juntas). PAN funciona como balance.',split:'Con una interfaz de dos entradas, la izquierda va a la pista armada y la derecha a la de al lado, cada una en mono.'}[ST.inMode]}
+paintInModes();
 tgl('#keep','keep',()=>autoClose());
 tgl('#agc','agc',async()=>{if(mic){closeMic();try{await getMic()}catch(e){micFail(e)}}});
 const LOOKS=[['riso','Riso'],['auto','Automático'],['light','Claro'],['dark','Oscuro']];
@@ -673,9 +685,9 @@ $('#bAuto').onclick=async()=>{if(rec){toast('Ajusta la ganancia antes de grabar'
   const pk=autoPk/Math.pow(10,ST.gain/20);if(pk<1e-4){msg('No llegó sonido. Comprueba el micrófono.');return}
   ST.gain=Math.max(0,Math.min(40,Math.round(20*Math.log10(.45/pk))));paintGain();saveST();if(inG)inG.gain.setTargetAtTime(Math.pow(10,ST.gain/20),ctx.currentTime,.02);
   msg('Ganancia ajustada a +'+ST.gain+' dB.'+(ST.gain>=40?' Aun así llega muy flojo: acércate al micrófono.':''));if(!was)autoClose()};
-$('#aNorm').onclick=async()=>{const t=T[sel];if(!t.len)return;let m=0;for(let i=0;i<t.len;i++){const v=t.data[i]<0?-t.data[i]:t.data[i];if(v>m)m=v}
+$('#aNorm').onclick=async()=>{const t=T[sel];if(!t.len)return;let m=0;for(const a of [t.data,t.data2]){if(!a)continue;for(let i=0;i<t.len;i++){const v=a[i]<0?-a[i]:a[i];if(v>m)m=v}}
   if(m<1e-5){toast('La pista está en silencio');return}const g=.89/m;if(g<1.05){toast('La pista ya está a buen nivel');return}
-  if(playing)await stop();t.prev={d:t.data.slice(0,t.len),sr:t.sr};for(let i=0;i<t.len;i++)t.data[i]*=g;t.buf=null;t.pk=null;saveAud(sel);$('#aUndo').disabled=false;draw();
+  if(playing)await stop();t.prev=snap(t);for(let i=0;i<t.len;i++){t.data[i]*=g;if(t.data2)t.data2[i]*=g}t.buf=null;t.pk=null;saveAud(sel);draw();reTrack();
   toast('Pista '+(sel+1)+' subida '+(20*Math.log10(g)).toFixed(1)+' dB. Puedes deshacer.')};
 $('#bMic').onclick=async()=>{if(rec){toast('No se puede apagar mientras grabas');return}if(mic){closeMic();toast('Micrófono apagado')}else{try{await getMic();toast(ST.keep?'Micrófono encendido':'Micrófono encendido. Se apagará al terminar la próxima toma.')}catch(e){micFail(e)}}};
 
