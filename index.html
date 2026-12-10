@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-Dm9iYNZ+wIHZzqlO2Tz6gaBWCLkjNJdmq9o/qptGZ7I='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-2QAJ84vS4dl60JBEdNeydhNfVAnTwXcGmoirz+WfV7s='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -154,7 +154,8 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 
 <div class="sheet" id="shS"><div class="pn" role="dialog" aria-modal="true" aria-labelledby="sT">
 <div class="ph"><h2 id="sT">Sesiones</h2><button data-x>Cerrar</button></div>
-<div class="ac"><button id="sNew" class="dz">+ Nueva idea</button><button id="sImp">Importar sesión (.zip)</button></div>
+<div class="ac"><button id="sNew" class="dz">+ Nueva idea</button><button id="sImp">Importar sesión (.zip)</button><button id="sImpA">Importar grabaciones (iPod, notas de voz…)</button></div>
+<p class="st" id="impSt">«Importar grabaciones» crea una idea nueva por cada archivo (WAV, MP3, M4A, FLAC…), con el audio en la pista 1 y el nombre del archivo.</p>
 <ul class="sl" id="sList" style="margin-top:12px"></ul>
 </div></div>
 
@@ -220,12 +221,13 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.12 (9 dic 2026).</p>
+<p><b>Versión:</b> 1.13 (10 dic 2026).</p>
+<p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Licencia:</b> 4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a> (archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).</p>
 </div></div>
 <div class="tst" id="tst" role="status"></div>
-<input type="file" id="fi" accept="audio/*,video/*" hidden><input type="file" id="fz" accept=".zip,application/zip" hidden>
+<input type="file" id="fi" accept="audio/*,video/*" hidden><input type="file" id="fz" accept=".zip,application/zip" hidden><input type="file" id="fm" accept="audio/*,.wav,.mp3,.m4a,.flac,.aif,.aiff" multiple hidden>
 
 <script>
 {
@@ -608,6 +610,18 @@ document.querySelectorAll('[data-e]').forEach(b=>b.onclick=async()=>{
   catch(e){st.textContent=k==='mp3'?'No se pudo crear el MP3. Prueba con WAV.':'No se pudo exportar.'}
   document.querySelectorAll('[data-e]').forEach(x=>x.disabled=false)});
 $('#sImp').onclick=()=>$('#fz').click();
+$('#sImpA').onclick=()=>$('#fm').click();
+$('#fm').onchange=async()=>{const fs=[...$('#fm').files].filter(f=>f.size>0&&f.size<1.5e9);$('#fm').value='';if(!fs.length)return;ensure();if(playing)await stop();
+  const st=$('#impSt');let ok=0,bad=0,last=null;fs.sort((a,b)=>(a.lastModified||0)-(b.lastModified||0));
+  for(const [k,f] of fs.entries()){st.textContent='Importando '+(k+1)+' de '+fs.length+': '+f.name;
+    try{const ab=await ctx.decodeAudioData(await f.arrayBuffer()),n=ab.length,d=new Float32Array(n),nc=ab.numberOfChannels;
+      for(let c=0;c<nc;c++){const x=ab.getChannelData(c);for(let i=0;i<n;i++)d[i]+=x[i]/nc}
+      const when=f.lastModified||Date.now(),s2=norm({id:Date.now().toString(36)+k+Math.random().toString(36).slice(2,5),name:(f.name.replace(/\.[^.]+$/,'')||'Grabación').slice(0,80),created:when});
+      s2.dur=n/ab.sampleRate;s2.upd=Date.now();
+      await dput('aud',s2.id+':0',{d,sr:ab.sampleRate});for(let i=1;i<N;i++)await dput('aud',s2.id+':'+i,null);await dput('sess',s2.id,s2);ok++;last=s2.id}
+    catch(e){bad++}}
+  st.textContent=ok+(ok===1?' grabación importada':' grabaciones importadas')+(bad?' · '+bad+(bad===1?' no se pudo leer':' no se pudieron leer'):'')+'. Cada una es una idea nueva en esta lista.';
+  if(last){await listSessions();toast(ok+' importada'+(ok===1?'':'s'))}};
 $('#fz').onchange=async()=>{const f=$('#fz').files[0];$('#fz').value='';if(!f)return;if(f.size>1.5e9){toast('Archivo demasiado grande');return}ensure();
   try{const z=unzip(new Uint8Array(await f.arrayBuffer()));if(!z['session.json']||z['session.json'].length>1e5)throw 0;const js=JSON.parse(new TextDecoder().decode(z['session.json']));if(!js||js.app!=='cinta4'||typeof js!=='object')throw 0;js.name=String(js.name||'').slice(0,80);
     await stop();const s=norm({...js,id:Date.now().toString(36)+'i',name:js.name||f.name});
