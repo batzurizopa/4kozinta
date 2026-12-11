@@ -1,7 +1,7 @@
 // 4koZinta service worker: solo guarda en caché archivos de este mismo sitio para funcionar sin conexión.
 // Nunca ve ni guarda tus grabaciones (viven en IndexedDB, dentro del móvil).
-const C='4kozinta-v6';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./lame.min.js',
+const C='4kozinta-v7';
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./lame.min.js','./i18n.js',
 './archivo-latin-400-normal.woff2','./archivo-latin-600-normal.woff2','./archivo-latin-800-normal.woff2',
 './jetbrains-mono-latin-500-normal.woff2','./jetbrains-mono-latin-700-normal.woff2'];
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});

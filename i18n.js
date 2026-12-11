@@ -1,0 +1,1575 @@
+/* 4koZinta: itzulpenak / translations. Gakoa: jatorrizko testua (español). Balioak: [English, Català, Galego, Euskara]. */
+self.L10N={
+"Ayuda": [
+"Help",
+"Ajuda",
+"Axuda",
+"Laguntza"
+],
+"Ajustes": [
+"Settings",
+"Configuració",
+"Axustes",
+"Ezarpenak"
+],
+"Exportar": [
+"Export",
+"Exporta",
+"Exportar",
+"Esportatu"
+],
+"Sesiones": [
+"Sessions",
+"Sessions",
+"Sesións",
+"Saioak"
+],
+"Sesión": [
+"Session",
+"Sessió",
+"Sesión",
+"Saioa"
+],
+"+ Nueva idea": [
+"+ New idea",
+"+ Idea nova",
+"+ Nova idea",
+"+ Ideia berria"
+],
+"Cinta: toca o arrastra para mover el cabezal": [
+"Tape: tap or drag to move the playhead",
+"Cinta: toca o arrossega per moure el capçal",
+"Cinta: toca ou arrastra para mover o cabezal",
+"Zinta: ukitu edo arrastatu burua mugitzeko"
+],
+"Volver al inicio": [
+"Back to start",
+"Torna a l'inici",
+"Volver ao inicio",
+"Hasierara itzuli"
+],
+"Reproducir": [
+"Play",
+"Reprodueix",
+"Reproducir",
+"Jo"
+],
+"Parar": [
+"Stop",
+"Atura",
+"Parar",
+"Gelditu"
+],
+"Grabar": [
+"Record",
+"Grava",
+"Gravar",
+"Grabatu"
+],
+"Marcar inicio del bucle": [
+"Set loop start",
+"Marca l'inici del bucle",
+"Marcar inicio do bucle",
+"Bucle-aren hasiera markatu"
+],
+"Marcar final del bucle": [
+"Set loop end",
+"Marca el final del bucle",
+"Marcar final do bucle",
+"Bucle-aren amaiera markatu"
+],
+"Bucle": [
+"Loop",
+"Bucle",
+"Bucle",
+"Bucle"
+],
+"Metrónomo": [
+"Metronome",
+"Metrònom",
+"Metrónomo",
+"Metronomoa"
+],
+"Clic": [
+"Click",
+"Clic",
+"Clic",
+"Klik"
+],
+"Tempo y compás": [
+"Tempo and meter",
+"Tempo i compàs",
+"Tempo e compás",
+"Tenpoa eta konpasa"
+],
+"Cuenta": [
+"Count",
+"Compte",
+"Conta",
+"Kontaketa"
+],
+"Micrófono": [
+"Microphone",
+"Micròfon",
+"Micrófono",
+"Mikrofonoa"
+],
+"ENTRADA": [
+"INPUT",
+"ENTRADA",
+"ENTRADA",
+"SARRERA"
+],
+"GANANCIA": [
+"GAIN",
+"GUANY",
+"GANANCIA",
+"IRABAZIA"
+],
+"Ganancia de entrada en dB": [
+"Input gain in dB",
+"Guany d'entrada en dB",
+"Ganancia de entrada en dB",
+"Sarrerako irabazia dB-tan"
+],
+"Hecho": [
+"Done",
+"Fet",
+"Feito",
+"Eginda"
+],
+"Importar audio": [
+"Import audio",
+"Importa àudio",
+"Importar audio",
+"Audioa inportatu"
+],
+"Deshacer": [
+"Undo",
+"Desfés",
+"Desfacer",
+"Desegin"
+],
+"Subir volumen (normalizar)": [
+"Raise volume (normalize)",
+"Puja el volum (normalitza)",
+"Subir volume (normalizar)",
+"Bolumena igo (normalizatu)"
+],
+"Borrar pista": [
+"Clear track",
+"Esborra la pista",
+"Borrar pista",
+"Pista ezabatu"
+],
+"Doblar en estéreo hacia…": [
+"Double in stereo to…",
+"Dobla en estèreo cap a…",
+"Dobrar en estéreo cara a…",
+"Estereoan bikoiztu hona…"
+],
+"Retraso de la copia": [
+"Copy delay",
+"Retard de la còpia",
+"Atraso da copia",
+"Kopiaren atzerapena"
+],
+"Retraso de la copia en milisegundos": [
+"Copy delay in milliseconds",
+"Retard de la còpia en mil·lisegons",
+"Atraso da copia en milisegundos",
+"Kopiaren atzerapena milisegundotan"
+],
+"Copiar esta pista en…": [
+"Copy this track to…",
+"Copia aquesta pista a…",
+"Copiar esta pista en…",
+"Pista hau hona kopiatu…"
+],
+"Fusionar esta pista en…": [
+"Merge this track into…",
+"Fusiona aquesta pista a…",
+"Fusionar esta pista en…",
+"Pista hau honekin fusionatu…"
+],
+"Fusionar mezcla las dos pistas con sus efectos en la pista de destino y deja esta libre para seguir grabando.": [
+"Merge mixes both tracks, with their effects, into the destination track and frees this one so you can keep recording.",
+"Fusionar mescla les dues pistes amb els seus efectes a la pista de destinació i deixa aquesta lliure per continuar gravant.",
+"Fusionar mestura as dúas pistas cos seus efectos na pista de destino e deixa esta libre para seguir gravando.",
+"Fusionatzeak bi pistak beren efektuekin nahasten ditu helburuko pistan, eta hau libre uzten du grabatzen jarraitzeko."
+],
+"Master": [
+"Master",
+"Master",
+"Master",
+"Master"
+],
+"VARI cambia velocidad y tono a la vez, como una cinta. Si grabas con VARI movido, al volver a 0 la toma sonará más grave o más aguda. El eco de cinta y el muelle se alimentan con el potenciómetro ECO de cada pista.": [
+"VARI changes speed and pitch together, like tape. If you record with VARI moved, the take will sound lower or higher when you set it back to 0. The tape echo and the spring are fed by each track's ECHO knob.",
+"VARI canvia la velocitat i el to alhora, com una cinta. Si graves amb VARI mogut, en tornar a 0 la presa sonarà més greu o més aguda. L'eco de cinta i la molla s'alimenten amb el potenciòmetre ECO de cada pista.",
+"VARI cambia velocidade e ton á vez, coma unha cinta. Se gravas con VARI movido, ao volver a 0 a toma soará máis grave ou máis aguda. O eco de cinta e a mola aliméntanse co potenciómetro ECO de cada pista.",
+"VARI-k abiadura eta tonua batera aldatzen ditu, zinta batek bezala. VARI mugituta grabatzen baduzu, 0-ra itzultzean toma baxuago edo altuago entzungo da. Zinta-ekoa eta muellea pista bakoitzeko ECO potentziometroarekin elikatzen dira."
+],
+"Cerrar": [
+"Close",
+"Tanca",
+"Pechar",
+"Itxi"
+],
+"Importar sesión (.zip)": [
+"Import session (.zip)",
+"Importa una sessió (.zip)",
+"Importar sesión (.zip)",
+"Saioa inportatu (.zip)"
+],
+"Importar grabaciones (iPod, notas de voz…)": [
+"Import recordings (iPod, voice memos…)",
+"Importa gravacions (iPod, notes de veu…)",
+"Importar gravacións (iPod, notas de voz…)",
+"Grabazioak inportatu (iPod, ahots-oharrak…)"
+],
+"«Importar grabaciones» crea una idea nueva por cada archivo (WAV, MP3, M4A, FLAC…), con el audio en la pista 1 y el nombre del archivo.": [
+"“Import recordings” creates a new idea for each file (WAV, MP3, M4A, FLAC…), with the audio on track 1 and the file's name.",
+"«Importa gravacions» crea una idea nova per cada fitxer (WAV, MP3, M4A, FLAC…), amb l'àudio a la pista 1 i el nom del fitxer.",
+"«Importar gravacións» crea unha idea nova por cada ficheiro (WAV, MP3, M4A, FLAC…), co audio na pista 1 e o nome do ficheiro.",
+"«Grabazioak inportatu»-k ideia berri bat sortzen du fitxategi bakoitzeko (WAV, MP3, M4A, FLAC…), audioa 1. pistan eta fitxategiaren izenarekin."
+],
+"Mezcla estéreo": [
+"Stereo mix",
+"Mescla estèreo",
+"Mestura estéreo",
+"Nahasketa estereoa"
+],
+"WAV 24 bits": [
+"WAV 24-bit",
+"WAV 24 bits",
+"WAV 24 bits",
+"WAV 24 bit"
+],
+"Cada pista por separado": [
+"Each track separately",
+"Cada pista per separat",
+"Cada pista por separado",
+"Pista bakoitza bere aldetik"
+],
+"Pistas en WAV (.zip)": [
+"Tracks as WAV (.zip)",
+"Pistes en WAV (.zip)",
+"Pistas en WAV (.zip)",
+"Pistak WAV-en (.zip)"
+],
+"Sesión completa": [
+"Whole session",
+"Sessió completa",
+"Sesión completa",
+"Saio osoa"
+],
+"Sesión (.zip)": [
+"Session (.zip)",
+"Sessió (.zip)",
+"Sesión (.zip)",
+"Saioa (.zip)"
+],
+"La sesión incluye las cuatro pistas sin efectos y todos los ajustes; se puede volver a importar en 4koZinta.": [
+"The session includes the four tracks without effects and all settings; it can be imported back into 4koZinta.",
+"La sessió inclou les quatre pistes sense efectes i tots els ajustos; es pot tornar a importar a 4koZinta.",
+"A sesión inclúe as catro pistas sen efectos e todos os axustes; pódese volver importar en 4koZinta.",
+"Saioak lau pistak efekturik gabe eta ezarpen guztiak ditu; 4koZinta-n berriro inporta daiteke."
+],
+"Guardar": [
+"Save",
+"Desa",
+"Gardar",
+"Gorde"
+],
+"Aspecto": [
+"Look",
+"Aspecte",
+"Aspecto",
+"Itxura"
+],
+"Entrada de audio": [
+"Audio input",
+"Entrada d'àudio",
+"Entrada de audio",
+"Audio-sarrera"
+],
+"Entrada": [
+"Input",
+"Entrada",
+"Entrada",
+"Sarrera"
+],
+"Micrófono por defecto": [
+"Default microphone",
+"Micròfon per defecte",
+"Micrófono predeterminado",
+"Mikrofono lehenetsia"
+],
+"Permitir micrófono": [
+"Allow microphone",
+"Permet el micròfon",
+"Permitir micrófono",
+"Mikrofonoa baimendu"
+],
+"Escuchar la entrada mientras grabas (solo con auriculares con cable)": [
+"Hear the input while recording (wired headphones only)",
+"Escolta l'entrada mentre graves (només amb auriculars amb cable)",
+"Escoitar a entrada mentres gravas (só con auriculares con cable)",
+"Sarrera entzun grabatzen duzun bitartean (kabledun entzungailuekin bakarrik)"
+],
+"No": [
+"No",
+"No",
+"Non",
+"Ez"
+],
+"Sí": [
+"Yes",
+"Sí",
+"Si",
+"Bai"
+],
+"Escucharla con los efectos de la pista armada: eco, muelle, EQ, compresor… La toma se graba limpia, sin efectos.": [
+"Hear it with the armed track's effects: echo, spring, EQ, compressor… The take is recorded clean, without effects.",
+"Escolta-la amb els efectes de la pista armada: eco, molla, EQ, compressor… La presa es grava neta, sense efectes.",
+"Escoitala cos efectos da pista armada: eco, mola, EQ, compresor… A toma grávase limpa, sen efectos.",
+"Pista armatuaren efektuekin entzun: ekoa, muellea, EQ, konpresorea… Toma garbi grabatzen da, efekturik gabe."
+],
+"Dejar el micro abierto entre tomas. Si no, solo se enciende mientras grabas y se apaga al terminar.": [
+"Keep the mic open between takes. Otherwise it only turns on while recording and off when you finish.",
+"Deixa el micro obert entre preses. Si no, només s'encén mentre graves i s'apaga en acabar.",
+"Deixar o micro aberto entre tomas. Se non, só se acende mentres gravas e apágase ao rematar.",
+"Mikroa irekita utzi tomen artean. Bestela, grabatzen ari zarenean bakarrik pizten da eta amaitzean itzaltzen da."
+],
+"También puedes encenderlo o apagarlo cuando quieras con el botón MIC, junto al medidor de entrada. Al salir de la app, el micro se apaga siempre.": [
+"You can also turn it on or off any time with the MIC button, next to the input meter. When you leave the app, the mic always turns off.",
+"També el pots encendre o apagar quan vulguis amb el botó MIC, al costat del mesurador d'entrada. En sortir de l'app, el micro s'apaga sempre.",
+"Tamén podes acendelo ou apagalo cando queiras co botón MIC, xunto ao medidor de entrada. Ao saír da app, o micro apágase sempre.",
+"MIC botoiarekin ere piztu edo itzal dezakezu nahi duzunean, sarrera-neurgailuaren ondoan. App-etik irtetean, mikroa beti itzaltzen da."
+],
+"Control automático de nivel del iPhone (sube las partes flojas y baja las fuertes; útil para voz, peor para música)": [
+"Phone automatic level control (raises quiet parts and lowers loud ones; good for voice, worse for music)",
+"Control automàtic de nivell del telèfon (puja les parts fluixes i abaixa les fortes; útil per a veu, pitjor per a música)",
+"Control automático de nivel do teléfono (sobe as partes febles e baixa as fortes; útil para voz, peor para música)",
+"Telefonoaren maila-kontrol automatikoa (zati ahulak igo eta indartsuak jaisten ditu; ahotserako ona, musikarako okerragoa)"
+],
+"Interfaz de dos entradas": [
+"Two-input interface",
+"Interfície de dues entrades",
+"Interface de dúas entradas",
+"Bi sarrerako interfazea"
+],
+"Latencia": [
+"Latency",
+"Latència",
+"Latencia",
+"Latentzia"
+],
+"Compensación de latencia en milisegundos": [
+"Latency compensation in milliseconds",
+"Compensació de latència en mil·lisegons",
+"Compensación de latencia en milisegundos",
+"Latentziaren konpentsazioa milisegundotan"
+],
+"Calibrar": [
+"Calibrate",
+"Calibra",
+"Calibrar",
+"Kalibratu"
+],
+"Calibrar: quita los auriculares, sube el volumen y deja el móvil quieto. Sonarán 6 clics y 4koZinta medirá el retraso para que las tomas encajen con lo que ya hay grabado.": [
+"Calibrate: remove your headphones, turn the volume up and keep the phone still. 6 clicks will play and 4koZinta will measure the delay so takes line up with what is already recorded.",
+"Calibra: treu-te els auriculars, puja el volum i deixa el mòbil quiet. Sonaran 6 clics i 4koZinta mesurarà el retard perquè les preses encaixin amb el que ja hi ha gravat.",
+"Calibrar: quita os auriculares, sobe o volume e deixa o móbil quieto. Soarán 6 clics e 4koZinta medirá o atraso para que as tomas encaixen co que xa hai gravado.",
+"Kalibratu: kendu entzungailuak, igo bolumena eta utzi mugikorra geldi. 6 klik entzungo dira eta 4koZinta-k atzerapena neurtuko du, tomak lehendik grabatutakoarekin bat etor daitezen."
+],
+"Instalar en el móvil": [
+"Install on your phone",
+"Instal·la al mòbil",
+"Instalar no móbil",
+"Mugikorrean instalatu"
+],
+"En el iPhone, abre esta página en Safari, toca Compartir y luego «Añadir a pantalla de inicio». Se abrirá como una app, a pantalla completa y sin conexión.": [
+"On iPhone, open this page in Safari, tap Share and then “Add to Home Screen”. It will open like an app, full screen and offline.",
+"A l'iPhone, obre aquesta pàgina a Safari, toca Comparteix i després «Afegeix a la pantalla d'inici». S'obrirà com una app, a pantalla completa i sense connexió.",
+"No iPhone, abre esta páxina en Safari, toca Compartir e despois «Engadir á pantalla de inicio». Abrirase coma unha app, a pantalla completa e sen conexión.",
+"iPhone-n, ireki orri hau Safari-n, sakatu Partekatu eta gero «Gehitu hasierako pantailan». App bat bezala irekiko da, pantaila osoan eta konexiorik gabe."
+],
+"Tempo y bucle": [
+"Tempo and loop",
+"Tempo i bucle",
+"Tempo e bucle",
+"Tenpoa eta bucle-a"
+],
+"Bajar tempo": [
+"Tempo down",
+"Abaixa el tempo",
+"Baixar tempo",
+"Tenpoa jaitsi"
+],
+"Tempo en BPM": [
+"Tempo in BPM",
+"Tempo en BPM",
+"Tempo en BPM",
+"Tenpoa BPM-tan"
+],
+"Subir tempo": [
+"Tempo up",
+"Puja el tempo",
+"Subir tempo",
+"Tenpoa igo"
+],
+"Tap tempo": [
+"Tap tempo",
+"Tap tempo",
+"Tap tempo",
+"Tap tempo"
+],
+"Compás": [
+"Meter",
+"Compàs",
+"Compás",
+"Konpasa"
+],
+"Volumen del clic": [
+"Click volume",
+"Volum del clic",
+"Volume do clic",
+"Klikaren bolumena"
+],
+"Duración del bucle": [
+"Loop length",
+"Durada del bucle",
+"Duración do bucle",
+"Bucle-aren iraupena"
+],
+"Escuchar el clic sin reproducir": [
+"Hear the click without playing",
+"Escolta el clic sense reproduir",
+"Escoitar o clic sen reproducir",
+"Klika entzun erreproduzitu gabe"
+],
+"Escuchar": [
+"Listen",
+"Escolta",
+"Escoitar",
+"Entzun"
+],
+"Toca «Tap tempo» al ritmo de la canción (4 toques o más). El primer tiempo de cada compás suena más agudo. «Cuenta» toca un compás entero antes de empezar a grabar.": [
+"Tap “Tap tempo” in time with the song (4 taps or more). The first beat of each bar sounds higher. “Count” plays a whole bar before recording starts.",
+"Toca «Tap tempo» al ritme de la cançó (4 tocs o més). El primer temps de cada compàs sona més agut. «Compte» toca un compàs sencer abans de començar a gravar.",
+"Toca «Tap tempo» ao ritmo da canción (4 toques ou máis). O primeiro tempo de cada compás soa máis agudo. «Conta» toca un compás enteiro antes de comezar a gravar.",
+"Sakatu «Tap tempo» abestiaren erritmoan (4 aldiz edo gehiago). Konpas bakoitzaren lehen denbora altuago entzuten da. «Kontaketa»-k konpas oso bat jotzen du grabatzen hasi aurretik."
+],
+"Cómo se usa": [
+"How to use it",
+"Com s'utilitza",
+"Como se usa",
+"Nola erabili"
+],
+"Captura rápida:": [
+"Quick capture:",
+"Captura ràpida:",
+"Captura rápida:",
+"Harrapaketa azkarra:"
+],
+"pulsa ● y graba. Si no hay pista armada, se arma la primera libre. «+ Nueva idea» abre una sesión vacía; cada idea queda guardada en Sesiones.": [
+"press ● and record. If no track is armed, the first free one is armed. “+ New idea” opens an empty session; every idea is kept in Sessions.",
+"prem ● i grava. Si no hi ha cap pista armada, s'arma la primera lliure. «+ Idea nova» obre una sessió buida; cada idea queda desada a Sessions.",
+"preme ● e grava. Se non hai pista armada, ármase a primeira libre. «+ Nova idea» abre unha sesión baleira; cada idea queda gardada en Sesións.",
+"sakatu ● eta grabatu. Pistarik armatuta ez badago, lehen pista librea armatzen da. «+ Ideia berria»-k saio huts bat irekitzen du; ideia bakoitza Saioak-en gordetzen da."
+],
+"Overdub:": [
+"Overdub:",
+"Overdub:",
+"Overdub:",
+"Overdub-a:"
+],
+"arma otra pista con R y pulsa ●. Escucharás lo grabado mientras tocas. Usa auriculares con cable: los Bluetooth añaden retraso.": [
+"arm another track with R and press ●. You will hear what's recorded while you play. Use wired headphones: wireless ones add delay.",
+"arma una altra pista amb R i prem ●. Sentiràs el que s'ha gravat mentre toques. Fes servir auriculars amb cable: els sense fil afegeixen retard.",
+"arma outra pista con R e preme ●. Escoitarás o gravado mentres tocas. Usa auriculares con cable: os sen fíos engaden atraso.",
+"armatu beste pista bat R-rekin eta sakatu ●. Grabatutakoa entzungo duzu jotzen duzun bitartean. Erabili kabledun entzungailuak: hari gabekoek atzerapena gehitzen dute."
+],
+"Pinchar (punch-in):": [
+"Punch-in:",
+"Punch-in:",
+"Punch-in:",
+"Pinchadoa (punch-in):"
+],
+"mientras suena, pulsa ● en el punto donde quieras regrabar y vuelve a pulsarlo para salir. Solo se sustituye ese tramo.": [
+"while it plays, press ● where you want to re-record and press it again to get out. Only that stretch is replaced.",
+"mentre sona, prem ● al punt on vulguis tornar a gravar i torna-hi a prémer per sortir. Només se substitueix aquest tram.",
+"mentres soa, preme ● no punto onde queiras regravar e vólvea premer para saír. Só se substitúe ese tramo.",
+"jotzen ari den bitartean, sakatu ● berriro grabatu nahi duzun puntuan eta sakatu berriro irteteko. Zati hori bakarrik ordezten da."
+],
+"Bucle:": [
+"Loop:",
+"Bucle:",
+"Bucle:",
+"Bucle-a:"
+],
+"se ajusta al tempo. En el botón del tempo eliges la duración: 1, 2, 4, 8 o 16 compases, o «Libre». Pulsa A mientras suena: el bucle empieza en el compás más cercano y termina solo. B ajusta la duración al compás donde lo pulses. En «Libre», A y B marcan los puntos exactos. Si grabas con el bucle activo, la toma se corta sola al llegar a B.": [
+"it follows the tempo. On the tempo button you choose its length: 1, 2, 4, 8 or 16 bars, or “Free”. Press A while playing: the loop starts at the nearest bar and ends by itself. B sets the length to the bar where you press it. In “Free”, A and B mark the exact points. If you record with the loop on, the take stops by itself at B.",
+"s'ajusta al tempo. Al botó del tempo tries la durada: 1, 2, 4, 8 o 16 compassos, o «Lliure». Prem A mentre sona: el bucle comença al compàs més proper i acaba sol. B ajusta la durada al compàs on el premis. En «Lliure», A i B marquen els punts exactes. Si graves amb el bucle actiu, la presa es talla sola en arribar a B.",
+"axústase ao tempo. No botón do tempo escolles a duración: 1, 2, 4, 8 ou 16 compases, ou «Libre». Preme A mentres soa: o bucle comeza no compás máis próximo e remata só. B axusta a duración ao compás onde o premas. En «Libre», A e B marcan os puntos exactos. Se gravas co bucle activo, a toma córtase soa ao chegar a B.",
+"tenpora egokitzen da. Tenpoaren botoian iraupena aukeratzen duzu: 1, 2, 4, 8 edo 16 konpas, edo «Libre». Sakatu A jotzen ari dela: bucle-a konpas hurbilenean hasten da eta berez amaitzen da. B-k iraupena sakatzen duzun konpasera egokitzen du. «Libre»-n, A eta B-k puntu zehatzak markatzen dituzte. Bucle-a aktibo dagoela grabatzen baduzu, toma berez mozten da B-ra iristean."
+],
+"Armar no es grabar:": [
+"Arming is not recording:",
+"Armar no és gravar:",
+"Armar non é gravar:",
+"Armatzea ez da grabatzea:"
+],
+"R solo elige la pista de destino (lo ves en «ENTRADA → P1»). ▶ solo reproduce; para grabar pulsa ●.": [
+"R only picks the destination track (you see it in “INPUT → P1”). ▶ only plays; to record press ●.",
+"R només tria la pista de destinació (ho veus a «ENTRADA → P1»). ▶ només reprodueix; per gravar prem ●.",
+"R só escolle a pista de destino (veso en «ENTRADA → P1»). ▶ só reproduce; para gravar preme ●.",
+"R-k helburuko pista aukeratzen du bakarrik («SARRERA → P1»-en ikusten duzu). ▶-k jo bakarrik egiten du; grabatzeko sakatu ●."
+],
+"Metrónomo:": [
+"Metronome:",
+"Metrònom:",
+"Metrónomo:",
+"Metronomoa:"
+],
+"«Clic» lo enciende. El botón del tempo abre tap tempo, compás (4/4, 3/4, 2/4, 6/8), volumen y escucha previa. «Cuenta» toca un compás antes de grabar.": [
+"“Click” turns it on. The tempo button opens tap tempo, meter (4/4, 3/4, 2/4, 6/8), volume and preview. “Count” plays one bar before recording.",
+"«Clic» l'encén. El botó del tempo obre tap tempo, compàs (4/4, 3/4, 2/4, 6/8), volum i escolta prèvia. «Compte» toca un compàs abans de gravar.",
+"«Clic» acéndeo. O botón do tempo abre tap tempo, compás (4/4, 3/4, 2/4, 6/8), volume e escoita previa. «Conta» toca un compás antes de gravar.",
+"«Klik»-ek pizten du. Tenpoaren botoiak tap tempo, konpasa (4/4, 3/4, 2/4, 6/8), bolumena eta aurre-entzunaldia irekitzen ditu. «Kontaketa»-k konpas bat jotzen du grabatu aurretik."
+],
+"Ganancia:": [
+"Gain:",
+"Guany:",
+"Ganancia:",
+"Irabazia:"
+],
+"como el TRIM de una mesa de grabación. Sube GANANCIA hasta que la barra de entrada llegue a unos dos tercios al tocar fuerte, sin que salga CLIP. «Auto» la ajusta sola: pulsa y toca o canta lo más fuerte que vayas a hacerlo durante 3 segundos. Si una toma ya grabada quedó baja, abre su canal y pulsa «Subir volumen».": [
+"like the TRIM on a recording desk. Raise GAIN until the input bar reaches about two thirds when you play loud, without CLIP showing. “Auto” sets it for you: press it and play or sing as loud as you will for 3 seconds. If a recorded take came out low, open its channel and press “Raise volume”.",
+"com el TRIM d'una taula de gravació. Puja GUANY fins que la barra d'entrada arribi a uns dos terços quan toques fort, sense que surti CLIP. «Auto» l'ajusta sol: prem i toca o canta tan fort com ho faràs durant 3 segons. Si una presa gravada ha quedat baixa, obre'n el canal i prem «Puja el volum».",
+"coma o TRIM dunha mesa de gravación. Sobe GANANCIA ata que a barra de entrada chegue a uns dous terzos ao tocar forte, sen que saia CLIP. «Auto» axústaa soa: preme e toca ou canta o máis forte que vaias facelo durante 3 segundos. Se unha toma xa gravada quedou baixa, abre a súa canle e preme «Subir volume».",
+"grabazio-mahai baten TRIM-a bezala. Igo IRABAZIA sarrera-barra bi herenetara iritsi arte indartsu jotzean, CLIP agertu gabe. «Auto»-k berez doitzen du: sakatu eta jo edo abestu ahalik eta ozenen 3 segundoz. Grabatutako toma bat baxu geratu bada, ireki bere kanala eta sakatu «Bolumena igo»."
+],
+"Micrófono:": [
+"Microphone:",
+"Micròfon:",
+"Micrófono:",
+"Mikrofonoa:"
+],
+"por defecto solo está encendido mientras grabas (el iPhone muestra un punto naranja). El botón MIC lo enciende o apaga cuando quieras; en Ajustes puedes dejarlo abierto entre tomas.": [
+"by default it is only on while you record (the phone shows an orange dot). The MIC button turns it on or off whenever you like; in Settings you can keep it open between takes.",
+"per defecte només està encès mentre graves (el telèfon mostra un punt taronja). El botó MIC l'encén o l'apaga quan vulguis; a Configuració el pots deixar obert entre preses.",
+"por defecto só está acendido mentres gravas (o teléfono amosa un punto laranxa). O botón MIC acéndeo ou apágao cando queiras; en Axustes podes deixalo aberto entre tomas.",
+"berez grabatzen ari zarenean bakarrik dago piztuta (telefonoak puntu laranja bat erakusten du). MIC botoiak nahi duzunean pizten edo itzaltzen du; Ezarpenetan tomen artean irekita utz dezakezu."
+],
+"Escucharte con efectos:": [
+"Hearing yourself with effects:",
+"Escoltar-te amb efectes:",
+"Escoitarte con efectos:",
+"Zeure burua efektuekin entzun:"
+],
+"en Ajustes puedes oír la entrada con el eco, el muelle y la EQ de la pista armada. La toma se graba limpia.": [
+"in Settings you can hear the input with the armed track's echo, spring and EQ. The take is recorded clean.",
+"a Configuració pots sentir l'entrada amb l'eco, la molla i l'EQ de la pista armada. La presa es grava neta.",
+"en Axustes podes oír a entrada co eco, a mola e a EQ da pista armada. A toma grávase limpa.",
+"Ezarpenetan sarrera pista armatuaren ekoarekin, muellearekin eta EQ-arekin entzun dezakezu. Toma garbi grabatzen da."
+],
+"Mono o estéreo:": [
+"Mono or stereo:",
+"Mono o estèreo:",
+"Mono ou estéreo:",
+"Mono edo estereo:"
+],
+"cada pista tiene un botón MONO/ESTÉREO. En estéreo, con una interfaz o un micrófono estéreo, la toma queda en esa pista con L y R juntas, y el canal muestra dos medidores, L y R. Pasar una pista estéreo a MONO mezcla L y R (se puede deshacer). Para mandar cada entrada de una interfaz a una pista distinta, usa Ajustes › «L y R en dos pistas». El micrófono del iPhone es mono.": [
+"each track has a MONO/STEREO button. In stereo, with an interface or a stereo mic, the take goes on that track with L and R together, and the channel shows two meters, L and R. Switching a stereo track to MONO mixes L and R (can be undone). To send each input of an interface to a different track, use Settings › “L and R on two tracks”. The phone's built-in mic is mono.",
+"cada pista té un botó MONO/ESTÈREO. En estèreo, amb una interfície o un micròfon estèreo, la presa queda en aquella pista amb L i R juntes, i el canal mostra dos mesuradors, L i R. Passar una pista estèreo a MONO mescla L i R (es pot desfer). Per enviar cada entrada d'una interfície a una pista diferent, fes servir Configuració › «L i R en dues pistes». El micròfon del telèfon és mono.",
+"cada pista ten un botón MONO/ESTÉREO. En estéreo, cunha interface ou un micrófono estéreo, a toma queda nesa pista con L e R xuntas, e a canle amosa dous medidores, L e R. Pasar unha pista estéreo a MONO mestura L e R (pódese desfacer). Para mandar cada entrada dunha interface a unha pista distinta, usa Axustes › «L e R en dúas pistas». O micrófono do teléfono é mono.",
+"pista bakoitzak MONO/ESTEREO botoi bat du. Estereoan, interfaze edo mikrofono estereo batekin, toma pista horretan geratzen da L eta R batera, eta kanalak bi neurgailu erakusten ditu, L eta R. Pista estereo bat MONO-ra pasatzean L eta R nahasten dira (desegin daiteke). Interfaze bateko sarrera bakoitza pista desberdin batera bidaltzeko, erabili Ezarpenak › «L eta R bi pistatan». Telefonoaren mikrofonoa monoa da."
+],
+"Canal:": [
+"Channel:",
+"Canal:",
+"Canle:",
+"Kanala:"
+],
+"toca el número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (casete de 4 pistas clásico: satura suave, realza graves en torno a 90 Hz, oscurece los agudos y añade un ligero wow/flutter) y ECO (envío al eco con muelle; los valores bajos son sutiles). También: importar audio, deshacer, borrar y fusionar.": [
+"tap the track number. PAN, HPF filter, COMP, LOW, MID, HIGH, DRIVE (saturation), TAPE (classic 4-track cassette: soft saturation, a low boost around 90 Hz, darker highs and a light wow/flutter) and ECHO (send to the echo with spring; low values are subtle). Also: import audio, undo, clear and merge.",
+"toca el número de pista. PAN, filtre HPF, COMP, GREUS, MITJOS, AGUTS, DRIVE (saturació), CINTA (casset de 4 pistes clàssic: satura suau, realça els greus al voltant de 90 Hz, enfosqueix els aguts i afegeix un lleuger wow/flutter) i ECO (enviament a l'eco amb molla; els valors baixos són subtils). També: importa àudio, desfés, esborra i fusiona.",
+"toca o número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (casete de 4 pistas clásico: satura suave, realza os graves arredor de 90 Hz, escurece os agudos e engade un lixeiro wow/flutter) e ECO (envío ao eco con mola; os valores baixos son sutís). Tamén: importar audio, desfacer, borrar e fusionar.",
+"ukitu pistaren zenbakia. PAN, HPF iragazkia, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturazioa), CINTA (4 pistako kasete klasikoa: saturazio leuna, grabeak 90 Hz inguruan indartzen ditu, agudoak iluntzen ditu eta wow/flutter arina gehitzen du) eta ECO (eko eta muellera bidalketa; balio baxuak leunak dira). Baita ere: audioa inportatu, desegin, ezabatu eta fusionatu."
+],
+"Master:": [
+"Master:",
+"Master:",
+"Master:",
+"Master-a:"
+],
+"VARI (varispeed), tiempo, repeticiones y nivel del eco, muelle y retorno.": [
+"VARI (varispeed), echo time, repeats and level, spring and return.",
+"VARI (varispeed), temps, repeticions i nivell de l'eco, molla i retorn.",
+"VARI (varispeed), tempo, repeticións e nivel do eco, mola e retorno.",
+"VARI (varispeed), ekoaren denbora, errepikapenak eta maila, muellea eta itzulera."
+],
+"Doblar en estéreo:": [
+"Stereo doubling:",
+"Doblar en estèreo:",
+"Dobrar en estéreo:",
+"Estereoan bikoiztu:"
+],
+"en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una copia que va exactamente a tiempo pero con la fase cambiada, y abre las dos a izquierda y derecha. Si quieres que suene más a «tocado dos veces», sube «Retraso de la copia» (0–40 ms). «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.": [
+"in a track's channel, “Double in stereo to…” makes a copy on another track that is exactly in time but with its phase changed, and pans the two left and right. For more of a “played twice” sound, raise “Copy delay” (0–40 ms). “Copy this track to…” makes an exact copy. Both can be undone on the destination track.",
+"al canal d'una pista, «Dobla en estèreo cap a…» crea en una altra pista una còpia que va exactament a temps però amb la fase canviada, i obre les dues a esquerra i dreta. Si vols que soni més a «tocat dues vegades», puja «Retard de la còpia» (0–40 ms). «Copia aquesta pista a…» fa una còpia exacta. Totes dues es poden desfer a la pista de destinació.",
+"na canle dunha pista, «Dobrar en estéreo cara a…» crea noutra pista unha copia que vai exactamente a tempo pero coa fase cambiada, e abre as dúas a esquerda e dereita. Se queres que soe máis a «tocado dúas veces», sobe «Atraso da copia» (0–40 ms). «Copiar esta pista en…» fai unha copia exacta. Ambas se poden desfacer na pista de destino.",
+"pista baten kanalean, «Estereoan bikoiztu hona…»-k beste pista batean kopia bat sortzen du, denboran zehatz baina fasea aldatuta, eta biak ezkerrera eta eskuinera irekitzen ditu. «Bi aldiz jota» gehiago entzun dadin, igo «Kopiaren atzerapena» (0–40 ms). «Pista hau hona kopiatu…»-k kopia zehatza egiten du. Biak desegin daitezke helburuko pistan."
+],
+"Mandos:": [
+"Knobs:",
+"Comandaments:",
+"Mandos:",
+"Kontrolak:"
+],
+"arrastra arriba o abajo. Doble toque devuelve el valor inicial.": [
+"drag up or down. Double tap restores the default value.",
+"arrossega amunt o avall. Un doble toc torna el valor inicial.",
+"arrastra arriba ou abaixo. Un dobre toque devolve o valor inicial.",
+"arrastatu gora edo behera. Ukitu bikoitzak hasierako balioa itzultzen du."
+],
+"Cinta:": [
+"Tape:",
+"Cinta:",
+"Cinta:",
+"Zinta:"
+],
+"toca o arrastra para mover el cabezal.": [
+"tap or drag to move the playhead.",
+"toca o arrossega per moure el capçal.",
+"toca ou arrastra para mover o cabezal.",
+"ukitu edo arrastatu burua mugitzeko."
+],
+"Exportar:": [
+"Export:",
+"Exporta:",
+"Exportar:",
+"Esportatu:"
+],
+"mezcla en WAV o MP3, cada pista en WAV o la sesión entera.": [
+"mix as WAV or MP3, each track as WAV, or the whole session.",
+"mescla en WAV o MP3, cada pista en WAV o la sessió sencera.",
+"mestura en WAV ou MP3, cada pista en WAV ou a sesión enteira.",
+"nahasketa WAV edo MP3-n, pista bakoitza WAV-en edo saio osoa."
+],
+"Privacidad:": [
+"Privacy:",
+"Privadesa:",
+"Privacidade:",
+"Pribatutasuna:"
+],
+"tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.": [
+"your recordings stay on this phone only. 4koZinta sends nothing to any server, uses no accounts, ads or analytics, and works offline. They only leave the phone when you export them. If you clear the browser's data or remove the app, they are deleted too: export important sessions as a backup.",
+"les teves gravacions només es queden en aquest mòbil. 4koZinta no envia res a cap servidor, no fa servir comptes, anuncis ni estadístiques i funciona sense connexió. Només surten del mòbil quan tu les exportes. Si esborres les dades del navegador o l'app, també s'esborren: exporta les sessions importants com a còpia de seguretat.",
+"as túas gravacións quedan só neste móbil. 4koZinta non envía nada a ningún servidor, non usa contas, anuncios nin estatísticas e funciona sen conexión. Só saen do móbil cando ti as exportas. Se borras os datos do navegador ou a app, bórranse tamén: exporta as sesións importantes como copia de seguridade.",
+"zure grabazioak mugikor honetan bakarrik geratzen dira. 4koZinta-k ez du ezer bidaltzen inongo zerbitzarira, ez du konturik, iragarkirik ez estatistikarik erabiltzen eta konexiorik gabe dabil. Zuk esportatzen dituzunean bakarrik ateratzen dira mugikorretik. Nabigatzailearen datuak edo app-a ezabatzen badituzu, haiek ere ezabatzen dira: esportatu saio garrantzitsuak babeskopia gisa."
+],
+"Versión:": [
+"Version:",
+"Versió:",
+"Versión:",
+"Bertsioa:"
+],
+"1.17 (11 dic 2026).": [
+"1.17 (11 Dec 2026).",
+"1.17 (11 des 2026).",
+"1.17 (11 dec 2026).",
+"1.17 (2026ko abe. 11)."
+],
+"Desde el iPod u otra grabadora:": [
+"From an iPod or another recorder:",
+"Des de l'iPod o una altra gravadora:",
+"Dende o iPod ou outra gravadora:",
+"iPod-etik edo beste grabagailu batetik:"
+],
+"en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.": [
+"in Sessions, “Import recordings” lets you pick several files at once; each one becomes an idea with the audio on track 1.",
+"a Sessions, «Importa gravacions» permet triar diversos fitxers alhora; cadascun es converteix en una idea amb l'àudio a la pista 1.",
+"en Sesións, «Importar gravacións» permite escoller varios ficheiros á vez; cada un convértese nunha idea co audio na pista 1.",
+"Saioak-en, «Grabazioak inportatu»-k hainbat fitxategi batera aukeratzen uzten du; bakoitza ideia bat bihurtzen da, audioa 1. pistan duela."
+],
+"Aspecto:": [
+"Look:",
+"Aspecte:",
+"Aspecto:",
+"Itxura:"
+],
+"en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.": [
+"in Settings you choose Riso (the logo's colours, the default), Automatic (follows the system), Light or Dark.",
+"a Configuració tries Riso (els colors del logo, el predeterminat), Automàtic (com el sistema), Clar o Fosc.",
+"en Axustes escolles Riso (as cores do logo, o predeterminado), Automático (coma o sistema), Claro ou Escuro.",
+"Ezarpenetan aukeratzen duzu: Riso (logoaren koloreak, lehenetsia), Automatikoa (sistemak bezala), Argia edo Iluna."
+],
+"Idioma:": [
+"Language:",
+"Idioma:",
+"Idioma:",
+"Hizkuntza:"
+],
+"en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.": [
+"in Settings: español, English, català, galego or euskara. At first it follows the phone's language.",
+"a Configuració: español, English, català, galego o euskara. Al principi es tria segons l'idioma del mòbil.",
+"en Axustes: español, English, català, galego ou euskara. Ao principio escóllese segundo o idioma do móbil.",
+"Ezarpenetan: español, English, català, galego edo euskara. Hasieran mugikorraren hizkuntzaren arabera aukeratzen da."
+],
+"Idioma": [
+"Language",
+"Idioma",
+"Idioma",
+"Hizkuntza"
+],
+"Licencia:": [
+"License:",
+"Llicència:",
+"Licenza:",
+"Lizentzia:"
+],
+"4koZinta © 2026 batzurizopa. Uso, copia y modificación libres para fines no comerciales bajo la": [
+"4koZinta © 2026 batzurizopa. Free to use, copy and modify for non-commercial purposes under the",
+"4koZinta © 2026 batzurizopa. Ús, còpia i modificació lliures per a fins no comercials sota la",
+"4koZinta © 2026 batzurizopa. Uso, copia e modificación libres para fins non comerciais baixo a",
+"4koZinta © 2026 batzurizopa. Erabilera, kopia eta aldaketa libreak helburu ez-komertzialetarako, lizentzia honen pean:"
+],
+"(archivo LICENSE). Prohibido su uso comercial sin permiso del autor. Incluye lamejs (LGPL-3.0) y las fuentes Archivo y JetBrains Mono (SIL OFL 1.1).": [
+"(LICENSE file). Commercial use is not allowed without the author's permission. Includes lamejs (LGPL-3.0) and the Archivo and JetBrains Mono fonts (SIL OFL 1.1).",
+"(fitxer LICENSE). Prohibit l'ús comercial sense permís de l'autor. Inclou lamejs (LGPL-3.0) i les fonts Archivo i JetBrains Mono (SIL OFL 1.1).",
+"(ficheiro LICENSE). Prohibido o seu uso comercial sen permiso do autor. Inclúe lamejs (LGPL-3.0) e as fontes Archivo e JetBrains Mono (SIL OFL 1.1).",
+"(LICENSE fitxategia). Erabilera komertziala debekatuta dago egilearen baimenik gabe. lamejs (LGPL-3.0) eta Archivo eta JetBrains Mono letra-tipoak (SIL OFL 1.1) ditu."
+],
+"No se pudo guardar el audio en el móvil": [
+"Could not save the audio on the phone",
+"No s'ha pogut desar l'àudio al mòbil",
+"Non se puido gardar o audio no móbil",
+"Ezin izan da audioa mugikorrean gorde"
+],
+"Sin nombre": [
+"Untitled",
+"Sense nom",
+"Sen nome",
+"Izenik gabe"
+],
+"Idea ": [
+"Idea ",
+"Idea ",
+"Idea ",
+"Ideia "
+],
+"Nueva idea lista. Pulsa ● para grabar.": [
+"New idea ready. Press ● to record.",
+"Idea nova a punt. Prem ● per gravar.",
+"Nova idea lista. Preme ● para gravar.",
+"Ideia berria prest. Sakatu ● grabatzeko."
+],
+"▶ solo reproduce. Para grabar en la pista {0} pulsa ●.": [
+"▶ only plays. To record on track {0} press ●.",
+"▶ només reprodueix. Per gravar a la pista {0} prem ●.",
+"▶ só reproduce. Para gravar na pista {0} preme ●.",
+"▶-k jo bakarrik egiten du. {0}. pistan grabatzeko sakatu ●."
+],
+"Tu entrada es mono: se grabará en mono": [
+"Your input is mono: it will record in mono",
+"La teva entrada és mono: es gravarà en mono",
+"A túa entrada é mono: gravarase en mono",
+"Zure sarrera monoa da: monoan grabatuko da"
+],
+"Dentro de Claude no se puede usar el micrófono. Abre 4koZinta en Safari (ver Ajustes) para grabar.": [
+"The microphone can't be used inside Claude. Open 4koZinta in the browser (see Settings) to record.",
+"Dins de Claude no es pot fer servir el micròfon. Obre 4koZinta al navegador (vegeu Configuració) per gravar.",
+"Dentro de Claude non se pode usar o micrófono. Abre 4koZinta no navegador (ver Axustes) para gravar.",
+"Claude barruan ezin da mikrofonoa erabili. Ireki 4koZinta nabigatzailean (ikus Ezarpenak) grabatzeko."
+],
+"Permiso de micrófono denegado. Actívalo en Ajustes del iPhone › Safari › Micrófono.": [
+"Microphone permission denied. Allow it in the phone's settings for your browser.",
+"Permís de micròfon denegat. Activa'l a la configuració del telèfon per al navegador.",
+"Permiso de micrófono denegado. Actívao nos axustes do teléfono para o navegador.",
+"Mikrofonoaren baimena ukatuta. Aktibatu telefonoaren ezarpenetan nabigatzailearentzat."
+],
+"No se pudo abrir el micrófono.": [
+"Could not open the microphone.",
+"No s'ha pogut obrir el micròfon.",
+"Non se puido abrir o micrófono.",
+"Ezin izan da mikrofonoa ireki."
+],
+" Mientras tanto puedes importar audio desde cada canal.": [
+" Meanwhile you can import audio from each channel.",
+" Mentrestant pots importar àudio des de cada canal.",
+" Mentres tanto podes importar audio dende cada canle.",
+" Bitartean, kanal bakoitzetik audioa inporta dezakezu."
+],
+"Pinchado terminado. Sigue sonando.": [
+"Punch-in done. Still playing.",
+"Punch-in acabat. Continua sonant.",
+"Punch-in rematado. Segue soando.",
+"Pinchadoa amaituta. Jotzen jarraitzen du."
+],
+"Cuenta… ": [
+"Count-in… ",
+"Compte… ",
+"Conta… ",
+"Kontaketa… "
+],
+"Grabando en la pista {0}": [
+"Recording on track {0}",
+"Gravant a la pista {0}",
+"Gravando na pista {0}",
+"Grabatzen, {0}. pista"
+],
+" y ": [
+" and ",
+" i ",
+" e ",
+" eta "
+],
+" (estéreo)": [
+" (stereo)",
+" (estèreo)",
+" (estéreo)",
+" (estereoa)"
+],
+" hasta B": [
+" up to B",
+" fins a B",
+" ata B",
+" B-raino"
+],
+"La toma era demasiado corta.": [
+"The take was too short.",
+"La presa era massa curta.",
+"A toma era demasiado curta.",
+"Toma laburregia zen."
+],
+"Toma guardada en la pista {0}": [
+"Take saved on track {0}",
+"Presa desada a la pista {0}",
+"Toma gardada na pista {0}",
+"Toma gordeta, {0}. pista"
+],
+" en estéreo": [
+" in stereo",
+" en estèreo",
+" en estéreo",
+" estereoan"
+],
+"Consejo: activa el modo avión para que llamadas y notificaciones no corten la toma.": [
+"Tip: turn on airplane mode so calls and notifications don't cut the take.",
+"Consell: activa el mode avió perquè trucades i notificacions no tallin la presa.",
+"Consello: activa o modo avión para que chamadas e notificacións non corten a toma.",
+"Aholkua: aktibatu hegaldi modua, deiek eta jakinarazpenek toma moztu ez dezaten."
+],
+"Midiendo… silencio, por favor.": [
+"Measuring… quiet, please.",
+"Mesurant… silenci, si us plau.",
+"Medindo… silencio, por favor.",
+"Neurtzen… isilik, mesedez."
+],
+"No llegó audio del micrófono.": [
+"No audio came from the microphone.",
+"No ha arribat àudio del micròfon.",
+"Non chegou audio do micrófono.",
+"Ez da audiorik iritsi mikrofonotik."
+],
+"No se oyeron bien los clics. Sube el volumen, quita los auriculares y prueba otra vez.": [
+"The clicks were not heard well. Turn up the volume, remove your headphones and try again.",
+"No s'han sentit bé els clics. Puja el volum, treu-te els auriculars i torna-ho a provar.",
+"Non se oíron ben os clics. Sobe o volume, quita os auriculares e proba outra vez.",
+"Klikak ez dira ondo entzun. Igo bolumena, kendu entzungailuak eta saiatu berriro."
+],
+"Latencia medida: {0} ms ({1} clics). Guardada.": [
+"Latency measured: {0} ms ({1} clicks). Saved.",
+"Latència mesurada: {0} ms ({1} clics). Desada.",
+"Latencia medida: {0} ms ({1} clics). Gardada.",
+"Neurtutako latentzia: {0} ms ({1} klik). Gordeta."
+],
+"Abrir canal": [
+"Open channel",
+"Obre el canal",
+"Abrir canle",
+"Kanala ireki"
+],
+"Volumen pista": [
+"Track volume",
+"Volum pista",
+"Volume pista",
+"Pistaren bolumena"
+],
+"Armar pista": [
+"Arm track",
+"Arma la pista",
+"Armar pista",
+"Pista armatu"
+],
+"Silenciar pista": [
+"Mute track",
+"Silencia la pista",
+"Silenciar pista",
+"Pista isilarazi"
+],
+"Solo pista": [
+"Solo track",
+"Solo pista",
+"Solo pista",
+"Pista solo"
+],
+"Mono o estéreo, pista": [
+"Mono or stereo, track",
+"Mono o estèreo, pista",
+"Mono ou estéreo, pista",
+"Mono edo estereo, pista"
+],
+"Abrir master": [
+"Open master",
+"Obre el master",
+"Abrir master",
+"Master-a ireki"
+],
+"Volumen master": [
+"Master volume",
+"Volum master",
+"Volume master",
+"Master-aren bolumena"
+],
+"ESTÉREO": [
+"STEREO",
+"ESTÈREO",
+"ESTÉREO",
+"ESTEREO"
+],
+"SIN PISTA ARMADA": [
+"NO TRACK ARMED",
+"CAP PISTA ARMADA",
+"SEN PISTA ARMADA",
+"PISTARIK ARMATU GABE"
+],
+"Pista": [
+"Track",
+"Pista",
+"Pista",
+"Pista"
+],
+"GRAVES": [
+"LOW",
+"GREUS",
+"GRAVES",
+"GRAVES"
+],
+"MEDIOS": [
+"MID",
+"MITJOS",
+"MEDIOS",
+"MEDIOS"
+],
+"AGUDOS": [
+"HIGH",
+"AGUTS",
+"AGUDOS",
+"AGUDOS"
+],
+"CINTA": [
+"TAPE",
+"CINTA",
+"CINTA",
+"CINTA"
+],
+"ECO": [
+"ECHO",
+"ECO",
+"ECO",
+"ECO"
+],
+"TIEMPO": [
+"TIME",
+"TEMPS",
+"TEMPO",
+"TIEMPO"
+],
+"REPET": [
+"REPEAT",
+"REPET",
+"REPET",
+"REPET"
+],
+"MUELLE": [
+"SPRING",
+"MOLLA",
+"MOLA",
+"MUELLE"
+],
+"RETORNO": [
+"RETURN",
+"RETORN",
+"RETORNO",
+"RETORNO"
+],
+"¿Sustituir {0}?": [
+"Replace {0}?",
+"Substituir {0}?",
+"Substituír {0}?",
+"{0} ordeztu?"
+],
+"No se puede cambiar mientras grabas": [
+"Can't change while recording",
+"No es pot canviar mentre graves",
+"Non se pode cambiar mentres gravas",
+"Ezin da aldatu grabatzen ari zarela"
+],
+"Pista {0} pasada a mono. Puedes deshacer en su canal.": [
+"Track {0} switched to mono. You can undo it in its channel.",
+"Pista {0} passada a mono. Pots desfer-ho al seu canal.",
+"Pista {0} pasada a mono. Podes desfacelo na súa canle.",
+"{0}. pista monora pasatuta. Bere kanalean desegin dezakezu."
+],
+"Pista {0} en estéreo: grabará L y R si tu entrada es estéreo": [
+"Track {0} in stereo: it will record L and R if your input is stereo",
+"Pista {0} en estèreo: gravarà L i R si la teva entrada és estèreo",
+"Pista {0} en estéreo: gravará L e R se a túa entrada é estéreo",
+"{0}. pista estereoan: L eta R grabatuko ditu zure sarrera estereoa bada"
+],
+"Archivo demasiado grande": [
+"File too large",
+"Fitxer massa gran",
+"Ficheiro demasiado grande",
+"Fitxategia handiegia da"
+],
+"Audio cargado en la pista {0}": [
+"Audio loaded on track {0}",
+"Àudio carregat a la pista {0}",
+"Audio cargado na pista {0}",
+"Audioa {0}. pistan kargatuta"
+],
+"No se pudo leer ese archivo de audio": [
+"Could not read that audio file",
+"No s'ha pogut llegir aquest fitxer d'àudio",
+"Non se puido ler ese ficheiro de audio",
+"Ezin izan da audio-fitxategi hori irakurri"
+],
+"Deshecho": [
+"Undone",
+"Desfet",
+"Desfeito",
+"Desegina"
+],
+"Pista {0} borrada. Puedes deshacer.": [
+"Track {0} cleared. You can undo.",
+"Pista {0} esborrada. Pots desfer-ho.",
+"Pista {0} borrada. Podes desfacer.",
+"{0}. pista ezabatuta. Desegin dezakezu."
+],
+"Copia con {0} ms de retraso y pequeñas variaciones de tiempo, como si lo hubieras tocado dos veces. Más ancho, pero se nota el retraso en los golpes.": [
+"Copy with {0} ms delay and small timing variations, as if you had played it twice. Wider, but the delay shows on hits.",
+"Còpia amb {0} ms de retard i petites variacions de temps, com si ho haguessis tocat dues vegades. Més ample, però el retard es nota als cops.",
+"Copia con {0} ms de atraso e pequenas variacións de tempo, coma se o tocases dúas veces. Máis ancho, pero nótase o atraso nos golpes.",
+"Kopia {0} ms-ko atzerapenarekin eta denbora-aldaketa txikiekin, bi aldiz joko bazenu bezala. Zabalagoa, baina kolpeetan atzerapena nabaritzen da."
+],
+"Sin retraso: la copia va exactamente a tiempo; solo se cambia su fase para que el oído la note distinta. Esta pista va a la izquierda y la copia a la derecha.": [
+"No delay: the copy is exactly in time; only its phase changes so the ear hears it as different. This track goes left and the copy right.",
+"Sense retard: la còpia va exactament a temps; només se'n canvia la fase perquè l'oïda la noti diferent. Aquesta pista va a l'esquerra i la còpia a la dreta.",
+"Sen atraso: a copia vai exactamente a tempo; só se cambia a súa fase para que o oído a note distinta. Esta pista vai á esquerda e a copia á dereita.",
+"Atzerapenik gabe: kopia denboran zehatz doa; fasea bakarrik aldatzen da, belarriak desberdin entzun dezan. Pista hau ezkerrera doa eta kopia eskuinera."
+],
+"Pista {0} doblada en la {1}: {0} a la izquierda, {1} a la derecha.": [
+"Track {0} doubled on {1}: {0} left, {1} right.",
+"Pista {0} doblada a la {1}: {0} a l'esquerra, {1} a la dreta.",
+"Pista {0} dobrada na {1}: {0} á esquerda, {1} á dereita.",
+"{0}. pista {1}.ean bikoiztuta: {0} ezkerrera, {1} eskuinera."
+],
+"Pista {0} copiada en la {1}.": [
+"Track {0} copied to {1}.",
+"Pista {0} copiada a la {1}.",
+"Pista {0} copiada na {1}.",
+"{0}. pista {1}.ean kopiatuta."
+],
+"Fusionando…": [
+"Merging…",
+"Fusionant…",
+"Fusionando…",
+"Fusionatzen…"
+],
+"Pistas {0} y {1} fusionadas en la {1}. La {0} queda libre.": [
+"Tracks {0} and {1} merged into {1}. Track {0} is free.",
+"Pistes {0} i {1} fusionades a la {1}. La {0} queda lliure.",
+"Pistas {0} e {1} fusionadas na {1}. A {0} queda libre.",
+"{0}. eta {1}. pistak {1}.ean fusionatuta. {0}. pista libre geratu da."
+],
+"No se pudo fusionar": [
+"Could not merge",
+"No s'ha pogut fusionar",
+"Non se puido fusionar",
+"Ezin izan da fusionatu"
+],
+"Guardado": [
+"Saved",
+"Desat",
+"Gardado",
+"Gordeta"
+],
+"Cancelado": [
+"Cancelled",
+"Cancel·lat",
+"Cancelado",
+"Utzita"
+],
+"No se pudo guardar aquí": [
+"Could not save here",
+"No s'ha pogut desar aquí",
+"Non se puido gardar aquí",
+"Ezin izan da hemen gorde"
+],
+"Todavía no hay nada grabado en esta sesión.": [
+"Nothing recorded in this session yet.",
+"Encara no hi ha res gravat en aquesta sessió.",
+"Aínda non hai nada gravado nesta sesión.",
+"Oraindik ez dago ezer grabatuta saio honetan."
+],
+"Preparando…": [
+"Preparing…",
+"Preparant…",
+"Preparando…",
+"Prestatzen…"
+],
+" mezcla": [
+" mix",
+" mescla",
+" mestura",
+" nahasketa"
+],
+" pista ": [
+" track ",
+" pista ",
+" pista ",
+" pista "
+],
+" pistas": [
+" tracks",
+" pistes",
+" pistas",
+" pistak"
+],
+" sesion": [
+" session",
+" sessio",
+" sesion",
+" saioa"
+],
+"Codificando MP3…": [
+"Encoding MP3…",
+"Codificant MP3…",
+"Codificando MP3…",
+"MP3-a kodetzen…"
+],
+"Listo: {0} ({1} MB).": [
+"Ready: {0} ({1} MB).",
+"A punt: {0} ({1} MB).",
+"Listo: {0} ({1} MB).",
+"Prest: {0} ({1} MB)."
+],
+"Guardar archivo": [
+"Save file",
+"Desa el fitxer",
+"Gardar ficheiro",
+"Fitxategia gorde"
+],
+"Compartir o guardar": [
+"Share or save",
+"Comparteix o desa",
+"Compartir ou gardar",
+"Partekatu edo gorde"
+],
+"No se pudo crear el MP3. Prueba con WAV.": [
+"Could not create the MP3. Try WAV.",
+"No s'ha pogut crear l'MP3. Prova amb WAV.",
+"Non se puido crear o MP3. Proba con WAV.",
+"Ezin izan da MP3-a sortu. Saiatu WAV-ekin."
+],
+"No se pudo exportar.": [
+"Could not export.",
+"No s'ha pogut exportar.",
+"Non se puido exportar.",
+"Ezin izan da esportatu."
+],
+"Importando {0} de {1}: {2}": [
+"Importing {0} of {1}: {2}",
+"Important {0} de {1}: {2}",
+"Importando {0} de {1}: {2}",
+"Inportatzen {0}/{1}: {2}"
+],
+"Grabación": [
+"Recording",
+"Gravació",
+"Gravación",
+"Grabazioa"
+],
+"{0} grabación importada": [
+"{0} recording imported",
+"{0} gravació importada",
+"{0} gravación importada",
+"{0} grabazio inportatuta"
+],
+"{0} grabaciones importadas": [
+"{0} recordings imported",
+"{0} gravacions importades",
+"{0} gravacións importadas",
+"{0} grabazio inportatuta"
+],
+"{0} no se pudo leer": [
+"{0} could not be read",
+"{0} no s'ha pogut llegir",
+"{0} non se puido ler",
+"{0} ezin izan da irakurri"
+],
+"{0} no se pudieron leer": [
+"{0} could not be read",
+"{0} no s'han pogut llegir",
+"{0} non se puideron ler",
+"{0} ezin izan dira irakurri"
+],
+". Cada una es una idea nueva en esta lista.": [
+". Each one is a new idea in this list.",
+". Cadascuna és una idea nova en aquesta llista.",
+". Cada unha é unha idea nova nesta lista.",
+". Bakoitza ideia berri bat da zerrenda honetan."
+],
+"{0} importada": [
+"{0} imported",
+"{0} importada",
+"{0} importada",
+"{0} inportatuta"
+],
+"{0} importadas": [
+"{0} imported",
+"{0} importades",
+"{0} importadas",
+"{0} inportatuta"
+],
+"Sesión importada": [
+"Session imported",
+"Sessió importada",
+"Sesión importada",
+"Saioa inportatuta"
+],
+"Ese archivo no es una sesión de 4koZinta": [
+"That file is not a 4koZinta session",
+"Aquest fitxer no és una sessió de 4koZinta",
+"Ese ficheiro non é unha sesión de 4koZinta",
+"Fitxategi hori ez da 4koZinta saio bat"
+],
+"No hay sesiones guardadas.": [
+"No saved sessions.",
+"No hi ha sessions desades.",
+"Non hai sesións gardadas.",
+"Ez dago saio gordetarik."
+],
+"Renombrar": [
+"Rename",
+"Canvia el nom",
+"Renomear",
+"Izena aldatu"
+],
+"Nombre": [
+"Name",
+"Nom",
+"Nome",
+"Izena"
+],
+"Borrar": [
+"Delete",
+"Esborra",
+"Borrar",
+"Ezabatu"
+],
+"¿Seguro?": [
+"Sure?",
+"Segur?",
+"Seguro?",
+"Ziur?"
+],
+"Activo: ": [
+"Active: ",
+"Actiu: ",
+"Activo: ",
+"Aktibo: "
+],
+"micrófono": [
+"microphone",
+"micròfon",
+"micrófono",
+"mikrofonoa"
+],
+" Hz, sin cancelación de eco ni control de ganancia.": [
+" Hz, no echo cancellation or gain control.",
+" Hz, sense cancel·lació d'eco ni control de guany.",
+" Hz, sen cancelación de eco nin control de ganancia.",
+" Hz, eko-ezabatzerik eta irabazi-kontrolik gabe."
+],
+"Dentro de Claude el micrófono está bloqueado. Abre la app en Safari para grabar.": [
+"Inside Claude the microphone is blocked. Open the app in the browser to record.",
+"Dins de Claude el micròfon està bloquejat. Obre l'app al navegador per gravar.",
+"Dentro de Claude o micrófono está bloqueado. Abre a app no navegador para gravar.",
+"Claude barruan mikrofonoa blokeatuta dago. Ireki app-a nabigatzailean grabatzeko."
+],
+"Toca «Permitir micrófono» para elegir la entrada.": [
+"Tap “Allow microphone” to choose the input.",
+"Toca «Permet el micròfon» per triar l'entrada.",
+"Toca «Permitir micrófono» para escoller a entrada.",
+"Sakatu «Mikrofonoa baimendu» sarrera aukeratzeko."
+],
+"Micrófono listo": [
+"Microphone ready",
+"Micròfon a punt",
+"Micrófono listo",
+"Mikrofonoa prest"
+],
+"Entrada cambiada": [
+"Input changed",
+"Entrada canviada",
+"Entrada cambiada",
+"Sarrera aldatuta"
+],
+"Activa también «Escuchar la entrada»": [
+"Also turn on “Hear the input”",
+"Activa també «Escolta l'entrada»",
+"Activa tamén «Escoitar a entrada»",
+"Aktibatu «Sarrera entzun» ere"
+],
+"Normal": [
+"Normal",
+"Normal",
+"Normal",
+"Normala"
+],
+"L y R en dos pistas": [
+"L and R on two tracks",
+"L i R en dues pistes",
+"L e R en dúas pistas",
+"L eta R bi pistatan"
+],
+"Cada pista elige con su botón MONO/ESTÉREO cómo graba. En estéreo (con una interfaz o micrófono estéreo), la toma queda en esa pista con L y R juntas. El micrófono del iPhone es mono.": [
+"Each track chooses how it records with its MONO/STEREO button. In stereo (with an interface or a stereo mic), the take goes on that track with L and R together. The phone's built-in mic is mono.",
+"Cada pista tria com grava amb el seu botó MONO/ESTÈREO. En estèreo (amb una interfície o un micròfon estèreo), la presa queda en aquella pista amb L i R juntes. El micròfon del telèfon és mono.",
+"Cada pista escolle co seu botón MONO/ESTÉREO como grava. En estéreo (cunha interface ou micrófono estéreo), a toma queda nesa pista con L e R xuntas. O micrófono do teléfono é mono.",
+"Pista bakoitzak bere MONO/ESTEREO botoiarekin aukeratzen du nola grabatu. Estereoan (interfaze edo mikrofono estereo batekin), toma pista horretan geratzen da L eta R batera. Telefonoaren mikrofonoa monoa da."
+],
+"Con una interfaz de dos entradas, la izquierda va a la pista armada y la derecha a la de al lado, cada una en mono.": [
+"With a two-input interface, the left goes to the armed track and the right to the one next to it, each in mono.",
+"Amb una interfície de dues entrades, l'esquerra va a la pista armada i la dreta a la del costat, cadascuna en mono.",
+"Cunha interface de dúas entradas, a esquerda vai á pista armada e a dereita á do lado, cada unha en mono.",
+"Bi sarrerako interfaze batekin, ezkerra pista armatura doa eta eskuina ondokora, bakoitza monoan."
+],
+"Automático": [
+"Automatic",
+"Automàtic",
+"Automático",
+"Automatikoa"
+],
+"Claro": [
+"Light",
+"Clar",
+"Claro",
+"Argia"
+],
+"Oscuro": [
+"Dark",
+"Fosc",
+"Escuro",
+"Iluna"
+],
+"Ajusta la ganancia antes de grabar": [
+"Set the gain before recording",
+"Ajusta el guany abans de gravar",
+"Axusta a ganancia antes de gravar",
+"Doitu irabazia grabatu aurretik"
+],
+"Toca o canta lo más fuerte que vayas a hacerlo…": [
+"Play or sing as loud as you will…",
+"Toca o canta tan fort com ho faràs…",
+"Toca ou canta o máis forte que vaias facelo…",
+"Jo edo abestu ahalik eta ozenen…"
+],
+"No llegó sonido. Comprueba el micrófono.": [
+"No sound came in. Check the microphone.",
+"No ha arribat so. Comprova el micròfon.",
+"Non chegou son. Comproba o micrófono.",
+"Ez da soinurik iritsi. Egiaztatu mikrofonoa."
+],
+"Ganancia ajustada a +{0} dB.": [
+"Gain set to +{0} dB.",
+"Guany ajustat a +{0} dB.",
+"Ganancia axustada a +{0} dB.",
+"Irabazia +{0} dB-ra doituta."
+],
+" Aun así llega muy flojo: acércate al micrófono.": [
+" It's still very quiet: get closer to the microphone.",
+" Tot i així arriba molt fluix: apropa't al micròfon.",
+" Aínda así chega moi feble: achégate ao micrófono.",
+" Hala ere oso ahul iristen da: hurbildu mikrofonora."
+],
+"La pista está en silencio": [
+"The track is silent",
+"La pista és en silenci",
+"A pista está en silencio",
+"Pista isilik dago"
+],
+"La pista ya está a buen nivel": [
+"The track is already at a good level",
+"La pista ja té bon nivell",
+"A pista xa está a bo nivel",
+"Pista maila onean dago jada"
+],
+"Pista {0} subida {1} dB. Puedes deshacer.": [
+"Track {0} raised {1} dB. You can undo.",
+"Pista {0} pujada {1} dB. Pots desfer-ho.",
+"Pista {0} subida {1} dB. Podes desfacer.",
+"{0}. pista {1} dB igota. Desegin dezakezu."
+],
+"No se puede apagar mientras grabas": [
+"Can't turn it off while recording",
+"No es pot apagar mentre graves",
+"Non se pode apagar mentres gravas",
+"Ezin da itzali grabatzen ari zarela"
+],
+"Micrófono apagado": [
+"Microphone off",
+"Micròfon apagat",
+"Micrófono apagado",
+"Mikrofonoa itzalita"
+],
+"Micrófono encendido": [
+"Microphone on",
+"Micròfon encès",
+"Micrófono acendido",
+"Mikrofonoa piztuta"
+],
+"Micrófono encendido. Se apagará al terminar la próxima toma.": [
+"Microphone on. It will turn off after the next take.",
+"Micròfon encès. S'apagarà en acabar la propera presa.",
+"Micrófono acendido. Apagarase ao rematar a próxima toma.",
+"Mikrofonoa piztuta. Hurrengo toma amaitzean itzaliko da."
+],
+"{0} compás": [
+"{0} bar",
+"{0} compàs",
+"{0} compás",
+"{0} konpas"
+],
+"{0} compases": [
+"{0} bars",
+"{0} compassos",
+"{0} compases",
+"{0} konpas"
+],
+"Libre": [
+"Free",
+"Lliure",
+"Libre",
+"Libre"
+],
+"{0} de {1} a {2} BPM = {3} s. A coloca el inicio en el compás más cercano; el final se calcula solo. Si cambias el tempo, el bucle se ajusta.": [
+"{0} of {1} at {2} BPM = {3} s. A places the start on the nearest bar; the end is worked out for you. If you change the tempo, the loop follows.",
+"{0} de {1} a {2} BPM = {3} s. A col·loca l'inici al compàs més proper; el final es calcula sol. Si canvies el tempo, el bucle s'ajusta.",
+"{0} de {1} a {2} BPM = {3} s. A coloca o inicio no compás máis próximo; o final calcúlase só. Se cambias o tempo, o bucle axústase.",
+"{0} ({1}) {2} BPM-tan = {3} s. A-k hasiera konpas hurbilenean jartzen du; amaiera berez kalkulatzen da. Tenpoa aldatzen baduzu, bucle-a egokitzen da."
+],
+"Libre: A y B marcan el inicio y el final donde los pulses, sin ajustarse al tempo.": [
+"Free: A and B mark the start and end where you press them, not tied to the tempo.",
+"Lliure: A i B marquen l'inici i el final on els premis, sense ajustar-se al tempo.",
+"Libre: A e B marcan o inicio e o final onde os premas, sen axustarse ao tempo.",
+"Libre: A eta B-k hasiera eta amaiera sakatzen dituzun lekuan markatzen dituzte, tenporik kontuan hartu gabe."
+],
+"Bucle: compases {0}–{1} ({2})": [
+"Loop: bars {0}–{1} ({2})",
+"Bucle: compassos {0}–{1} ({2})",
+"Bucle: compases {0}–{1} ({2})",
+"Bucle-a: {0}–{1} konpasak ({2})"
+],
+"Inicio del bucle: {0}": [
+"Loop start: {0}",
+"Inici del bucle: {0}",
+"Inicio do bucle: {0}",
+"Bucle-aren hasiera: {0}"
+],
+"Bucle de {0} compás": [
+"{0}-bar loop",
+"Bucle d'{0} compàs",
+"Bucle de {0} compás",
+"{0} konpaseko bucle-a"
+],
+"Bucle de {0} compases": [
+"{0}-bar loop",
+"Bucle de {0} compassos",
+"Bucle de {0} compases",
+"{0} konpaseko bucle-a"
+],
+"B debe ir después de A": [
+"B must come after A",
+"B ha d'anar després d'A",
+"B debe ir despois de A",
+"B-k A-ren ondoren egon behar du"
+],
+"Ya está sonando: activa «Clic»": [
+"Already playing: turn on “Click”",
+"Ja està sonant: activa «Clic»",
+"Xa está soando: activa «Clic»",
+"Jotzen ari da jada: aktibatu «Klik»"
+],
+"Grabación detenida al salir de la app": [
+"Recording stopped when leaving the app",
+"Gravació aturada en sortir de l'app",
+"Gravación detida ao saír da app",
+"Grabazioa gelditu da app-etik irtetean"
+],
+"Toma del bucle guardada.": [
+"Loop take saved.",
+"Presa del bucle desada.",
+"Toma do bucle gardada.",
+"Bucle-aren toma gordeta."
+],
+"Vista previa en Claude: aquí no hay micrófono. Para grabar, abre 4koZinta en Safari (más en Ajustes).": [
+"Preview in Claude: no microphone here. To record, open 4koZinta in the browser (more in Settings).",
+"Vista prèvia a Claude: aquí no hi ha micròfon. Per gravar, obre 4koZinta al navegador (més a Configuració).",
+"Vista previa en Claude: aquí non hai micrófono. Para gravar, abre 4koZinta no navegador (máis en Axustes).",
+"Aurrebista Claude-n: hemen ez dago mikrofonorik. Grabatzeko, ireki 4koZinta nabigatzailean (gehiago Ezarpenetan)."
+],
+"Pulsa ● para grabar una idea.": [
+"Press ● to record an idea.",
+"Prem ● per gravar una idea.",
+"Preme ● para gravar unha idea.",
+"Sakatu ● ideia bat grabatzeko."
+],
+"Copia de seguridad: 1 idea no tiene copia. Ábrela y usa Exportar › Sesión, y guárdala en tus archivos.": [
+"Backup: 1 idea has no copy. Open it, use Export › Session and keep it in your files.",
+"Còpia de seguretat: 1 idea no té còpia. Obre-la, fes servir Exporta › Sessió i desa-la als teus fitxers.",
+"Copia de seguridade: 1 idea non ten copia. Ábrea, usa Exportar › Sesión e gárdaa nos teus ficheiros.",
+"Babeskopia: ideia batek ez du kopiarik. Ireki, erabili Esportatu › Saioa eta gorde zure fitxategietan."
+],
+"Copia de seguridad: {0} ideas no tienen copia. Ábrelas y usa Exportar › Sesión, y guárdalas en tus archivos.": [
+"Backup: {0} ideas have no copy. Open them, use Export › Session and keep them in your files.",
+"Còpia de seguretat: {0} idees no tenen còpia. Obre-les, fes servir Exporta › Sessió i desa-les als teus fitxers.",
+"Copia de seguridade: {0} ideas non teñen copia. Ábreas, usa Exportar › Sesión e gárdaas nos teus ficheiros.",
+"Babeskopia: {0} ideiak ez dute kopiarik. Ireki, erabili Esportatu › Saioa eta gorde zure fitxategietan."
+],
+"Tienes ideas sin copia de seguridad": [
+"You have ideas without a backup",
+"Tens idees sense còpia de seguretat",
+"Tes ideas sen copia de seguridade",
+"Babeskopiarik gabeko ideiak dituzu"
+],
+"Hay una versión nueva: se aplicará al volver a abrir 4koZinta": [
+"There's a new version: it will apply when you reopen 4koZinta",
+"Hi ha una versió nova: s'aplicarà en tornar a obrir 4koZinta",
+"Hai unha versión nova: aplicarase ao volver abrir 4koZinta",
+"Bertsio berri bat dago: 4koZinta berriro irekitzean aplikatuko da"
+],
+"Termina la grabación antes de cambiar el idioma": [
+"Finish recording before changing the language",
+"Acaba la gravació abans de canviar l'idioma",
+"Remata a gravación antes de cambiar o idioma",
+"Amaitu grabazioa hizkuntza aldatu aurretik"
+]
+};
