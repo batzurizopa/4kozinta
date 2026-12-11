@@ -4,6 +4,10 @@
 
 Grabadora de 4 pistas para el móvil, pensada para capturar ideas musicales al momento. Funciona en el navegador y se instala en la pantalla de inicio como una app. No necesita cuenta ni conexión.
 
+**Idiomas / Languages:** español, English, català, galego, euskara (Ajustes › Idioma; al principio, el del móvil). Las traducciones están en `i18n.js`.
+
+**4koZinta Pocket:** la versión para iPod Classic con Rockbox, en [batzurizopa/4kozinta-pocket](https://github.com/batzurizopa/4kozinta-pocket).
+
 ## Instalar en el iPhone
 
 1. Abre la dirección de la app en **Safari**.
