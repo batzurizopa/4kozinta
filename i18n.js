@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.22 (13 dic 2026).": [
-"1.22 (13 Dec 2026).",
-"1.22 (13 des 2026).",
-"1.22 (13 dec 2026).",
-"1.22 (2026ko abe. 13)."
+"1.25 (13 dic 2026).": [
+"1.25 (13 Dec 2026).",
+"1.25 (13 des 2026).",
+"1.25 (13 dec 2026).",
+"1.25 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2303,5 +2303,377 @@ self.L10N={
 "Ja estàs gravant",
 "Xa estás gravando",
 "Dagoeneko grabatzen ari zara"
+],
+"m/M": [
+"m/M",
+"m/M",
+"m/M",
+"m/M"
+],
+"REC": [
+"REC",
+"REC",
+"REC",
+"REC"
+],
+"add9": [
+"add9",
+"add9",
+"add9",
+"add9"
+],
+"sus4": [
+"sus4",
+"sus4",
+"sus4",
+"sus4"
+],
+"PLAY": [
+"PLAY",
+"PLAY",
+"PLAY",
+"PLAY"
+],
+"PROG": [
+"PROG",
+"PROG",
+"PROG",
+"PROG"
+],
+"Ajustes de acordes": [
+"Chord settings",
+"Ajustos dels acords",
+"Axustes dos acordes",
+"Akordeen ezarpenak"
+],
+"Más grave": [
+"Lower",
+"Més greu",
+"Máis grave",
+"Baxuago"
+],
+"Más agudo": [
+"Higher",
+"Més agut",
+"Máis agudo",
+"Altuago"
+],
+"Agudo": [
+"High",
+"Agut",
+"Agudo",
+"Altua"
+],
+"Grave": [
+"Low",
+"Greu",
+"Grave",
+"Baxua"
+],
+"Grabar lo que tocas": [
+"Record what you play",
+"Grava el que toques",
+"Gravar o que tocas",
+"Jotzen duzuna grabatu"
+],
+"Reproducir o parar": [
+"Play or stop",
+"Reprodueix o atura",
+"Reproducir ou parar",
+"Erreproduzitu edo gelditu"
+],
+"Progresión y sonido": [
+"Progression and sound",
+"Progressió i so",
+"Progresión e son",
+"Progresioa eta soinua"
+],
+"Palanca: arriba séptima, derecha add9, abajo sus4, izquierda mayor o menor": [
+"Stick: up seventh, right add9, down sus4, left major or minor",
+"Palanca: amunt sèptima, dreta add9, avall sus4, esquerra major o menor",
+"Panca: arriba sétima, dereita add9, abaixo sus4, esquerda maior ou menor",
+"Palanka: gora zazpigarrena, eskuinera add9, behera sus4, ezkerrera maiorra edo minorra"
+],
+"Tocar acordes:": [
+"Playing chords:",
+"Tocar acords:",
+"Tocar acordes:",
+"Akordeak jo:"
+],
+"«Acordes» abre el instrumento a pantalla completa. Los siete botones grandes son los acordes de la tonalidad, pensados para el pulgar. Con el otro pulgar, la palanca los cambia mientras suenan: arriba séptima, derecha add9, abajo sus4 e izquierda cambia de mayor a menor (o al revés). ▲ y ▼ suben o bajan una octava (más agudo o más grave). ● graba lo que tocas, ▶ reproduce y ≡ abre la progresión y el sonido. Con teclado: 1–7 y las flechas.": [
+"“Chords” opens the full-screen instrument. The seven big buttons are the chords of the key, made for your thumb. With the other thumb, the stick changes them while they sound: up seventh, right add9, down sus4, and left switches major to minor (or back). ▲ and ▼ shift an octave up or down (higher or lower). ● records what you play, ▶ plays and ≡ opens progression and sound. On a keyboard: 1–7 and the arrows.",
+"«Acords» obre l'instrument a pantalla completa. Els set botons grans són els acords de la tonalitat, pensats per al polze. Amb l'altre polze, la palanca els canvia mentre sonen: amunt sèptima, dreta add9, avall sus4 i esquerra canvia de major a menor (o al revés). ▲ i ▼ pugen o baixen una octava (més agut o més greu). ● grava el que toques, ▶ reprodueix i ≡ obre la progressió i el so. Amb teclat: 1–7 i les fletxes.",
+"«Acordes» abre o instrumento a pantalla completa. Os sete botóns grandes son os acordes da tonalidade, pensados para o polgar. Co outro polgar, a panca cámbiaos mentres soan: arriba sétima, dereita add9, abaixo sus4 e esquerda cambia de maior a menor (ou ao revés). ▲ e ▼ soben ou baixan unha oitava (máis agudo ou máis grave). ● grava o que tocas, ▶ reproduce e ≡ abre a progresión e o son. Con teclado: 1–7 e as frechas.",
+"«Akordeak»-k instrumentua pantaila osoan irekitzen du. Zazpi botoi handiak tonalitateko akordeak dira, hatz lodiarentzat pentsatuak. Beste hatz lodiarekin, palankak aldatzen ditu jotzen ari diren bitartean: gora zazpigarrena, eskuinera add9, behera sus4 eta ezkerrera maiorretik minorrera (edo alderantziz). ▲ eta ▼ zortzidun bat igo edo jaisten dute (altuago edo baxuago). ●-k jotzen duzuna grabatzen du, ▶-k erreproduzitzen du eta ≡-k progresioa eta soinua irekitzen ditu. Teklatuarekin: 1–7 eta geziak."
+],
+"mayor": [
+"major",
+"major",
+"maior",
+"maiorra"
+],
+"menor": [
+"minor",
+"menor",
+"menor",
+"minorra"
+],
+"D": [
+"D",
+"D",
+"D",
+"D"
+],
+"Q": [
+"Q",
+"Q",
+"Q",
+"Q"
+],
+"R": [
+"R",
+"R",
+"R",
+"R"
+],
+"W": [
+"W",
+"W",
+"W",
+"W"
+],
+"F": [
+"F",
+"F",
+"F",
+"F"
+],
+"E": [
+"E",
+"E",
+"E",
+"E"
+],
+"S": [
+"S",
+"S",
+"S",
+"S"
+],
+"ON": [
+"ON",
+"ON",
+"ON",
+"ON"
+],
+"SONG": [
+"SONG",
+"SONG",
+"SONG",
+"SONG"
+],
+"Crash": [
+"Crash",
+"Crash",
+"Crash",
+"Crash"
+],
+"Ride": [
+"Ride",
+"Ride",
+"Ride",
+"Ride"
+],
+"FILL": [
+"FILL",
+"FILL",
+"FILL",
+"FILL"
+],
+"FIN": [
+"END",
+"FI",
+"FIN",
+"AMAI"
+],
+"Tom alto": [
+"High tom",
+"Tom agut",
+"Tom alto",
+"Tom altua"
+],
+"Tom bajo": [
+"Low tom",
+"Tom greu",
+"Tom baixo",
+"Tom baxua"
+],
+"Charles": [
+"Hi-hat",
+"Charles",
+"Charles",
+"Txarles"
+],
+"Charles abierto": [
+"Open hi-hat",
+"Charles obert",
+"Charles aberto",
+"Txarles irekia"
+],
+"Caja": [
+"Snare",
+"Caixa",
+"Caixa",
+"Kaxa"
+],
+"Bombo": [
+"Kick",
+"Bombo",
+"Bombo",
+"Bonboa"
+],
+"Ajustes de batería": [
+"Drum settings",
+"Ajustos de bateria",
+"Axustes da batería",
+"Bateriaren ezarpenak"
+],
+"Tocar la batería:": [
+"Playing the drums:",
+"Tocar la bateria:",
+"Tocar a batería:",
+"Bateria jo:"
+],
+"Afinar más grave": [
+"Tune lower",
+"Afina més greu",
+"Afinar máis grave",
+"Baxuago afinatu"
+],
+"Afinar más agudo": [
+"Tune higher",
+"Afina més agut",
+"Afinar máis agudo",
+"Altuago afinatu"
+],
+"Canción y ajustes": [
+"Song and settings",
+"Cançó i ajustos",
+"Canción e axustes",
+"Kanta eta ezarpenak"
+],
+"Palanca: arriba redoble, abajo final, izquierda parte A, derecha parte B; centro enciende o apaga el ritmo": [
+"Stick: up fill, down ending, left part A, right part B; centre turns the beat on or off",
+"Palanca: amunt redoble, avall final, esquerra part A, dreta part B; el centre encén o apaga el ritme",
+"Panca: arriba redobre, abaixo final, esquerda parte A, dereita parte B; o centro acende ou apaga o ritmo",
+"Palanka: gora betegarria, behera amaiera, ezkerrera A zatia, eskuinera B; erdikoak erritmoa piztu edo itzaltzen du"
+],
+"Afinación": [
+"Tuning",
+"Afinació",
+"Afinación",
+"Afinazioa"
+],
+"El redoble entra al tocar": [
+"The fill comes in while playing",
+"El redoble entra en reproduir",
+"O redobre entra ao reproducir",
+"Betegarria erreproduzitzean sartzen da"
+],
+"Redoble en el próximo compás": [
+"Fill on the next bar",
+"Redoble al proper compàs",
+"Redobre no próximo compás",
+"Betegarria hurrengo konpasean"
+],
+"Ritmo ON": [
+"Beat ON",
+"Ritme ON",
+"Ritmo ON",
+"Erritmoa ON"
+],
+"Ritmo OFF": [
+"Beat OFF",
+"Ritme OFF",
+"Ritmo OFF",
+"Erritmoa OFF"
+],
+"«Batería» abre la batería a pantalla completa. Los ocho pads tocan crash, ride, toms, bombo, caja y charles: más arriba en el pad suena más fuerte. La palanca maneja el ritmo: el centro lo enciende o apaga, arriba mete un redoble, abajo el final, izquierda la parte A y derecha la B. ▲ y ▼ afinan el kit más agudo o más grave. ● graba en una pista lo que tocas con los pads, ▶ reproduce y ≡ abre la canción y los ajustes. Con teclado: Q W E R / A S D F, las flechas y Intro.": [
+"“Drums” opens the full-screen drum kit. The eight pads play crash, ride, toms, kick, snare and hi-hat: hitting higher up on a pad plays louder. The stick runs the beat: the centre turns it on or off, up adds a fill, down the ending, left part A and right part B. ▲ and ▼ tune the kit higher or lower. ● records what you play on the pads onto a track, ▶ plays and ≡ opens the song and settings. On a keyboard: Q W E R / A S D F, the arrows and Enter.",
+"«Bateria» obre la bateria a pantalla completa. Els vuit pads toquen crash, ride, toms, bombo, caixa i charles: com més amunt toques el pad, més fort sona. La palanca porta el ritme: el centre l'encén o l'apaga, amunt fa un redoble, avall el final, esquerra la part A i dreta la B. ▲ i ▼ afinen el kit més agut o més greu. ● grava a una pista el que toques amb els pads, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: Q W E R / A S D F, les fletxes i Retorn.",
+"«Batería» abre a batería a pantalla completa. Os oito pads tocan crash, ride, toms, bombo, caixa e charles: canto máis arriba no pad, máis forte soa. A panca leva o ritmo: o centro acéndeo ou apágao, arriba mete un redobre, abaixo o final, esquerda a parte A e dereita a B. ▲ e ▼ afinan o kit máis agudo ou máis grave. ● grava nunha pista o que tocas cos pads, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: Q W E R / A S D F, as frechas e Intro.",
+"«Bateria»-k bateria pantaila osoan irekitzen du. Zortzi padek crash, ride, tomak, bonboa, kaxa eta txarlesa jotzen dituzte: padaren goialdean jo, gogorrago. Palankak erritmoa darama: erdikoak piztu edo itzali, gora betegarria, behera amaiera, ezkerrera A zatia eta eskuinera B. ▲ eta ▼ kit-a altuago edo baxuago afinatzen dute. ●-k padekin jotzen duzuna pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: Q W E R / A S D F, geziak eta Sartu."
+],
+"suave": [
+"soft",
+"suau",
+"suave",
+"leuna"
+],
+"ride": [
+"ride",
+"ride",
+"ride",
+"ride"
+],
+"crash": [
+"crash",
+"crash",
+"crash",
+"crash"
+],
+"tom": [
+"tom",
+"tom",
+"tom",
+"tom"
+],
+"2": [
+"2",
+"2",
+"2",
+"2"
+],
+"Género": [
+"Genre",
+"Gènere",
+"Xénero",
+"Generoa"
+],
+"Patrón": [
+"Pattern",
+"Patró",
+"Patrón",
+"Patroia"
+],
+"Batería grabada en la pista {0}. La caja de ritmos queda apagada para no oírla doble.": [
+"Drums recorded onto track {0}. The drum machine is now off so you don't hear it twice.",
+"Bateria gravada a la pista {0}. La caixa de ritmes queda apagada per no sentir-la doble.",
+"Batería gravada na pista {0}. A caixa de ritmos queda apagada para non oíla dobre.",
+"Bateria {0}. pistan grabatuta. Erritmo-kaxa itzalita geratzen da, bikoitza ez entzuteko."
+],
+"Hay una canción de batería: vacíala en SONG para elegir patrones.": [
+"There's a drum song: clear it in SONG to pick patterns.",
+"Hi ha una cançó de bateria: buida-la a SONG per triar patrons.",
+"Hai unha canción de batería: baléiraa en SONG para escoller patróns.",
+"Bateria-kanta bat dago: hustu SONG-en patroiak aukeratzeko."
+],
+"No ha sonado nada: la pista no cambia.": [
+"Nothing played: the track is unchanged.",
+"No ha sonat res: la pista no canvia.",
+"Non soou nada: a pista non cambia.",
+"Ez da ezer entzun: pista ez da aldatzen."
+],
+"Palanca: arriba redoble, abajo final, izquierda y derecha patrón anterior o siguiente; centro enciende o apaga el ritmo": [
+"Stick: up fill, down ending, left and right previous or next pattern; centre turns the beat on or off",
+"Palanca: amunt redoble, avall final, esquerra i dreta patró anterior o següent; el centre encén o apaga el ritme",
+"Panca: arriba redobre, abaixo final, esquerda e dereita patrón anterior ou seguinte; o centro acende ou apaga o ritmo",
+"Palanka: gora betegarria, behera amaiera, ezker-eskuin aurreko edo hurrengo patroia; erdikoak erritmoa piztu edo itzaltzen du"
+],
+"«Batería» abre la caja de ritmos a pantalla completa. Arriba eliges el género; los ocho botones grandes son patrones de ese género, con su dibujo: A (estrofa) suave, normal, 2 y con ride; B (estribillo) normal, 2, con crash y con tom. Al pulsar uno, entra en el siguiente compás. La palanca: el centro enciende o apaga el ritmo, arriba redoble, abajo final, a los lados el patrón anterior o siguiente. ▲ y ▼ afinan el kit. ● graba en una pista lo que va sonando mientras cambias de patrón, ▶ reproduce y ≡ abre la canción y los ajustes. Con teclado: 1–8, las flechas e Intro.": [
+"“Drums” opens the full-screen drum machine. Pick the genre at the top; the eight big buttons are patterns in that genre, each with its drawing: A (verse) soft, normal, 2 and with ride; B (chorus) normal, 2, with crash and with tom. Press one and it comes in on the next bar. The stick: the centre turns the beat on or off, up a fill, down the ending, the sides the previous or next pattern. ▲ and ▼ tune the kit. ● records onto a track what plays while you switch patterns, ▶ plays and ≡ opens the song and settings. On a keyboard: 1–8, the arrows and Enter.",
+"«Bateria» obre la caixa de ritmes a pantalla completa. A dalt tries el gènere; els vuit botons grans són patrons d'aquest gènere, amb el seu dibuix: A (estrofa) suau, normal, 2 i amb ride; B (tornada) normal, 2, amb crash i amb tom. En prémer-ne un, entra al compàs següent. La palanca: el centre encén o apaga el ritme, amunt redoble, avall final, als costats el patró anterior o següent. ▲ i ▼ afinen el kit. ● grava a una pista el que va sonant mentre canvies de patró, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: 1–8, les fletxes i Retorn.",
+"«Batería» abre a caixa de ritmos a pantalla completa. Arriba escolles o xénero; os oito botóns grandes son patróns dese xénero, co seu debuxo: A (estrofa) suave, normal, 2 e con ride; B (estribillo) normal, 2, con crash e con tom. Ao premer un, entra no seguinte compás. A panca: o centro acende ou apaga o ritmo, arriba redobre, abaixo final, aos lados o patrón anterior ou seguinte. ▲ e ▼ afinan o kit. ● grava nunha pista o que vai soando mentres cambias de patrón, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: 1–8, as frechas e Intro.",
+"«Bateria»-k erritmo-kaxa pantaila osoan irekitzen du. Goian generoa aukeratzen duzu; zortzi botoi handiak genero horretako patroiak dira, bakoitza bere marrazkiarekin: A (bertsoa) leuna, arrunta, 2 eta ride-arekin; B (leloa) arrunta, 2, crash-arekin eta tom-arekin. Bat sakatzean, hurrengo konpasean sartzen da. Palanka: erdikoak erritmoa piztu edo itzali, gora betegarria, behera amaiera, alboetara aurreko edo hurrengo patroia. ▲ eta ▼ kit-a afinatzen dute. ●-k patroiz aldatzen duzun bitartean entzuten dena pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: 1–8, geziak eta Sartu."
 ]
 };
