@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.25 (13 dic 2026).": [
-"1.25 (13 Dec 2026).",
-"1.25 (13 des 2026).",
-"1.25 (13 dec 2026).",
-"1.25 (2026ko abe. 13)."
+"1.26 (13 dic 2026).": [
+"1.26 (13 Dec 2026).",
+"1.26 (13 des 2026).",
+"1.26 (13 dec 2026).",
+"1.26 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2675,5 +2675,161 @@ self.L10N={
 "«Bateria» obre la caixa de ritmes a pantalla completa. A dalt tries el gènere; els vuit botons grans són patrons d'aquest gènere, amb el seu dibuix: A (estrofa) suau, normal, 2 i amb ride; B (tornada) normal, 2, amb crash i amb tom. En prémer-ne un, entra al compàs següent. La palanca: el centre encén o apaga el ritme, amunt redoble, avall final, als costats el patró anterior o següent. ▲ i ▼ afinen el kit. ● grava a una pista el que va sonant mentre canvies de patró, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: 1–8, les fletxes i Retorn.",
 "«Batería» abre a caixa de ritmos a pantalla completa. Arriba escolles o xénero; os oito botóns grandes son patróns dese xénero, co seu debuxo: A (estrofa) suave, normal, 2 e con ride; B (estribillo) normal, 2, con crash e con tom. Ao premer un, entra no seguinte compás. A panca: o centro acende ou apaga o ritmo, arriba redobre, abaixo final, aos lados o patrón anterior ou seguinte. ▲ e ▼ afinan o kit. ● grava nunha pista o que vai soando mentres cambias de patrón, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: 1–8, as frechas e Intro.",
 "«Bateria»-k erritmo-kaxa pantaila osoan irekitzen du. Goian generoa aukeratzen duzu; zortzi botoi handiak genero horretako patroiak dira, bakoitza bere marrazkiarekin: A (bertsoa) leuna, arrunta, 2 eta ride-arekin; B (leloa) arrunta, 2, crash-arekin eta tom-arekin. Bat sakatzean, hurrengo konpasean sartzen da. Palanka: erdikoak erritmoa piztu edo itzali, gora betegarria, behera amaiera, alboetara aurreko edo hurrengo patroia. ▲ eta ▼ kit-a afinatzen dute. ●-k patroiz aldatzen duzun bitartean entzuten dena pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: 1–8, geziak eta Sartu."
+],
+"CANCIÓN": [
+"SONG",
+"CANÇÓ",
+"CANCIÓN",
+"KANTA"
+],
+"PROG.": [
+"PROG.",
+"PROG.",
+"PROG.",
+"PROG."
+],
+"REDOBLE": [
+"FILL",
+"REDOBLE",
+"REDOBRE",
+"BETEG."
+],
+"FINAL": [
+"ENDING",
+"FINAL",
+"FINAL",
+"AMAIERA"
+],
+"Más rápido": [
+"Faster",
+"Més ràpid",
+"Máis rápido",
+"Azkarrago"
+],
+"Más lento": [
+"Slower",
+"Més lent",
+"Máis lento",
+"Motelago"
+],
+"Tempo: toca varias veces para marcarlo": [
+"Tempo: tap several times to set it",
+"Tempo: toca diverses vegades per marcar-lo",
+"Tempo: toca varias veces para marcalo",
+"Tenpoa: ukitu hainbat aldiz markatzeko"
+],
+"Grabar lo que suena": [
+"Record what plays",
+"Grava el que sona",
+"Gravar o que soa",
+"Entzuten dena grabatu"
+],
+"Listo": [
+"Done",
+"Fet",
+"Listo",
+"Eginda"
+],
+"Ayuda completa": [
+"Full help",
+"Ajuda completa",
+"Axuda completa",
+"Laguntza osoa"
+],
+"Graba una idea:": [
+"Record an idea:",
+"Grava una idea:",
+"Grava unha idea:",
+"Ideia bat grabatu:"
+],
+"pulsa ● y toca o canta. Vuelve a pulsar ● para terminar.": [
+"press ● and play or sing. Press ● again to finish.",
+"prem ● i toca o canta. Torna a prémer ● per acabar.",
+"preme ● e toca ou canta. Volve premer ● para rematar.",
+"sakatu ● eta jo edo abestu. Sakatu berriro ● amaitzeko."
+],
+"Pon ritmo:": [
+"Add a beat:",
+"Posa ritme:",
+"Pon ritmo:",
+"Erritmoa jarri:"
+],
+"«Batería», elige un género y pulsa un patrón: empieza a sonar.": [
+"“Drums”, pick a genre and tap a pattern: it starts playing.",
+"«Bateria», tria un gènere i prem un patró: comença a sonar.",
+"«Batería», escolle un xénero e preme un patrón: comeza a soar.",
+"«Bateria», aukeratu generoa eta sakatu patroi bat: jotzen hasten da."
+],
+"Añade acordes:": [
+"Add chords:",
+"Afegeix acords:",
+"Engade acordes:",
+"Akordeak gehitu:"
+],
+"«Acordes», mantén pulsadas las teclas grandes; con ● grabas lo que tocas.": [
+"“Chords”, hold the big keys; ● records what you play.",
+"«Acords», mantén premudes les tecles grans; amb ● graves el que toques.",
+"«Acordes», mantén premidas as teclas grandes; con ● gravas o que tocas.",
+"«Akordeak», eutsi tekla handiei; ●-rekin jotzen duzuna grabatzen duzu."
+],
+"Mezcla y comparte:": [
+"Mix and share:",
+"Mescla i comparteix:",
+"Mestura e comparte:",
+"Nahastu eta partekatu:"
+],
+"mueve los faders y pulsa «Exportar».": [
+"move the faders and press “Export”.",
+"mou els faders i prem «Exporta».",
+"move os faders e preme «Exportar».",
+"mugitu faderrak eta sakatu «Esportatu»."
+],
+"Batería grabada en la pista {0}. La caja sigue sonando y calla donde ya está grabada.": [
+"Drums recorded onto track {0}. The machine keeps playing and stays quiet where it's already recorded.",
+"Bateria gravada a la pista {0}. La caixa continua sonant i calla on ja està gravada.",
+"Batería gravada na pista {0}. A caixa segue soando e cala onde xa está gravada.",
+"Bateria {0}. pistan grabatuta. Kaxak jotzen jarraitzen du eta isildu egiten da grabatuta dagoen tartean."
+],
+"Canción de batería en pausa: ahora mandan los patrones.": [
+"Drum song paused: the patterns are in charge now.",
+"Cançó de bateria en pausa: ara manen els patrons.",
+"Canción de batería en pausa: agora mandan os patróns.",
+"Bateria-kanta pausan: orain patroiek agintzen dute."
+],
+"Compás {0} de {1}: toca un acorde": [
+"Bar {0} of {1}: play a chord",
+"Compàs {0} de {1}: toca un acord",
+"Compás {0} de {1}: toca un acorde",
+"{1}-ren {0}. konpasa: jo akorde bat"
+],
+"Progresión ON: los acordes suenan con la batería": [
+"Progression ON: the chords play with the drums",
+"Progressió ON: els acords sonen amb la bateria",
+"Progresión ON: os acordes soan coa batería",
+"Progresioa ON: akordeak bateriarekin jotzen dute"
+],
+"Progresión lista": [
+"Progression ready",
+"Progressió feta",
+"Progresión lista",
+"Progresioa prest"
+],
+"Se sustituirá lo grabado en P{0} desde aquí (se puede deshacer en el canal)": [
+"What's on T{0} from here will be replaced (undo from the channel)",
+"Se substituirà el que hi ha a P{0} des d'aquí (es pot desfer des del canal)",
+"Substituirase o gravado en P{0} desde aquí (pódese desfacer desde a canle)",
+"P{0}-n hemendik aurrera grabatutakoa ordezkatuko da (kanaletik desegin daiteke)"
+],
+"Sigue tocando al ritmo para marcar el tempo": [
+"Keep tapping in time to set the tempo",
+"Continua tocant al ritme per marcar el tempo",
+"Segue tocando ao ritmo para marcar o tempo",
+"Jarraitu erritmoan ukitzen tenpoa markatzeko"
+],
+"Toca un compás y luego, en el instrumento, la tecla del acorde. Suena con la canción de batería, o con la parte A/B elegida en Batería.": [
+"Tap a bar, then the chord key on the instrument. It plays along with the drum song, or with the A/B part chosen in Drums.",
+"Toca un compàs i després, a l'instrument, la tecla de l'acord. Sona amb la cançó de bateria, o amb la part A/B triada a Bateria.",
+"Toca un compás e despois, no instrumento, a tecla do acorde. Soa coa canción de batería, ou coa parte A/B escollida en Batería.",
+"Ukitu konpas bat eta gero, instrumentuan, akordearen tekla. Bateria-kantarekin jotzen du, edo Bateria-n aukeratutako A/B zatiarekin."
 ]
 };
