@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.20 (13 dic 2026).": [
-"1.20 (13 Dec 2026).",
-"1.20 (13 des 2026).",
-"1.20 (13 dec 2026).",
-"1.20 (2026ko abe. 13)."
+"1.21 (13 dic 2026).": [
+"1.21 (13 Dec 2026).",
+"1.21 (13 des 2026).",
+"1.21 (13 dec 2026).",
+"1.21 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -1997,5 +1997,221 @@ self.L10N={
 "a Bateria, «+ Intro», «+ A», «+ B», «+ Redoble» i «+ Final» afegeixen blocs que entren a temps un darrere l'altre. Toca un bloc per canviar-ne els compassos, moure'l, duplicar-lo o esborrar-lo. En tocar, la bateria segueix la cançó, i «Grava a la pista» la grava sencera.",
 "en Batería, «+ Intro», «+ A», «+ B», «+ Redobre» e «+ Final» engaden bloques que entran a tempo un detrás doutro. Toca un bloque para cambiar os seus compases, movelo, duplicalo ou borralo. Ao tocar, a batería segue a canción, e «Gravar na pista» grávaa enteira.",
 "Bateria-n, «+ Sarrera», «+ A», «+ B», «+ Betegarria» eta «+ Amaiera» botoiek blokeak gehitzen dituzte, bata bestearen atzetik tenporan. Ukitu bloke bat konpasak aldatzeko, mugitzeko, bikoizteko edo ezabatzeko. Jotzean, bateriak kantari jarraitzen dio, eta «Pistan grabatu»-k osorik grabatzen du."
+],
+"Tocar los acordes al reproducir": [
+"Play the chords on playback",
+"Toca els acords en reproduir",
+"Tocar os acordes ao reproducir",
+"Erreproduzitzean akordeak jo"
+],
+"Progresión": [
+"Progression",
+"Progressió",
+"Progresión",
+"Progresioa"
+],
+"Sus4": [
+"Sus4",
+"Sus4",
+"Sus4",
+"Sus4"
+],
+"+ Compás": [
+"+ Bar",
+"+ Compàs",
+"+ Compás",
+"+ Konpasa"
+],
+"− Compás": [
+"− Bar",
+"− Compàs",
+"− Compás",
+"− Konpasa"
+],
+"Siete acordes que encajan en la tonalidad: ninguno suena mal. Mantén pulsado para que suene.": [
+"Seven chords that fit the key: none of them sounds wrong. Hold one down to play it.",
+"Set acords que encaixen en la tonalitat: cap no sona malament. Mantén-ne un premut perquè soni.",
+"Sete acordes que encaixan na tonalidade: ningún soa mal. Mantén un premido para que soe.",
+"Tonalitatean ondo doazen zazpi akorde: bat ere ez da gaizki entzuten. Eutsi bati sakatuta jotzeko."
+],
+"Forma de tocar": [
+"Playing style",
+"Manera de tocar",
+"Forma de tocar",
+"Jotzeko modua"
+],
+"Tonalidad": [
+"Key",
+"Tonalitat",
+"Tonalidade",
+"Tonalitatea"
+],
+"Acordes:": [
+"Chords:",
+"Acords:",
+"Acordes:",
+"Akordeak:"
+],
+"Acordes": [
+"Chords",
+"Acords",
+"Acordes",
+"Akordeak"
+],
+"Sonido": [
+"Sound",
+"So",
+"Son",
+"Soinua"
+],
+"Bajo": [
+"Bass",
+"Baix",
+"Baixo",
+"Baxua"
+],
+"Grabar los acordes en una pista": [
+"Record the chords onto a track",
+"Grava els acords en una pista",
+"Gravar os acordes nunha pista",
+"Akordeak pista batean grabatu"
+],
+"Séptima": [
+"Seventh",
+"Sèptima",
+"Sétima",
+"Zazpigarrena"
+],
+"Silencio": [
+"Rest",
+"Silenci",
+"Silencio",
+"Isilunea"
+],
+"Toca": [
+"Play",
+"Toca",
+"Toca",
+"Jo"
+],
+"Acordes en la pista {0}": [
+"Chords on track {0}",
+"Acords a la pista {0}",
+"Acordes na pista {0}",
+"Akordeak {0}. pistan"
+],
+"Acordes grabados en la pista {0} ({1} compases). Quedan apagados para no oírlos doble.": [
+"Chords recorded onto track {0} ({1} bars). They are now off so you don't hear them twice.",
+"Acords gravats a la pista {0} ({1} compassos). Queden apagats per no sentir-los doble.",
+"Acordes gravados na pista {0} ({1} compases). Quedan apagados para non oílos dobre.",
+"Akordeak {0}. pistan grabatuta ({1} konpas). Itzalita geratzen dira, bikoitza ez entzuteko."
+],
+"Arpegio": [
+"Arpeggio",
+"Arpegi",
+"Arpexo",
+"Arpegioa"
+],
+"BRILLO": [
+"BRIGHT",
+"BRILL",
+"BRILLO",
+"DISTIRA"
+],
+"ESPACIO": [
+"SPACE",
+"ESPAI",
+"ESPAZO",
+"ESPAZIOA"
+],
+"Compás {0} elegido: toca un acorde para ponerlo.": [
+"Bar {0} selected: tap a chord to put it there.",
+"Compàs {0} triat: toca un acord per posar-l'hi.",
+"Compás {0} escollido: toca un acorde para poñelo.",
+"{0}. konpasa aukeratuta: ukitu akorde bat jartzeko."
+],
+"Compás {0}: {1}": [
+"Bar {0}: {1}",
+"Compàs {0}: {1}",
+"Compás {0}: {1}",
+"{0}. konpasa: {1}"
+],
+"Cuerdas": [
+"Strings",
+"Cordes",
+"Cordas",
+"Sokak"
+],
+"Grabando los acordes…": [
+"Recording the chords…",
+"Gravant els acords…",
+"Gravando os acordes…",
+"Akordeak grabatzen…"
+],
+"Mayor": [
+"Major",
+"Major",
+"Maior",
+"Maiorra"
+],
+"Menor": [
+"Minor",
+"Menor",
+"Menor",
+"Minorra"
+],
+"No se pudieron grabar los acordes.": [
+"Couldn't record the chords.",
+"No s'han pogut gravar els acords.",
+"Non se puideron gravar os acordes.",
+"Ezin izan dira akordeak grabatu."
+],
+"Pad": [
+"Pad",
+"Pad",
+"Pad",
+"Pad"
+],
+"Piano eléctrico": [
+"Electric piano",
+"Piano elèctric",
+"Piano eléctrico",
+"Piano elektrikoa"
+],
+"Punteado": [
+"Pluck",
+"Puntejat",
+"Punteado",
+"Hatz-jotzea"
+],
+"Rasgueo": [
+"Strum",
+"Rasgueig",
+"Rasgueo",
+"Rasgeoa"
+],
+"Sostenido": [
+"Sustained",
+"Sostingut",
+"Sostido",
+"Luzatua"
+],
+"Órgano": [
+"Organ",
+"Orgue",
+"Órgano",
+"Organoa"
+],
+"Toca un compás y luego un acorde para cambiarlo. Suena con la canción de batería, o con la parte A/B elegida en Batería.": [
+"Tap a bar, then a chord to change it. It plays along with the drum song, or with the A/B part chosen in Drums.",
+"Toca un compàs i després un acord per canviar-lo. Sona amb la cançó de bateria, o amb la part A/B triada a Bateria.",
+"Toca un compás e despois un acorde para cambialo. Soa coa canción de batería, ou coa parte A/B escollida en Batería.",
+"Ukitu konpas bat eta gero akorde bat aldatzeko. Bateria-kantarekin batera jotzen du, edo Bateria-n aukeratutako A/B zatiarekin."
+],
+"el botón «Acordes» abre un sinte de acordes. Eliges la tonalidad y tienes siete acordes que encajan en ella; mantén pulsado uno para que suene. «Séptima» y «Sus4» les dan otro color. En «Progresión» pones un acorde por compás para la parte A y la B: toca un compás y después el acorde. Con «Tocar los acordes al reproducir», suenan a tempo siguiendo la canción de batería (o la parte A/B elegida), como pad, rasgueo o arpegio, con bajo si quieres. «Grabar en la pista» los pasa a una pista.": [
+"the “Chords” button opens a chord synth. Pick the key and you get seven chords that fit it; hold one down to play it. “Seventh” and “Sus4” give them another colour. In “Progression” you set one chord per bar for parts A and B: tap a bar, then the chord. With “Play the chords on playback” they play in time following the drum song (or the chosen A/B part), as a pad, strum or arpeggio, with bass if you like. “Record onto track” puts them on a track.",
+"el botó «Acords» obre un sintetitzador d'acords. Tries la tonalitat i tens set acords que hi encaixen; mantén-ne un premut perquè soni. «Sèptima» i «Sus4» els donen un altre color. A «Progressió» poses un acord per compàs per a la part A i la B: toca un compàs i després l'acord. Amb «Toca els acords en reproduir», sonen a temps seguint la cançó de bateria (o la part A/B triada), com a pad, rasgueig o arpegi, amb baix si vols. «Grava a la pista» els passa a una pista.",
+"o botón «Acordes» abre un sinte de acordes. Escolles a tonalidade e tes sete acordes que encaixan nela; mantén un premido para que soe. «Sétima» e «Sus4» dánlles outra cor. En «Progresión» pos un acorde por compás para a parte A e a B: toca un compás e despois o acorde. Con «Tocar os acordes ao reproducir», soan a tempo seguindo a canción de batería (ou a parte A/B escollida), como pad, rasgueo ou arpexo, con baixo se queres. «Gravar na pista» pásaos a unha pista.",
+"«Akordeak» botoiak akorde-sintetizadore bat irekitzen du. Tonalitatea aukeratu eta bertan ondo doazen zazpi akorde dituzu; eutsi bati sakatuta jotzeko. «Zazpigarrena» eta «Sus4»-k beste kolore bat ematen diete. «Progresioa»-n akorde bat jartzen duzu konpas bakoitzeko, A eta B zatietarako: ukitu konpas bat eta gero akordea. «Erreproduzitzean akordeak jo» piztuta, tenporan jotzen dute bateria-kantari jarraituz (edo aukeratutako A/B zatiari), pad, rasgeo edo arpegio gisa, nahi baduzu baxuarekin. «Pistan grabatu»-k pista batera pasatzen ditu."
 ]
 };
