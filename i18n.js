@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.17 (11 dic 2026).": [
-"1.17 (11 Dec 2026).",
-"1.17 (11 des 2026).",
-"1.17 (11 dec 2026).",
-"1.17 (2026ko abe. 11)."
+"1.18 (13 dic 2026).": [
+"1.18 (13 Dec 2026).",
+"1.18 (13 des 2026).",
+"1.18 (13 dec 2026).",
+"1.18 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -1571,5 +1571,143 @@ self.L10N={
 "Acaba la gravació abans de canviar l'idioma",
 "Remata a gravación antes de cambiar o idioma",
 "Amaitu grabazioa hizkuntza aldatu aurretik"
+],
+"Bloque A-B: copiar, mover…": [
+"A-B block: copy, move…",
+"Bloc A-B: copiar, moure…",
+"Bloque A-B: copiar, mover…",
+"A-B blokea: kopiatu, mugitu…"
+],
+"Bloque A-B": [
+"A-B block",
+"Bloc A-B",
+"Bloque A-B",
+"A-B blokea"
+],
+"Destino": [
+"Destination",
+"Destinació",
+"Destino",
+"Helburua"
+],
+"Destino antes": [
+"Destination earlier",
+"Destinació abans",
+"Destino antes",
+"Helburua lehenago"
+],
+"Destino después": [
+"Destination later",
+"Destinació després",
+"Destino despois",
+"Helburua geroago"
+],
+"Pistas": [
+"Tracks",
+"Pistes",
+"Pistas",
+"Pistak"
+],
+"Todas": [
+"All",
+"Totes",
+"Todas",
+"Denak"
+],
+"Copiar aquí": [
+"Copy here",
+"Copia aquí",
+"Copiar aquí",
+"Kopiatu hona"
+],
+"Insertar": [
+"Insert",
+"Insereix",
+"Inserir",
+"Txertatu"
+],
+"Mover aquí": [
+"Move here",
+"Mou aquí",
+"Mover aquí",
+"Mugitu hona"
+],
+"«Copiar aquí» pone el bloque en el destino y lo sustituye; el destino avanza solo, así que puedes repetirlo para encadenar copias. «Insertar» lo mete y empuja hacia atrás lo que hay después. «Mover aquí» lo lleva y deja su sitio en silencio; el bucle se mueve con él.": [
+"“Copy here” puts the block at the destination, replacing what was there; the destination then moves on by itself, so you can repeat it to chain copies. “Insert” puts it in and pushes everything after it later. “Move here” takes it there and leaves its old place silent; the loop moves with it.",
+"«Copia aquí» posa el bloc a la destinació i el substitueix; la destinació avança sola, així que pots repetir-ho per encadenar còpies. «Insereix» el fica i empeny enrere el que hi ha després. «Mou aquí» el porta i deixa el seu lloc en silenci; el bucle es mou amb ell.",
+"«Copiar aquí» pon o bloque no destino e substitúeo; o destino avanza só, así que podes repetilo para encadear copias. «Inserir» méteo e empurra cara atrás o que hai despois. «Mover aquí» lévao e deixa o seu sitio en silencio; o bucle móvese con el.",
+"«Kopiatu hona»-k blokea helburuan jartzen du, han zegoena ordeztuz; helburua berez aurreratzen da, beraz errepika dezakezu kopiak katean jartzeko. «Txertatu»-k sartu egiten du eta atzetik dagoena atzerago bultzatzen du. «Mugitu hona»-k eraman egiten du eta bere lekua isilik uzten du; bucle-a berarekin mugitzen da."
+],
+"Bloque A-B:": [
+"A-B block:",
+"Bloc A-B:",
+"Bloque A-B:",
+"A-B blokea:"
+],
+"mantén pulsado «Bucle» (o Tempo › «Bloque A-B») para copiar, insertar o mover el tramo A-B en todas las pistas o en una, eligiendo el destino por compases. Se puede deshacer.": [
+"hold “Loop” (or Tempo › “A-B block”) to copy, insert or move the A-B stretch on all tracks or on one, choosing the destination by bars. It can be undone.",
+"mantén premut «Bucle» (o Tempo › «Bloc A-B») per copiar, inserir o moure el tram A-B a totes les pistes o en una, triant la destinació per compassos. Es pot desfer.",
+"mantén premido «Bucle» (ou Tempo › «Bloque A-B») para copiar, inserir ou mover o tramo A-B en todas as pistas ou nunha, escollendo o destino por compases. Pódese desfacer.",
+"eutsi sakatuta «Bucle» (edo Tenpoa › «A-B blokea») A-B tartea pista guztietan edo batean kopiatu, txertatu edo mugitzeko, helburua konpasez aukeratuta. Desegin daiteke."
+],
+"compás {0}": [
+"bar {0}",
+"compàs {0}",
+"compás {0}",
+"{0}. konpasa"
+],
+"Marca A y B primero.": [
+"Set A and B first.",
+"Marca A i B primer.",
+"Marca A e B primeiro.",
+"Markatu A eta B lehenik."
+],
+"El punto de inserción está dentro de A-B.": [
+"The insert point is inside A-B.",
+"El punt d'inserció és dins d'A-B.",
+"O punto de inserción está dentro de A-B.",
+"Txertatzeko puntua A-B barruan dago."
+],
+"El destino es el propio bloque.": [
+"The destination is the block itself.",
+"La destinació és el mateix bloc.",
+"O destino é o propio bloque.",
+"Helburua blokea bera da."
+],
+"No hay nada grabado en A-B.": [
+"Nothing recorded in A-B.",
+"No hi ha res gravat a A-B.",
+"Non hai nada gravado en A-B.",
+"Ez dago ezer grabatuta A-B-n."
+],
+"Bloque movido a {0}.": [
+"Block moved to {0}.",
+"Bloc mogut a {0}.",
+"Bloque movido a {0}.",
+"Blokea hona mugituta: {0}."
+],
+"Bloque insertado en {0}.": [
+"Block inserted at {0}.",
+"Bloc inserit a {0}.",
+"Bloque inserido en {0}.",
+"Blokea hemen txertatuta: {0}."
+],
+"Bloque copiado en {0}.": [
+"Block copied to {0}.",
+"Bloc copiat a {0}.",
+"Bloque copiado en {0}.",
+"Blokea hona kopiatuta: {0}."
+],
+"Ya no se puede deshacer: la pista ha cambiado.": [
+"Can't undo any more: the track has changed.",
+"Ja no es pot desfer: la pista ha canviat.",
+"Xa non se pode desfacer: a pista cambiou.",
+"Ezin da desegin: pista aldatu egin da."
+],
+"A-B: compases {0}–{1} ({2} s)": [
+"A-B: bars {0}–{1} ({2} s)",
+"A-B: compassos {0}–{1} ({2} s)",
+"A-B: compases {0}–{1} ({2} s)",
+"A-B: {0}–{1} konpasak ({2} s)"
 ]
 };

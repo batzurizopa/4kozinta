@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-CbYtoPeH/2w44pv/1edBWnw9mrC/shY0DtPpVnZ3Zmg='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-CUxGWlWSRvkjgTc59hsuxsFrrEx+3TZEQDvCzz8eeaM='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -204,7 +204,18 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p class="st" id="lbT"></p>
 <h3>Clic</h3>
 <div class="row"><label for="bPrev">Escuchar el clic sin reproducir</label><button id="bPrev" aria-pressed="false">Escuchar</button></div>
+<div class="ac" style="margin:6px 0 12px"><button id="bBlkT">Bloque A-B: copiar, mover…</button></div>
 <p class="st">Toca «Tap tempo» al ritmo de la canción (4 toques o más). El primer tiempo de cada compás suena más agudo. «Cuenta» toca un compás entero antes de empezar a grabar.</p>
+</div></div>
+<div class="sheet" id="shB"><div class="pn" role="dialog" aria-modal="true" aria-labelledby="bkT">
+<div class="ph"><h2 id="bkT">Bloque A-B</h2><button data-x>Hecho</button></div>
+<p class="st" id="bkInfo"></p>
+<div class="fig" style="height:64px;margin-bottom:10px"><canvas id="bkCv" aria-hidden="true"></canvas></div>
+<div class="row" style="flex-wrap:nowrap"><label style="flex:1 1 60px">Destino</label><button id="bkDd" aria-label="Destino antes">−</button><span class="mono" id="bkDv" style="min-width:110px;text-align:center"></span><button id="bkDu" aria-label="Destino después">+</button></div>
+<div class="row"><label for="bkTr">Pistas</label><select id="bkTr" style="flex:0 1 140px"><option value="-1">Todas</option><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select></div>
+<div class="ac"><button id="bkC">Copiar aquí</button><button id="bkI">Insertar</button><button id="bkM">Mover aquí</button></div>
+<div class="ac" style="margin-top:8px"><button id="bkU">Deshacer</button></div>
+<p class="st">«Copiar aquí» pone el bloque en el destino y lo sustituye; el destino avanza solo, así que puedes repetirlo para encadenar copias. «Insertar» lo mete y empuja hacia atrás lo que hay después. «Mover aquí» lo lleva y deja su sitio en silencio; el bucle se mueve con él.</p>
 </div></div>
 <div class="sheet" id="shH"><div class="pn" role="dialog" aria-modal="true" aria-labelledby="hT">
 <div class="ph"><h2 id="hT">Cómo se usa</h2><button data-x>Cerrar</button></div>
@@ -221,11 +232,12 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Canal:</b> toca el número de pista. PAN, filtro HPF, COMP, GRAVES, MEDIOS, AGUDOS, DRIVE (saturación), CINTA (casete de 4 pistas clásico: satura suave, realza graves en torno a 90 Hz, oscurece los agudos y añade un ligero wow/flutter) y ECO (envío al eco con muelle; los valores bajos son sutiles). También: importar audio, deshacer, borrar y fusionar.</p>
 <p><b>Master:</b> VARI (varispeed), tiempo, repeticiones y nivel del eco, muelle y retorno.</p>
 <p><b>Doblar en estéreo:</b> en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una copia que va exactamente a tiempo pero con la fase cambiada, y abre las dos a izquierda y derecha. Si quieres que suene más a «tocado dos veces», sube «Retraso de la copia» (0–40 ms). «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.</p>
+<p><b>Bloque A-B:</b> mantén pulsado «Bucle» (o Tempo › «Bloque A-B») para copiar, insertar o mover el tramo A-B en todas las pistas o en una, eligiendo el destino por compases. Se puede deshacer.</p>
 <p><b>Mandos:</b> arrastra arriba o abajo. Doble toque devuelve el valor inicial.</p>
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.17 (11 dic 2026).</p>
+<p><b>Versión:</b> 1.18 (13 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Idioma:</b> en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.</p>
@@ -275,13 +287,13 @@ const db=()=>dbp||(dbp=new Promise((ok,ko)=>{try{const r=indexedDB.open('cinta4b
 const op=async(st,mode,fn)=>{const d=await db();return new Promise((ok,ko)=>{const tx=d.transaction(st,mode),q=fn(tx.objectStore(st));tx.oncomplete=()=>ok(q&&q.result);tx.onerror=()=>ko(tx.error);tx.onabort=()=>ko(tx.error)})};
 const dget=(st,k)=>op(st,'readonly',s=>s.get(k)),dput=(st,k,v)=>op(st,'readwrite',s=>s.put(v,k)),ddel=(st,k)=>op(st,'readwrite',s=>s.delete(k)),dall=st=>op(st,'readonly',s=>s.getAll());
 const saveSess=()=>{clearTimeout(saveSess.h);saveSess.h=setTimeout(async()=>{S.dur=longest();S.upd=Date.now();try{await dput('sess',S.id,JSON.parse(JSON.stringify(S)))}catch(e){}},300)};
-const saveAud=async i=>{const t=T[i];try{await dput('aud',S.id+':'+i,t.len?{d:t.data.slice(0,t.len),d2:t.data2?t.data2.slice(0,t.len):null,sr:t.sr}:null)}catch(e){toast(lt('No se pudo guardar el audio en el móvil'))}saveSess()};
+const saveAud=async i=>{const t=T[i];t.ver=(t.ver||0)+1;try{await dput('aud',S.id+':'+i,t.len?{d:t.data.slice(0,t.len),d2:t.data2?t.data2.slice(0,t.len):null,sr:t.sr}:null)}catch(e){toast(lt('No se pudo guardar el audio en el móvil'))}saveSess()};
 const fmtD=ms=>{const d=new Date(ms);return d.toLocaleDateString(LOCS[LANG],{day:'numeric',month:'short'})+' '+d.toLocaleTimeString(LOCS[LANG],{hour:'2-digit',minute:'2-digit'})};
 function norm(s){return{id:s.id,name:s.name||lt('Sin nombre'),created:s.created||Date.now(),upd:s.upd||Date.now(),dur:s.dur||0,exp:s.exp||0,m:{...MD,...(s.m||{})},t:[...Array(N)].map((_,i)=>({...TD,...((s.t||[])[i]||{})}))}}
 function blank(){return norm({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:lt('Idea ')+fmtD(Date.now()),created:Date.now()})}
 S=blank();
-async function newSession(){await stop();S=blank();T.forEach(t=>{setA(t,null);t.prev=null});pos=0;armed=0;try{localStorage.setItem('c4last',S.id)}catch(e){}saveSess();refreshAll();msg(lt('Nueva idea lista. Pulsa ● para grabar.'))}
-async function openSession(id){await stop();const s=await dget('sess',id);if(!s)return newSession();S=norm(s);
+async function newSession(){await stop();blkU=null;S=blank();T.forEach(t=>{setA(t,null);t.prev=null});pos=0;armed=0;try{localStorage.setItem('c4last',S.id)}catch(e){}saveSess();refreshAll();msg(lt('Nueva idea lista. Pulsa ● para grabar.'))}
+async function openSession(id){await stop();blkU=null;const s=await dget('sess',id);if(!s)return newSession();S=norm(s);
   for(const t of T){t.prev=null;setA(t,null);try{const v=await dget('aud',S.id+':'+t.i);if(v&&v.d){setA(t,v.d,v.d2,v.sr);if(v.d2)S.t[t.i].st=true}}catch(e){}}
   pos=0;armed=Math.max(0,T.findIndex(t=>!t.len));try{localStorage.setItem('c4last',S.id)}catch(e){}refreshAll();msg('')}
 
@@ -743,7 +755,9 @@ $('#bA').onclick=()=>{if(S.m.lbars){S.m.la=snapBar(now());S.m.lb=S.m.la+S.m.lbar
   S.m.la=Math.max(0,now());if(S.m.lb<=S.m.la)S.m.lb=S.m.la+barS();apply();draw();toast(lf('Inicio del bucle: {0}',fmtT(S.m.la)))};
 $('#bB').onclick=()=>{if(S.m.lbars){const n=Math.max(1,Math.round((now()-S.m.la)/barS()));S.m.lbars=n;S.m.lb=S.m.la+n*barS();S.m.loop=true;apply();refreshBtns();draw();toast(lf(n===1?'Bucle de {0} compás':'Bucle de {0} compases',n));return}
   const b=now();if(b<=S.m.la+.2){toast(lt('B debe ir después de A'));return}S.m.lb=b;S.m.loop=true;apply();refreshBtns();draw();toast(lt('Bucle')+' '+fmtT(S.m.la)+' – '+fmtT(S.m.lb))};
-$('#bLoop').onclick=()=>{S.m.loop=!S.m.loop;if(S.m.loop&&S.m.lbars&&!(S.m.lb>S.m.la)){S.m.la=snapBar(now());S.m.lb=S.m.la+S.m.lbars*barS()}apply();refreshBtns();draw()};
+{let lt0=null,lng=false;const b=$('#bLoop');b.addEventListener('pointerdown',()=>{lng=false;clearTimeout(lt0);lt0=setTimeout(()=>{lng=true;openBlock()},550)});
+  ['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>clearTimeout(lt0)));b.addEventListener('contextmenu',e=>e.preventDefault());b._lng=()=>{const r=lng;lng=false;return r}}
+$('#bLoop').onclick=()=>{if($('#bLoop')._lng())return;S.m.loop=!S.m.loop;if(S.m.loop&&S.m.lbars&&!(S.m.lb>S.m.la)){S.m.la=snapBar(now());S.m.lb=S.m.la+S.m.lbars*barS()}apply();refreshBtns();draw()};
 $('#bClick').onclick=()=>{S.m.click=!S.m.click;apply();refreshBtns();if(playing)nextBeat=Math.ceil(now()/spb())};
 $('#bPre').onclick=()=>{S.m.pre=!S.m.pre;apply();refreshBtns()};
 function setBpm(v){const ob=barS();S.m.bpm=Math.min(240,Math.max(40,Math.round(+v||100)));relocLoop(ob);apply();refreshBtns();if(playing)nextBeat=Math.ceil(now()/spb());if(prv)prvReset()}
@@ -754,6 +768,60 @@ $('#clv').oninput=e=>{S.m.clv=+e.target.value;apply()};
 let taps=[];$('#bTap').onclick=async()=>{ensure();await ctx.resume();const t=performance.now();if(taps.length&&t-taps[taps.length-1]>2000)taps=[];taps.push(t);if(taps.length>6)taps.shift();
   blip(ctx.currentTime+.005,taps.length===1);if(taps.length>=2){const iv=[];for(let k=1;k<taps.length;k++)iv.push(taps[k]-taps[k-1]);iv.sort((a,b)=>a-b);setBpm(60000/iv[iv.length>>1])}
   $('#bTap').textContent=lt('Tap tempo')+(taps.length<4?' ('+taps.length+')':' · '+S.m.bpm)};
+
+/* ---------- bloque A-B: copiar, insertar, mover ---------- */
+let blkDst=0,blkU=null;
+const BXF=128;
+function blkPos(v){return S.m.lbars||S.m.click?lf('compás {0}',Math.round(v/barS())+1):fmtT(v)}
+function blkCh(d,len,op,s0,n,dd){
+  const src=new Float32Array(n);if(s0<len)src.set(d.subarray(s0,Math.min(len,s0+n)));
+  if(op===1){const out=new Float32Array(len>dd?len+n:dd+n);out.set(d.subarray(0,Math.min(len,dd)));out.set(src,dd);if(len>dd)out.set(d.subarray(dd,len),dd+n);
+    for(let k=0;k<32&&k<n/2;k++){out[dd+k]*=k/32;out[dd+n-1-k]*=k/32}return out}
+  const out=new Float32Array(Math.max(len,dd+n));out.set(d.subarray(0,len));
+  const h=new Float32Array(BXF),tl=new Float32Array(BXF);for(let k=0;k<BXF;k++){const a=dd+k,b=dd+n-BXF+k;h[k]=a<len?d[a]:0;tl[k]=b>=0&&b<len?d[b]:0}
+  out.set(src,dd);
+  if(op===2){const e=Math.min(s0+n,len),b1=Math.min(e,dd);if(b1>s0)out.fill(0,s0,b1);const a2=Math.max(s0,dd+n);if(e>a2)out.fill(0,a2,e)}
+  if(n>2*BXF){if(dd>0&&dd<len)for(let k=0;k<BXF;k++){const g=k/BXF;out[dd+k]=h[k]*(1-g)+out[dd+k]*g}
+    if(dd+n<len)for(let k=0;k<BXF;k++){const i=dd+n-BXF+k,g=k/BXF;out[i]=out[i]*(1-g)+tl[k]*g}}
+  return out}
+async function blkDo(op){
+  if(!(S.m.lb>S.m.la)){toast(lt('Marca A y B primero.'));return}
+  const la=S.m.la,lb=S.m.lb,bl=lb-la,tr=+$('#bkTr').value;
+  if(op===1&&blkDst>la+1e-3&&blkDst<lb-1e-3){toast(lt('El punto de inserción está dentro de A-B.'));return}
+  if(op!==1&&Math.abs(blkDst-la)<1e-3){toast(lt('El destino es el propio bloque.'));return}
+  const sel=[];T.forEach((t,i)=>{if(tr>=0&&i!==tr)return;if(!t.len)return;const s0=Math.round(la*t.sr),dd=Math.round(blkDst*t.sr),has=t.len>s0;
+    if(op!==1&&!has&&dd>=t.len)return;if(op===1&&!has&&t.len<=dd)return;sel.push(i)});
+  if(!sel.length){toast(lt('No hay nada grabado en A-B.'));return}
+  if(playing)await stop();
+  const und={m:[],la,lb};
+  for(const i of sel){const t=T[i],s0=Math.round(la*t.sr),n=Math.round(lb*t.sr)-s0,dd=Math.round(blkDst*t.sr);
+    const sn=snap(t);und.m.push([i,sn]);t.prev=snap(t);
+    const d=blkCh(t.data,t.len,op,s0,n,dd),d2=t.data2?blkCh(t.data2,t.len,op,s0,n,dd):null;setA(t,d,d2,t.sr)}
+  for(const i of sel)saveAud(i);
+  und.v=sel.map(i=>T[i].ver);blkU=und;
+  const p=blkPos(blkDst);
+  if(op===2){S.m.la=blkDst;S.m.lb=blkDst+bl;S.m.loop=true;blkDst=S.m.lb;toast(lf('Bloque movido a {0}.',p))}
+  else{if(op===1&&la>=blkDst-1e-3&&tr<0){S.m.la+=bl;S.m.lb+=bl}blkDst+=bl;toast(lf(op?'Bloque insertado en {0}.':'Bloque copiado en {0}.',p))}
+  apply();refreshAll();paintBlock()}
+function blkUndo(){if(!blkU)return;if(blkU.m.some(([i],k)=>T[i].ver!==blkU.v[k])){toast(lt('Ya no se puede deshacer: la pista ha cambiado.'));blkU=null;paintBlock();return}
+  if(playing)stop();for(const [i,sn] of blkU.m){setA(T[i],sn.d,sn.d2,sn.sr);S.t[i].st=!!sn.d2||S.t[i].st;saveAud(i)}S.m.la=blkU.la;S.m.lb=blkU.lb;blkU=null;apply();refreshAll();paintBlock();toast(lt('Deshecho'))}
+function paintBlock(){
+  const ok=S.m.lb>S.m.la,bl=S.m.lb-S.m.la;
+  $('#bkInfo').textContent=!ok?lt('Marca A y B primero.'):(S.m.lbars||S.m.click?lf('A-B: compases {0}–{1} ({2} s)',Math.round(S.m.la/barS())+1,Math.max(Math.round(S.m.la/barS())+1,Math.round(S.m.lb/barS())),bl.toFixed(1)):'A-B: '+fmtT(S.m.la)+' – '+fmtT(S.m.lb)+' ('+bl.toFixed(1)+' s)');
+  $('#bkDv').textContent=blkPos(blkDst);['#bkC','#bkI','#bkM'].forEach(id=>$(id).disabled=!ok);$('#bkU').disabled=!blkU;
+  const c=$('#bkCv'),r=c.getBoundingClientRect(),dpr=devicePixelRatio||1;if(!r.width)return;c.width=Math.round(r.width*dpr);c.height=Math.round(r.height*dpr);
+  const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);const w=r.width,h=r.height,ink=getComputedStyle(document.body).color,tr=+$('#bkTr').value;
+  g.clearRect(0,0,w,h);const end=Math.max(longest(),S.m.lb,blkDst+bl)+1,px=w/end,lh=(h-4)/N;
+  T.forEach((t,i)=>{if(!t.len)return;g.fillStyle=cssv('--c'+i);g.globalAlpha=tr<0||tr===i?.85:.25;g.fillRect(0,2+i*lh+lh*.25,dur(t)*px,lh*.5)});
+  if(ok){g.globalAlpha=.15;g.fillStyle=ink;g.fillRect(S.m.la*px,0,bl*px,h);g.globalAlpha=1;g.strokeStyle=cssv('--rec');g.lineWidth=2;g.strokeRect(blkDst*px+1,1,Math.max(2,bl*px-2),h-2)}
+  g.globalAlpha=1}
+function openBlock(){blkDst=S.m.lb>S.m.la?S.m.lb:0;openSh('#shB');requestAnimationFrame(paintBlock)}
+$('#bBlkT').onclick=openBlock;
+$('#bkDd').onclick=()=>{blkDst=Math.max(0,blkDst-blkStepV());paintBlock()};
+$('#bkDu').onclick=()=>{blkDst+=blkStepV();paintBlock()};
+const blkStepV=()=>S.m.lbars||S.m.click?barS():.1;
+$('#bkTr').onchange=paintBlock;
+$('#bkC').onclick=()=>blkDo(0);$('#bkI').onclick=()=>blkDo(1);$('#bkM').onclick=()=>blkDo(2);$('#bkU').onclick=blkUndo;
 let prv=false,prvT0=0,prvK=0;
 function prvReset(){prvT0=ctx.currentTime+.08;prvK=0}
 function stopPrev(){if(!prv)return;prv=false;const b=$('#bPrev');b.classList.remove('on');b.textContent=lt('Escuchar');b.setAttribute('aria-pressed',false)}
