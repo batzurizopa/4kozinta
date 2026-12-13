@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.24 (13 dic 2026).": [
-"1.24 (13 Dec 2026).",
-"1.24 (13 des 2026).",
-"1.24 (13 dec 2026).",
-"1.24 (2026ko abe. 13)."
+"1.25 (13 dic 2026).": [
+"1.25 (13 Dec 2026).",
+"1.25 (13 des 2026).",
+"1.25 (13 dec 2026).",
+"1.25 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2603,5 +2603,77 @@ self.L10N={
 "«Bateria» obre la bateria a pantalla completa. Els vuit pads toquen crash, ride, toms, bombo, caixa i charles: com més amunt toques el pad, més fort sona. La palanca porta el ritme: el centre l'encén o l'apaga, amunt fa un redoble, avall el final, esquerra la part A i dreta la B. ▲ i ▼ afinen el kit més agut o més greu. ● grava a una pista el que toques amb els pads, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: Q W E R / A S D F, les fletxes i Retorn.",
 "«Batería» abre a batería a pantalla completa. Os oito pads tocan crash, ride, toms, bombo, caixa e charles: canto máis arriba no pad, máis forte soa. A panca leva o ritmo: o centro acéndeo ou apágao, arriba mete un redobre, abaixo o final, esquerda a parte A e dereita a B. ▲ e ▼ afinan o kit máis agudo ou máis grave. ● grava nunha pista o que tocas cos pads, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: Q W E R / A S D F, as frechas e Intro.",
 "«Bateria»-k bateria pantaila osoan irekitzen du. Zortzi padek crash, ride, tomak, bonboa, kaxa eta txarlesa jotzen dituzte: padaren goialdean jo, gogorrago. Palankak erritmoa darama: erdikoak piztu edo itzali, gora betegarria, behera amaiera, ezkerrera A zatia eta eskuinera B. ▲ eta ▼ kit-a altuago edo baxuago afinatzen dute. ●-k padekin jotzen duzuna pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: Q W E R / A S D F, geziak eta Sartu."
+],
+"suave": [
+"soft",
+"suau",
+"suave",
+"leuna"
+],
+"ride": [
+"ride",
+"ride",
+"ride",
+"ride"
+],
+"crash": [
+"crash",
+"crash",
+"crash",
+"crash"
+],
+"tom": [
+"tom",
+"tom",
+"tom",
+"tom"
+],
+"2": [
+"2",
+"2",
+"2",
+"2"
+],
+"Género": [
+"Genre",
+"Gènere",
+"Xénero",
+"Generoa"
+],
+"Patrón": [
+"Pattern",
+"Patró",
+"Patrón",
+"Patroia"
+],
+"Batería grabada en la pista {0}. La caja de ritmos queda apagada para no oírla doble.": [
+"Drums recorded onto track {0}. The drum machine is now off so you don't hear it twice.",
+"Bateria gravada a la pista {0}. La caixa de ritmes queda apagada per no sentir-la doble.",
+"Batería gravada na pista {0}. A caixa de ritmos queda apagada para non oíla dobre.",
+"Bateria {0}. pistan grabatuta. Erritmo-kaxa itzalita geratzen da, bikoitza ez entzuteko."
+],
+"Hay una canción de batería: vacíala en SONG para elegir patrones.": [
+"There's a drum song: clear it in SONG to pick patterns.",
+"Hi ha una cançó de bateria: buida-la a SONG per triar patrons.",
+"Hai unha canción de batería: baléiraa en SONG para escoller patróns.",
+"Bateria-kanta bat dago: hustu SONG-en patroiak aukeratzeko."
+],
+"No ha sonado nada: la pista no cambia.": [
+"Nothing played: the track is unchanged.",
+"No ha sonat res: la pista no canvia.",
+"Non soou nada: a pista non cambia.",
+"Ez da ezer entzun: pista ez da aldatzen."
+],
+"Palanca: arriba redoble, abajo final, izquierda y derecha patrón anterior o siguiente; centro enciende o apaga el ritmo": [
+"Stick: up fill, down ending, left and right previous or next pattern; centre turns the beat on or off",
+"Palanca: amunt redoble, avall final, esquerra i dreta patró anterior o següent; el centre encén o apaga el ritme",
+"Panca: arriba redobre, abaixo final, esquerda e dereita patrón anterior ou seguinte; o centro acende ou apaga o ritmo",
+"Palanka: gora betegarria, behera amaiera, ezker-eskuin aurreko edo hurrengo patroia; erdikoak erritmoa piztu edo itzaltzen du"
+],
+"«Batería» abre la caja de ritmos a pantalla completa. Arriba eliges el género; los ocho botones grandes son patrones de ese género, con su dibujo: A (estrofa) suave, normal, 2 y con ride; B (estribillo) normal, 2, con crash y con tom. Al pulsar uno, entra en el siguiente compás. La palanca: el centro enciende o apaga el ritmo, arriba redoble, abajo final, a los lados el patrón anterior o siguiente. ▲ y ▼ afinan el kit. ● graba en una pista lo que va sonando mientras cambias de patrón, ▶ reproduce y ≡ abre la canción y los ajustes. Con teclado: 1–8, las flechas e Intro.": [
+"“Drums” opens the full-screen drum machine. Pick the genre at the top; the eight big buttons are patterns in that genre, each with its drawing: A (verse) soft, normal, 2 and with ride; B (chorus) normal, 2, with crash and with tom. Press one and it comes in on the next bar. The stick: the centre turns the beat on or off, up a fill, down the ending, the sides the previous or next pattern. ▲ and ▼ tune the kit. ● records onto a track what plays while you switch patterns, ▶ plays and ≡ opens the song and settings. On a keyboard: 1–8, the arrows and Enter.",
+"«Bateria» obre la caixa de ritmes a pantalla completa. A dalt tries el gènere; els vuit botons grans són patrons d'aquest gènere, amb el seu dibuix: A (estrofa) suau, normal, 2 i amb ride; B (tornada) normal, 2, amb crash i amb tom. En prémer-ne un, entra al compàs següent. La palanca: el centre encén o apaga el ritme, amunt redoble, avall final, als costats el patró anterior o següent. ▲ i ▼ afinen el kit. ● grava a una pista el que va sonant mentre canvies de patró, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: 1–8, les fletxes i Retorn.",
+"«Batería» abre a caixa de ritmos a pantalla completa. Arriba escolles o xénero; os oito botóns grandes son patróns dese xénero, co seu debuxo: A (estrofa) suave, normal, 2 e con ride; B (estribillo) normal, 2, con crash e con tom. Ao premer un, entra no seguinte compás. A panca: o centro acende ou apaga o ritmo, arriba redobre, abaixo final, aos lados o patrón anterior ou seguinte. ▲ e ▼ afinan o kit. ● grava nunha pista o que vai soando mentres cambias de patrón, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: 1–8, as frechas e Intro.",
+"«Bateria»-k erritmo-kaxa pantaila osoan irekitzen du. Goian generoa aukeratzen duzu; zortzi botoi handiak genero horretako patroiak dira, bakoitza bere marrazkiarekin: A (bertsoa) leuna, arrunta, 2 eta ride-arekin; B (leloa) arrunta, 2, crash-arekin eta tom-arekin. Bat sakatzean, hurrengo konpasean sartzen da. Palanka: erdikoak erritmoa piztu edo itzali, gora betegarria, behera amaiera, alboetara aurreko edo hurrengo patroia. ▲ eta ▼ kit-a afinatzen dute. ●-k patroiz aldatzen duzun bitartean entzuten dena pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: 1–8, geziak eta Sartu."
 ]
 };
