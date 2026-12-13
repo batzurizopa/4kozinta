@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-i59G/G2yl+lk1+6IsTq2wsLCfZ2QE8lFhk85AiQh7Ug='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-BhNz61BTJFiRsPxB9LR956x+16jY0nF+Kwe0AUAHxr8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -252,7 +252,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.19.3 (13 dic 2026).</p>
+<p><b>Versión:</b> 1.19.4 (13 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Idioma:</b> en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.</p>
@@ -344,8 +344,10 @@ function bus(ac,dest){const b={in:ac.createGain(),d:ac.createDelay(2),f:ac.creat
   b.in.connect(b.d);b.d.connect(b.f);b.f.connect(b.hp);b.hp.connect(b.fb);b.fb.connect(b.sat);b.sat.connect(b.d);b.hp.connect(b.eg);b.eg.connect(b.ret);
   b.in.connect(b.cv);b.eg.connect(b.cv);b.cv.connect(b.sg);b.sg.connect(b.ret);b.ret.connect(dest);return b}
 function setBus(b,m){b.d.delayTime.value=m.et;b.fb.gain.value=m.efb;b.eg.gain.value=m.eg;b.sg.gain.value=m.spr*1.4;b.ret.gain.value=m.ret}
+/* iPhone: «playback» saioak isilune-etengailua ez du kontuan hartzen; mikroa irekita dagoenean «play-and-record» */
+const aSess=t=>{try{if(navigator.audioSession&&navigator.audioSession.type!==t)navigator.audioSession.type=t}catch(e){}};
 function ensure(){
-  if(ctx)return ctx;
+  if(ctx)return ctx;aSess('playback');
   ctx=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});
   M={g:ctx.createGain(),an:[ctx.createAnalyser(),ctx.createAnalyser()]};const sp=ctx.createChannelSplitter(2);
   M.g.connect(softOut(ctx,ctx.destination));M.g.connect(sp);sp.connect(M.an[0],0);sp.connect(M.an[1],1);M.an.forEach(a=>a.fftSize=1024);
@@ -387,7 +389,7 @@ registerProcessor('c4cap',C)`;
 let inPk=0,inPk2=0,inHold=0;
 const need2=()=>ST.inMode==='split'||(armed>=0&&!!S.t[armed].st);
 async function getMic(){
-  ensure();await ctx.resume();
+  ensure();aSess('play-and-record');await ctx.resume();
   if(mic&&mic.getAudioTracks().some(t=>t.readyState==='live'))return mic;
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomedia');
   const a={echoCancellation:false,noiseSuppression:false,autoGainControl:!!ST.agc,channelCount:need2()?{ideal:2}:1};if(ST.dev)a.deviceId={exact:ST.dev};
@@ -405,7 +407,7 @@ async function getMic(){
     cap.onaudioprocess=e=>{const d=e.inputBuffer.getChannelData(0);let p=0;for(const v of d){const x=Math.abs(v);if(x>p)p=x}inPk=Math.max(inPk*.8,p);if(e.inputBuffer.numberOfChannels>1){let q=0;for(const v of e.inputBuffer.getChannelData(1)){const x=Math.abs(v);if(x>q)q=x}inPk2=Math.max(inPk2*.8,q);p=Math.max(p,q)}else inPk2=-1;autoPk=Math.max(autoPk,p);if(p>.98)inHold=Date.now();
       if(cap.on)chunks.push({f:Math.round(e.playbackTime*ctx.sampleRate)-2048,d:new Float32Array(d),d2:e.inputBuffer.numberOfChannels>1?new Float32Array(e.inputBuffer.getChannelData(1)):null})}}
   src.connect(cap);cap.connect(z);st.getAudioTracks().forEach(t=>t.addEventListener('ended',()=>{if(mic===st)closeMic()}));listDevices();micStatus();micUI();return mic}
-function closeMic(){if(rec)return;if(mic){mic.getTracks().forEach(t=>t.stop());mic=null}
+function closeMic(){if(rec)return;if(mic){mic.getTracks().forEach(t=>t.stop());mic=null;aSess('playback')}
   for(const n of [micSrc,inG,cap,monG]){if(n){try{n.disconnect()}catch(e){}}}if(cap&&cap.port)cap.port.onmessage=null;if(cap)cap.onaudioprocess=null;micSrc=inG=cap=monG=null;inPk=0;micUI()}
 function micUI(){const on=!!mic,b=$('#bMic');b.textContent=on?'MIC ON':'MIC OFF';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);if(!on){$('#inB').style.width='0';$('#inB2').style.width='0';$('#inS').textContent='—'}micStatus()}
 const autoClose=()=>{if(!ST.keep&&!rec)closeMic()};
