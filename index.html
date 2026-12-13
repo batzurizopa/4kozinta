@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-+6n3fNTfMwxHQIIP5zuEaY4ARWdwP4BmvVdTDwdN17k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-IrdYekKNZunpgeD/f/Dye6lgyyQ55m2CsRGGLa8ddt8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -252,7 +252,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.19.1 (13 dic 2026).</p>
+<p><b>Versión:</b> 1.19.2 (13 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Idioma:</b> en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.</p>
@@ -844,13 +844,13 @@ $('#bkC').onclick=()=>blkDo(0);$('#bkI').onclick=()=>blkDo(1);$('#bkM').onclick=
 const DR={kit:null,buf:null,gr:null,ld:null,bus:null,rr:{},oh:null,vo:[],nb:0,end:null,cr:false,fills:0,lastPart:null};
 const DRS=[['rock','Rock',4],['punk','Punk',4],['pop','Pop',4],['folk','Folk',4],['balada','Balada',4],['shuffle','Shuffle',4],['68','6/8',6],['vals','Vals',3]];
 const DRART={K:'kick',S:'snare',R:'rim',X:'xstick',H:'hhc',O:'hho',P:'hhp',D:'ride',B:'bell',C:'crash',T1:'htom',T2:'htom',T3:'ltom'};
-const DRTRIM={kick:2,snare:0,rim:-2,xstick:3,hhc:9,hhh:6,hho:5,hhp:7,ride:7,bell:2,crash:1,htom:0,ltom:0};
+const DRTRIM={kick:2,snare:0,rim:-3,xstick:0,hhc:2,hhh:1,hho:0,hhp:2,ride:2,bell:-1,crash:-3,htom:0,ltom:0};
 const drOn=()=>!!(S&&S.m.dr&&DR.buf&&DR.gr);
 function drLoad(){if(DR.ld)return DR.ld;ensure();
   DR.ld=(async()=>{const [k,g,a]=await Promise.all([fetch('drums/kit1.json').then(r=>r.json()),fetch('drums/grooves.json').then(r=>r.json()),fetch('drums/kit1.flac').then(r=>r.arrayBuffer())]);
     DR.buf=await ctx.decodeAudioData(a);DR.kit=k;DR.gr=g;DR.bus=ctx.createGain();DR.bus.connect(M.g);drVol();paintDrum()})();
   DR.ld.catch(()=>{DR.ld=null;toast(lt('No se pudo cargar la batería'))});return DR.ld}
-const drVol=()=>{if(DR.bus)DR.bus.gain.value=vg(S.m.drv)*.55};
+const drVol=()=>{if(DR.bus)DR.bus.gain.value=vg(S.m.drv)*1.0};
 function drPick(part){const st=DR.gr.styles[S.m.drs]||DR.gr.styles.rock,L=st[part]&&st[part].length?st[part]:st.A;let b=L[0];for(const g of L)if(Math.abs(g.bpm-S.m.bpm)<Math.abs(b.bpm-S.m.bpm))b=g;return b}
 function drFill(k){const st=DR.gr.styles[S.m.drs]||DR.gr.styles.rock,L=[...st.F].sort((a,b)=>Math.abs(a.bpm-S.m.bpm)-Math.abs(b.bpm-S.m.bpm)),m=Math.min(2,L.length);return L[k%m]}
 /* qué toca el compás b: I intro (cuenta), E final, F redoble, A/B parte */
@@ -866,11 +866,10 @@ function drEvents(b){const k=drKind(b);if(!k)return[];const st=DR.gr.styles[S.m.
   const prev=drKind(b-1);if(b>0&&(prev==='F'||(prev&&prev!==k&&k!=='F'&&prev!=='I'))||DR.cr){DR.cr=false;ev.push([0,'C',105,1])}
   return ev}
 function drHit(ac,dest,p,v,at,vs){const K=DR.kit;let art=DRART[p];if(!art)return;if(p==='O'&&v<70)art='hhh';
-  const zs=K.art[art],lv=K.lv[art],n=zs.length,q=(DR.gr.vq[p]||[40,64,90,115]);const nom=n===4?q:n===2?[q[1],q[3]]:[q[2]];
-  let z=0;for(let i=1;i<n;i++)if(Math.abs(nom[i]-v)<Math.abs(nom[z]-v))z=i;
-  let tg;if(n===1)tg=lv[0]+20*Math.log10(Math.max(.15,v/nom[0]));else if(v<=nom[0])tg=lv[0]+(v-nom[0])*.25;else if(v>=nom[n-1])tg=lv[n-1]+(v-nom[n-1])*.12;
-  else{let i=0;while(v>nom[i+1])i++;const f=(v-nom[i])/Math.max(1,nom[i+1]-nom[i]);tg=lv[i]+(lv[i+1]-lv[i])*f}
-  const gdb=Math.max(-30,Math.min(9,tg-lv[z]))+DRTRIM[art];
+  /* dinamika: jotzailearen abiadura (pertzentiletan) -> geruza; maila 18 dB-ko tartean (soinu-teknikari batek bezala konprimatua) */
+  const zs=K.art[art],lv=K.lv[art],n=zs.length,q=(DR.gr.vq[p]||[40,64,90,115]),lo=q[0],hi=Math.max(q[3],lo+1);
+  const r=Math.max(0,Math.min(1.15,(v-lo)/(hi-lo))),z=Math.min(n-1,Math.floor(Math.min(r,.999)*n));
+  const gdb=Math.max(-30,Math.min(6,lv[n-1]+(r-1)*18-lv[z]))+DRTRIM[art];
   const rr=zs[z],c=(DR.rr[art]=((DR.rr[art]||0)+1)),[o,l]=rr[c%rr.length],sr=DR.buf.sampleRate;
   const src=ac.createBufferSource(),gn=ac.createGain();src.buffer=DR.buf;src.playbackRate.value=(p==='T2'?.89:1)*vs;gn.gain.value=Math.pow(10,gdb/20);src.connect(gn);gn.connect(dest);
   src.start(Math.max(at,ac.currentTime),o/sr,l/sr);
@@ -890,7 +889,7 @@ async function drBounce(){const tr=+$('#drTr').value;await drLoad();if(playing)a
   const t=T[tr];if(t.len&&$('#drBnc').dataset.c!=='1'){const b=$('#drBnc');b.dataset.c='1';b.textContent=lf('¿Sustituir {0}?',tr+1);b.classList.add('dz');setTimeout(()=>{b.dataset.c='';b.textContent=lt('Grabar en la pista');b.classList.remove('dz')},3000);return}
   $('#drBnc').dataset.c='';$('#drBnc').textContent=lt('Grabar en la pista');$('#drBnc').classList.remove('dz');
   $('#drBt').textContent=lt('Grabando la batería…');
-  const sr=ctx.sampleRate,oc=new OfflineAudioContext(2,Math.ceil((L+2.5)*sr),sr),g=oc.createGain();g.gain.value=vg(S.m.drv)*.55;g.connect(oc.destination);
+  const sr=ctx.sampleRate,oc=new OfflineAudioContext(2,Math.ceil((L+2.5)*sr),sr),g=oc.createGain();g.gain.value=vg(S.m.drv)*1.0;g.connect(oc.destination);
   const keep={rr:DR.rr,oh:DR.oh,fills:DR.fills,end:DR.end};DR.rr={};DR.oh=null;DR.fills=0;DR.end=null;
   const pre=S.m.pre;for(let b=0;b<nb;b++)drSched(oc,g,b,b*bs,1,0,L);
   Object.assign(DR,keep);
@@ -905,7 +904,7 @@ function paintDrum(){const on=!!S.m.dr,b=$('#bDr');if(b){b.classList.toggle('on'
   mk('#drSty',DRS.map(([k,l])=>[k,lt(l)]),S.m.drs,k=>{const d=DRS.find(x=>x[0]===k);S.m.drs=k;if(d&&S.m.sig!==d[2]){S.m.sig=d[2];fitLoop()}apply();refreshBtns();paintDrum();draw()});
   mk('#drPart',[['A',lt('A · estrofa')],['B',lt('B · estribillo')]],S.m.drp,k=>{if(S.m.drp!==k)DR.cr=true;S.m.drp=k;apply();paintDrum()});
   mk('#drFill',[['0',lt('Sin redobles')],['4',lf('Cada {0} compases',4)],['8',lf('Cada {0} compases',8)]],S.m.drf,k=>{S.m.drf=+k;apply();paintDrum()})}
-{const kg=$('#kgD'),dp=[];[{label:'VOL',k:'drv',def:MD.drv,fmt:v=>dbs(vg(v)*.55)},{label:lt('INTENS.'),k:'dri',def:MD.dri,fmt:pct},{label:lt('HUMANO'),k:'drh',def:MD.drh,fmt:pct}]
+{const kg=$('#kgD'),dp=[];[{label:'VOL',k:'drv',def:MD.drv,fmt:v=>dbs(vg(v))},{label:lt('INTENS.'),k:'dri',def:MD.dri,fmt:pct},{label:lt('HUMANO'),k:'drh',def:MD.drh,fmt:pct}]
   .forEach(o=>kg.appendChild(knob({label:o.label,get:()=>S.m[o.k],set:v=>{S.m[o.k]=v;drVol();apply()},min:0,max:1,def:o.def,fmt:o.fmt,color:'var(--rec)'},dp)));paints.push(()=>dp.forEach(f=>f()))}
 $('#bDr').onclick=()=>{drLoad();paintDrum();openSh('#shD')};
 $('#drOn').onclick=async()=>{S.m.dr=!S.m.dr;apply();paintDrum();if(S.m.dr){await drLoad();if(playing)drStart(now())}else drCancel();paintDrum()};
