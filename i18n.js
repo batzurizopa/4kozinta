@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.19.4 (13 dic 2026).": [
-"1.19.4 (13 Dec 2026).",
-"1.19.4 (13 des 2026).",
-"1.19.4 (13 dec 2026).",
-"1.19.4 (2026ko abe. 13)."
+"1.20 (13 dic 2026).": [
+"1.20 (13 Dec 2026).",
+"1.20 (13 des 2026).",
+"1.20 (13 dec 2026).",
+"1.20 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -1895,5 +1895,107 @@ self.L10N={
 "Carregant el kit (3 MB, només la primera vegada)…",
 "Cargando o kit (3 MB, só a primeira vez)…",
 "Kit-a kargatzen (3 MB, lehen aldian bakarrik)…"
+],
+"Canción": [
+"Song",
+"Cançó",
+"Canción",
+"Kanta"
+],
+"+ Intro": [
+"+ Intro",
+"+ Intro",
+"+ Intro",
+"+ Sarrera"
+],
+"+ A": [
+"+ A",
+"+ A",
+"+ A",
+"+ A"
+],
+"+ B": [
+"+ B",
+"+ B",
+"+ B",
+"+ B"
+],
+"+ Redoble": [
+"+ Fill",
+"+ Redoble",
+"+ Redobre",
+"+ Betegarria"
+],
+"+ Final": [
+"+ Ending",
+"+ Final",
+"+ Final",
+"+ Amaiera"
+],
+"Mover a la izquierda": [
+"Move left",
+"Mou a l'esquerra",
+"Mover á esquerda",
+"Ezkerrera mugitu"
+],
+"Mover a la derecha": [
+"Move right",
+"Mou a la dreta",
+"Mover á dereita",
+"Eskuinera mugitu"
+],
+"Duplicar": [
+"Duplicate",
+"Duplica",
+"Duplicar",
+"Bikoiztu"
+],
+"Vaciar canción": [
+"Clear song",
+"Buida la cançó",
+"Baleirar canción",
+"Kanta hustu"
+],
+"Intro": [
+"Intro",
+"Intro",
+"Intro",
+"Sarrera"
+],
+"Red.": [
+"Fill",
+"Red.",
+"Red.",
+"Bete."
+],
+"Fin": [
+"End",
+"Fi",
+"Fin",
+"Amai."
+],
+"{0} · {1}. Al tocar, la batería sigue la canción; «Grabar en la pista» la graba entera.": [
+"{0} · {1}. When playing, the drums follow the song; “Record onto track” records all of it.",
+"{0} · {1}. En tocar, la bateria segueix la cançó; «Grava a la pista» la grava sencera.",
+"{0} · {1}. Ao tocar, a batería segue a canción; «Gravar na pista» grávaa enteira.",
+"{0} · {1}. Jotzean, bateriak kantari jarraitzen dio; «Pistan grabatu»-k osorik grabatzen du."
+],
+"Sin canción, la batería repite la parte elegida. Añade bloques para hacer la canción: cada uno entra a tempo detrás del anterior.": [
+"With no song, the drums repeat the chosen part. Add blocks to build the song: each one comes in on time after the previous one.",
+"Sense cançó, la bateria repeteix la part triada. Afegeix blocs per fer la cançó: cadascun entra a temps darrere de l'anterior.",
+"Sen canción, a batería repite a parte escollida. Engade bloques para facer a canción: cada un entra a tempo detrás do anterior.",
+"Kantarik gabe, bateriak aukeratutako zatia errepikatzen du. Gehitu blokeak kanta egiteko: bakoitza aurrekoaren atzetik sartzen da, tenporan."
+],
+"Canción de batería:": [
+"Drum song:",
+"Cançó de bateria:",
+"Canción de batería:",
+"Bateria-kanta:"
+],
+"en Batería, «+ Intro», «+ A», «+ B», «+ Redoble» y «+ Final» añaden bloques que entran a tempo uno detrás de otro. Toca un bloque para cambiar sus compases, moverlo, duplicarlo o borrarlo. Al tocar, la batería sigue la canción, y «Grabar en la pista» la graba entera.": [
+"in Drums, “+ Intro”, “+ A”, “+ B”, “+ Fill” and “+ Ending” add blocks that come in on time one after another. Tap a block to change its bars, move, duplicate or delete it. When playing, the drums follow the song, and “Record onto track” records all of it.",
+"a Bateria, «+ Intro», «+ A», «+ B», «+ Redoble» i «+ Final» afegeixen blocs que entren a temps un darrere l'altre. Toca un bloc per canviar-ne els compassos, moure'l, duplicar-lo o esborrar-lo. En tocar, la bateria segueix la cançó, i «Grava a la pista» la grava sencera.",
+"en Batería, «+ Intro», «+ A», «+ B», «+ Redobre» e «+ Final» engaden bloques que entran a tempo un detrás doutro. Toca un bloque para cambiar os seus compases, movelo, duplicalo ou borralo. Ao tocar, a batería segue a canción, e «Gravar na pista» grávaa enteira.",
+"Bateria-n, «+ Sarrera», «+ A», «+ B», «+ Betegarria» eta «+ Amaiera» botoiek blokeak gehitzen dituzte, bata bestearen atzetik tenporan. Ukitu bloke bat konpasak aldatzeko, mugitzeko, bikoizteko edo ezabatzeko. Jotzean, bateriak kantari jarraitzen dio, eta «Pistan grabatu»-k osorik grabatzen du."
 ]
 };
