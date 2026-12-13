@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-i59G/G2yl+lk1+6IsTq2wsLCfZ2QE8lFhk85AiQh7Ug='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-B2/Nfa//yVciAO5M5Tsj28NkLu7GwQfMSFAodc3w6f0='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -118,6 +118,9 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 .ph{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
 .kg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;justify-items:center;padding:6px 0 12px}
 .kg .knob{width:64px;height:64px}
+.song{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px;min-height:46px}.song button{height:46px;min-width:42px;padding:0 4px;font:700 15px/1 var(--mono);border-width:2px}
+.song .kA{color:var(--c1);border-color:var(--c1)}.song .kB{color:var(--rec);border-color:var(--rec)}.song .kF,.song .kI,.song .kE{border-style:dashed;font:700 12px/1 var(--sans,inherit);padding:0 2px}
+.song .sel{outline:3px solid currentColor;outline-offset:1px}.song .now{background:currentColor}.song .now span{color:var(--bg)}
 .ac{display:flex;flex-wrap:wrap;gap:8px}.ac button{flex:1 1 120px}
 .dz{color:var(--rec)!important;border-color:var(--rec)!important}
 .pn p{margin:0 0 10px;max-width:62ch;user-select:text;-webkit-user-select:text}
@@ -224,6 +227,12 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <h3>Estilo</h3><div class="ac" id="drSty"></div>
 <h3>Parte</h3><div class="ac" id="drPart"></div>
 <h3>Redoble</h3><div class="ac" id="drFill"></div>
+<h3>Canción</h3>
+<p class="st" id="sgInfo"></p>
+<div class="song" id="drSong" role="list"></div>
+<div class="ac" id="sgAdd"><button data-k="I">+ Intro</button><button data-k="A">+ A</button><button data-k="B">+ B</button><button data-k="F">+ Redoble</button><button data-k="E">+ Final</button></div>
+<div id="sgEd" hidden style="margin-top:8px"><div class="ac" id="sgLen"></div><div class="ac" style="margin-top:8px"><button id="sgL" aria-label="Mover a la izquierda">◀</button><button id="sgR" aria-label="Mover a la derecha">▶</button><button id="sgDup">Duplicar</button><button id="sgDel">Borrar</button></div></div>
+<div class="ac" style="margin-top:8px"><button id="sgClr">Vaciar canción</button></div>
 <div class="kg" id="kgD"></div>
 <div class="ac" style="margin-top:10px"><button id="drEnd">Final</button></div>
 <h3>Grabar la batería en una pista</h3>
@@ -247,12 +256,13 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Master:</b> VARI (varispeed), tiempo, repeticiones y nivel del eco, muelle y retorno.</p>
 <p><b>Doblar en estéreo:</b> en el canal de una pista, «Doblar en estéreo hacia…» crea en otra pista una copia que va exactamente a tiempo pero con la fase cambiada, y abre las dos a izquierda y derecha. Si quieres que suene más a «tocado dos veces», sube «Retraso de la copia» (0–40 ms). «Copiar esta pista en…» hace una copia exacta. Ambas se pueden deshacer en la pista de destino.</p>
 <p><b>Bloque A-B:</b> mantén pulsado «Bucle» (o Tempo › «Bloque A-B») para copiar, insertar o mover el tramo A-B en todas las pistas o en una, eligiendo el destino por compases. Se puede deshacer.</p>
+<p><b>Canción de batería:</b> en Batería, «+ Intro», «+ A», «+ B», «+ Redoble» y «+ Final» añaden bloques que entran a tempo uno detrás de otro. Toca un bloque para cambiar sus compases, moverlo, duplicarlo o borrarlo. Al tocar, la batería sigue la canción, y «Grabar en la pista» la graba entera.</p>
 <p><b>Batería:</b> el botón «Batería» abre la caja de ritmos: kit acústico real y ritmos tocados por baterías profesionales, en 8 estilos, con parte A (estrofa) o B (estribillo), redobles, final e intro en la cuenta. Sigue el tempo y el bucle. «Grabar en la pista» la pasa a una pista para mezclarla y exportarla.</p>
 <p><b>Mandos:</b> arrastra arriba o abajo. Doble toque devuelve el valor inicial.</p>
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.19.3 (13 dic 2026).</p>
+<p><b>Versión:</b> 1.20 (13 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Idioma:</b> en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.</p>
@@ -266,7 +276,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 const $=s=>document.querySelector(s),N=4,COLS=['var(--c0)','var(--c1)','var(--c2)','var(--c3)'];
 const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false,st:false};
-const MD={vol:.8,vs:1,et:.32,efb:.3,eg:.55,spr:.25,ret:.55,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4,dr:false,drs:'rock',drp:'A',drf:4,drv:.75,dri:.5,drh:.7};
+const MD={vol:.8,vs:1,et:.32,efb:.3,eg:.55,spr:.25,ret:.55,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4,dr:false,drs:'rock',drp:'A',drf:4,drv:.75,dri:.5,drh:.7,drsong:''};
 const T=[...Array(N)].map((_,i)=>({i,data:null,data2:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
 let ST={look:'riso',inMode:'mono',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 if(ST.st2){ST.inMode='split';delete ST.st2}
@@ -344,8 +354,10 @@ function bus(ac,dest){const b={in:ac.createGain(),d:ac.createDelay(2),f:ac.creat
   b.in.connect(b.d);b.d.connect(b.f);b.f.connect(b.hp);b.hp.connect(b.fb);b.fb.connect(b.sat);b.sat.connect(b.d);b.hp.connect(b.eg);b.eg.connect(b.ret);
   b.in.connect(b.cv);b.eg.connect(b.cv);b.cv.connect(b.sg);b.sg.connect(b.ret);b.ret.connect(dest);return b}
 function setBus(b,m){b.d.delayTime.value=m.et;b.fb.gain.value=m.efb;b.eg.gain.value=m.eg;b.sg.gain.value=m.spr*1.4;b.ret.gain.value=m.ret}
+/* iPhone: «playback» saioak isilune-etengailua ez du kontuan hartzen; mikroa irekita dagoenean «play-and-record» */
+const aSess=t=>{try{if(navigator.audioSession&&navigator.audioSession.type!==t)navigator.audioSession.type=t}catch(e){}};
 function ensure(){
-  if(ctx)return ctx;
+  if(ctx)return ctx;aSess('playback');
   ctx=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});
   M={g:ctx.createGain(),an:[ctx.createAnalyser(),ctx.createAnalyser()]};const sp=ctx.createChannelSplitter(2);
   M.g.connect(softOut(ctx,ctx.destination));M.g.connect(sp);sp.connect(M.an[0],0);sp.connect(M.an[1],1);M.an.forEach(a=>a.fftSize=1024);
@@ -387,7 +399,7 @@ registerProcessor('c4cap',C)`;
 let inPk=0,inPk2=0,inHold=0;
 const need2=()=>ST.inMode==='split'||(armed>=0&&!!S.t[armed].st);
 async function getMic(){
-  ensure();await ctx.resume();
+  ensure();aSess('play-and-record');await ctx.resume();
   if(mic&&mic.getAudioTracks().some(t=>t.readyState==='live'))return mic;
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error('nomedia');
   const a={echoCancellation:false,noiseSuppression:false,autoGainControl:!!ST.agc,channelCount:need2()?{ideal:2}:1};if(ST.dev)a.deviceId={exact:ST.dev};
@@ -405,7 +417,7 @@ async function getMic(){
     cap.onaudioprocess=e=>{const d=e.inputBuffer.getChannelData(0);let p=0;for(const v of d){const x=Math.abs(v);if(x>p)p=x}inPk=Math.max(inPk*.8,p);if(e.inputBuffer.numberOfChannels>1){let q=0;for(const v of e.inputBuffer.getChannelData(1)){const x=Math.abs(v);if(x>q)q=x}inPk2=Math.max(inPk2*.8,q);p=Math.max(p,q)}else inPk2=-1;autoPk=Math.max(autoPk,p);if(p>.98)inHold=Date.now();
       if(cap.on)chunks.push({f:Math.round(e.playbackTime*ctx.sampleRate)-2048,d:new Float32Array(d),d2:e.inputBuffer.numberOfChannels>1?new Float32Array(e.inputBuffer.getChannelData(1)):null})}}
   src.connect(cap);cap.connect(z);st.getAudioTracks().forEach(t=>t.addEventListener('ended',()=>{if(mic===st)closeMic()}));listDevices();micStatus();micUI();return mic}
-function closeMic(){if(rec)return;if(mic){mic.getTracks().forEach(t=>t.stop());mic=null}
+function closeMic(){if(rec)return;if(mic){mic.getTracks().forEach(t=>t.stop());mic=null;aSess('playback')}
   for(const n of [micSrc,inG,cap,monG]){if(n){try{n.disconnect()}catch(e){}}}if(cap&&cap.port)cap.port.onmessage=null;if(cap)cap.onaudioprocess=null;micSrc=inG=cap=monG=null;inPk=0;micUI()}
 function micUI(){const on=!!mic,b=$('#bMic');b.textContent=on?'MIC ON':'MIC OFF';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);if(!on){$('#inB').style.width='0';$('#inB2').style.width='0';$('#inS').textContent='—'}micStatus()}
 const autoClose=()=>{if(!ST.keep&&!rec)closeMic()};
@@ -854,7 +866,14 @@ const drVol=()=>{if(DR.bus)DR.bus.gain.value=vg(S.m.drv)*1.0};
 function drPick(part){const st=DR.gr.styles[S.m.drs]||DR.gr.styles.rock,L=st[part]&&st[part].length?st[part]:st.A;let b=L[0];for(const g of L)if(Math.abs(g.bpm-S.m.bpm)<Math.abs(b.bpm-S.m.bpm))b=g;return b}
 function drFill(k){const st=DR.gr.styles[S.m.drs]||DR.gr.styles.rock,L=[...st.F].sort((a,b)=>Math.abs(a.bpm-S.m.bpm)-Math.abs(b.bpm-S.m.bpm)),m=Math.min(2,L.length);return L[k%m]}
 /* qué toca el compás b: I intro (cuenta), E final, F redoble, A/B parte */
+/* canción: "I1 A4 A4 F1 B4 E1" (tipo y compases); vacía = repetir la parte elegida */
+let sgCache={s:null,a:[]};
+function song(){const t=S.m.drsong||'';if(sgCache.s!==t){sgCache={s:t,a:t.split(/\s+/).filter(Boolean).map(x=>({k:x[0],n:Math.max(1,Math.min(16,parseInt(x.slice(1))||1))})).filter(x=>'IABFE'.includes(x.k))}}return sgCache.a}
+const songSet=a=>{S.m.drsong=a.map(x=>x.k+x.n).join(' ');apply()};
+const songBars=()=>song().reduce((a,x)=>a+x.n,0);
+function songAt(b){let acc=0;const a=song();for(let i=0;i<a.length;i++){if(b<acc+a[i].n)return i;acc+=a[i].n}return -1}
 function drKind(b){if(b<0)return'I';if(DR.end!=null){if(b===DR.end)return'E';if(b>DR.end)return null}
+  if(song().length){const i=songAt(b);if(i<0)return null;const k=song()[i].k;return k==='A'||k==='B'?k:k}
   const f=S.m.drf;if(!f)return S.m.drp;
   if(S.m.loop&&S.m.lb>S.m.la){const a0=Math.round(S.m.la/barS()),a1=Math.round(S.m.lb/barS());if(a1-a0>=2&&b===a1-1)return'F';if(b>=a0&&b<a1)return S.m.drp}
   return(b+1)%f===0?'F':S.m.drp}
@@ -863,7 +882,7 @@ function drEvents(b){const k=drKind(b);if(!k)return[];const st=DR.gr.styles[S.m.
   if(k==='E'){ev.push([0,'K',112,1],[0,'C',115,1]);return ev}
   let g,off=0;if(k==='F'){g=drFill(DR.fills++)}else{g=drPick(k);off=((b%2)+2)%2*L;if(g.len<=L)off=0}
   for(const e of g.ev)if(e[0]>=off&&e[0]<off+L)ev.push([e[0]-off,e[1],e[2],0]);
-  const prev=drKind(b-1);if(b>0&&(prev==='F'||(prev&&prev!==k&&k!=='F'&&prev!=='I'))||DR.cr){DR.cr=false;ev.push([0,'C',105,1])}
+  const prev=drKind(b-1);if(b>0&&(prev==='F'||(prev&&prev!==k&&k!=='F'&&k!=='E'&&prev!=='I'))||DR.cr){DR.cr=false;ev.push([0,'C',105,1])}
   return ev}
 function drHit(ac,dest,p,v,at,vs){const K=DR.kit;let art=DRART[p];if(!art)return;if(p==='O'&&v<70)art='hhh';
   /* dinamika: jotzailearen abiadura (pertzentiletan) -> geruza; maila 18 dB-ko tartean (soinu-teknikari batek bezala konprimatua) */
@@ -883,9 +902,10 @@ function drSched(ac,dest,b,at0,vs,from,until){const TP=DR.gr.tpb,st=DR.gr.styles
 function drStart(from){DR.nb=Math.floor(from/barS()+1e-6);DR.from=from;DR.oh=null;DR.fills=0;if(DR.end!=null&&DR.end<DR.nb)DR.end=null}
 function drCancel(){const t=ctx?ctx.currentTime:0;for(const x of DR.vo)if(x.at>t+.005){try{x.src.stop()}catch(e){}}DR.vo=[]}
 function drTick(n){if(!drOn())return;const vs=S.m.vs,bs=barS(),loopEnd=S.m.loop&&S.m.lb>S.m.la&&pos0<S.m.lb?S.m.lb:Infinity;
-  while(DR.nb*bs<n+.25*vs){const b=DR.nb,tb=b*bs,at0=t0+(tb-pos0)/vs;drSched(ctx,DR.bus,b,at0,vs,DR.from,loopEnd);DR.nb++}}
+  while(DR.nb*bs<n+.25*vs){const b=DR.nb,tb=b*bs,at0=t0+(tb-pos0)/vs;drSched(ctx,DR.bus,b,at0,vs,DR.from,loopEnd);DR.nb++}
+  if(song().length){const i=songAt(Math.floor(n/bs));if(i!==DR.now){DR.now=i;paintSong()}}}
 async function drBounce(){const tr=+$('#drTr').value;await drLoad();if(playing)await stop();
-  const bs=barS(),end=Math.max(longest(),S.m.loop&&S.m.lb>S.m.la?S.m.lb:0,4*bs),nb=Math.ceil(end/bs-1e-6),L=nb*bs;
+  const bs=barS(),sb=songBars(),end=sb?sb*bs:Math.max(longest(),S.m.loop&&S.m.lb>S.m.la?S.m.lb:0,4*bs),nb=Math.ceil(end/bs-1e-6),L=nb*bs;
   const t=T[tr];if(t.len&&$('#drBnc').dataset.c!=='1'){const b=$('#drBnc');b.dataset.c='1';b.textContent=lf('¿Sustituir {0}?',tr+1);b.classList.add('dz');setTimeout(()=>{b.dataset.c='';b.textContent=lt('Grabar en la pista');b.classList.remove('dz')},3000);return}
   $('#drBnc').dataset.c='';$('#drBnc').textContent=lt('Grabar en la pista');$('#drBnc').classList.remove('dz');
   $('#drBt').textContent=lt('Grabando la batería…');
@@ -896,7 +916,15 @@ async function drBounce(){const tr=+$('#drTr').value;await drLoad();if(playing)a
   const out=await oc.startRendering(),n=Math.round(L*sr)+Math.round(1.5*sr),Lc=out.getChannelData(0).slice(0,n),Rc=out.getChannelData(1).slice(0,n);
   t.prev=snap(t);setA(t,Lc,Rc,sr);S.t[tr]={...TD,vol:.94,st:true};S.m.dr=false;apply();saveAud(tr);refreshAll();paintDrum();
   $('#drBt').textContent=lf('Batería grabada en la pista {0} ({1} compases). La caja de ritmos queda apagada para no oírla doble.',tr+1,nb);toast(lf('Batería en la pista {0}',tr+1))}
-function paintDrum(){const on=!!S.m.dr,b=$('#bDr');if(b){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+let sgSel=-1;
+function paintSong(){const box=$('#drSong');if(!box)return;const a=song(),bs=barS();box.textContent='';
+  a.forEach((x,i)=>{const b=document.createElement('button');b.className='k'+x.k+(i===sgSel?' sel':'')+(playing&&i===DR.now?' now':'');b.setAttribute('role','listitem');
+    b.style.flex='0 1 '+Math.max(58,x.n*14+30)+'px';const sp=document.createElement('span');sp.textContent=x.k==='I'?lt('Intro'):x.k==='F'?lt('Red.'):x.k==='E'?lt('Fin'):x.k+'·'+x.n;b.appendChild(sp);
+    b.setAttribute('aria-label',(x.k==='A'||x.k==='B'?x.k:sp.textContent)+', '+lf(x.n===1?'{0} compás':'{0} compases',x.n));b.onclick=()=>{sgSel=sgSel===i?-1:i;paintSong()};box.appendChild(b)});
+  const n=songBars();$('#sgInfo').textContent=a.length?lf('{0} · {1}. Al tocar, la batería sigue la canción; «Grabar en la pista» la graba entera.',lf(n===1?'{0} compás':'{0} compases',n),fmtT(n*bs)):lt('Sin canción, la batería repite la parte elegida. Añade bloques para hacer la canción: cada uno entra a tempo detrás del anterior.');
+  const ed=$('#sgEd'),x=a[sgSel];ed.hidden=!x;if(!x)return;
+  const L=$('#sgLen');L.textContent='';if(x.k==='A'||x.k==='B')[1,2,4,8].forEach(v=>{const b=document.createElement('button');b.textContent=lf(v===1?'{0} compás':'{0} compases',v);b.classList.toggle('on',x.n===v);b.onclick=()=>{x.n=v;songSet(a);paintSong()};L.appendChild(b)})}
+function paintDrum(){paintSong();const on=!!S.m.dr,b=$('#bDr');if(b){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
   const t=$('#drOn');if(!t)return;t.textContent=lt(on?'Sí':'No');t.classList.toggle('on',on);t.setAttribute('aria-pressed',on);
   $('#drSt').textContent=DR.buf?'':DR.ld?lt('Cargando el kit (3 MB, solo la primera vez)…'):'';
   const mk=(id,list,cur,fn)=>{const box=$(id);if(!box.childElementCount)list.forEach(([k,lab])=>{const x=document.createElement('button');x.dataset.k=k;x.textContent=lab;x.onclick=()=>fn(k);box.appendChild(x)});
@@ -907,6 +935,14 @@ function paintDrum(){const on=!!S.m.dr,b=$('#bDr');if(b){b.classList.toggle('on'
 {const kg=$('#kgD'),dp=[];[{label:'VOL',k:'drv',def:MD.drv,fmt:v=>dbs(vg(v))},{label:lt('INTENS.'),k:'dri',def:MD.dri,fmt:pct},{label:lt('HUMANO'),k:'drh',def:MD.drh,fmt:pct}]
   .forEach(o=>kg.appendChild(knob({label:o.label,get:()=>S.m[o.k],set:v=>{S.m[o.k]=v;drVol();apply()},min:0,max:1,def:o.def,fmt:o.fmt,color:'var(--rec)'},dp)));paints.push(()=>dp.forEach(f=>f()))}
 $('#bDr').onclick=()=>{drLoad();paintDrum();openSh('#shD')};
+$('#sgAdd').querySelectorAll('button').forEach(b=>b.onclick=()=>{const a=song().map(x=>({...x}));if(a.length>=48)return;const k=b.dataset.k,blk={k,n:k==='A'||k==='B'?4:1};
+  const at=sgSel>=0&&sgSel<a.length?sgSel+1:a.length;a.splice(at,0,blk);sgSel=at;songSet(a);paintSong()});
+$('#sgDup').onclick=()=>{const a=song().map(x=>({...x}));if(sgSel<0||a.length>=48)return;a.splice(sgSel+1,0,{...a[sgSel]});sgSel++;songSet(a);paintSong()};
+$('#sgDel').onclick=()=>{const a=song().map(x=>({...x}));if(sgSel<0)return;a.splice(sgSel,1);sgSel=Math.min(sgSel,a.length-1);songSet(a);paintSong()};
+$('#sgL').onclick=()=>{const a=song().map(x=>({...x}));if(sgSel<1)return;[a[sgSel-1],a[sgSel]]=[a[sgSel],a[sgSel-1]];sgSel--;songSet(a);paintSong()};
+$('#sgR').onclick=()=>{const a=song().map(x=>({...x}));if(sgSel<0||sgSel>=a.length-1)return;[a[sgSel+1],a[sgSel]]=[a[sgSel],a[sgSel+1]];sgSel++;songSet(a);paintSong()};
+$('#sgClr').onclick=()=>{const b=$('#sgClr');if(!song().length)return;if(b.dataset.c!=='1'){b.dataset.c='1';b.textContent=lt('¿Seguro?');b.classList.add('dz');setTimeout(()=>{b.dataset.c='';b.textContent=lt('Vaciar canción');b.classList.remove('dz')},3000);return}
+  b.dataset.c='';b.textContent=lt('Vaciar canción');b.classList.remove('dz');sgSel=-1;songSet([]);paintSong()};
 $('#drOn').onclick=async()=>{S.m.dr=!S.m.dr;apply();paintDrum();if(S.m.dr){await drLoad();if(playing)drStart(now())}else drCancel();paintDrum()};
 $('#drEnd').onclick=()=>{if(!playing||!drOn())return;DR.end=Math.floor(now()/barS())+1;toast(lt('La batería termina en el próximo compás'))};
 $('#drBnc').onclick=()=>drBounce().catch(()=>$('#drBt').textContent=lt('No se pudo grabar la batería.'));
