@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.21 (13 dic 2026).": [
-"1.21 (13 Dec 2026).",
-"1.21 (13 des 2026).",
-"1.21 (13 dec 2026).",
-"1.21 (2026ko abe. 13)."
+"1.22 (13 dic 2026).": [
+"1.22 (13 Dec 2026).",
+"1.22 (13 des 2026).",
+"1.22 (13 dec 2026).",
+"1.22 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2213,5 +2213,95 @@ self.L10N={
 "el botó «Acords» obre un sintetitzador d'acords. Tries la tonalitat i tens set acords que hi encaixen; mantén-ne un premut perquè soni. «Sèptima» i «Sus4» els donen un altre color. A «Progressió» poses un acord per compàs per a la part A i la B: toca un compàs i després l'acord. Amb «Toca els acords en reproduir», sonen a temps seguint la cançó de bateria (o la part A/B triada), com a pad, rasgueig o arpegi, amb baix si vols. «Grava a la pista» els passa a una pista.",
 "o botón «Acordes» abre un sinte de acordes. Escolles a tonalidade e tes sete acordes que encaixan nela; mantén un premido para que soe. «Sétima» e «Sus4» dánlles outra cor. En «Progresión» pos un acorde por compás para a parte A e a B: toca un compás e despois o acorde. Con «Tocar os acordes ao reproducir», soan a tempo seguindo a canción de batería (ou a parte A/B escollida), como pad, rasgueo ou arpexo, con baixo se queres. «Gravar na pista» pásaos a unha pista.",
 "«Akordeak» botoiak akorde-sintetizadore bat irekitzen du. Tonalitatea aukeratu eta bertan ondo doazen zazpi akorde dituzu; eutsi bati sakatuta jotzeko. «Zazpigarrena» eta «Sus4»-k beste kolore bat ematen diete. «Progresioa»-n akorde bat jartzen duzu konpas bakoitzeko, A eta B zatietarako: ukitu konpas bat eta gero akordea. «Erreproduzitzean akordeak jo» piztuta, tenporan jotzen dute bateria-kantari jarraituz (edo aukeratutako A/B zatiari), pad, rasgeo edo arpegio gisa, nahi baduzu baxuarekin. «Pistan grabatu»-k pista batera pasatzen ditu."
+],
+"P1": [
+"T1",
+"P1",
+"P1",
+"P1"
+],
+"P2": [
+"T2",
+"P2",
+"P2",
+"P2"
+],
+"P3": [
+"T3",
+"P3",
+"P3",
+"P3"
+],
+"P4": [
+"T4",
+"P4",
+"P4",
+"P4"
+],
+"Grabar sin salir:": [
+"Record without leaving:",
+"Gravar sense sortir:",
+"Gravar sen saír:",
+"Irten gabe grabatu:"
+],
+"en Acordes, «● Grabar» graba lo que tocas en directo en la pista elegida (P1–P4), con la cuenta y la batería sonando; vuelve a pulsar ● o ■ para terminar. En Batería, «● Grabar» graba el micro en la pista armada, como el botón ● principal.": [
+"in Chords, “● Record” records what you play live onto the chosen track (T1–T4), with the count-in and the drums playing; press ● or ■ again to finish. In Drums, “● Record” records the mic onto the armed track, like the main ● button.",
+"a Acords, «● Grava» grava el que toques en directe a la pista triada (P1–P4), amb el compte i la bateria sonant; torna a prémer ● o ■ per acabar. A Bateria, «● Grava» grava el micro a la pista armada, com el botó ● principal.",
+"en Acordes, «● Gravar» grava o que tocas en directo na pista escollida (P1–P4), coa conta e a batería soando; volve premer ● ou ■ para rematar. En Batería, «● Gravar» grava o micro na pista armada, coma o botón ● principal.",
+"Akordeak-en, «● Grabatu»-k zuzenean jotzen duzuna grabatzen du aukeratutako pistan (P1–P4), kontaketa eta bateria entzuten direla; sakatu berriro ● edo ■ amaitzeko. Bateria-n, «● Grabatu»-k mikroa grabatzen du pista armatuan, ● botoi nagusiak bezala."
+],
+"Pista donde grabar": [
+"Track to record onto",
+"Pista on gravar",
+"Pista onde gravar",
+"Grabatzeko pista"
+],
+"● Grabar": [
+"● Record",
+"● Grava",
+"● Gravar",
+"● Grabatu"
+],
+"● Parar grabación": [
+"● Stop recording",
+"● Atura la gravació",
+"● Parar gravación",
+"● Grabazioa gelditu"
+],
+"Grabando el micro en la pista {0}. Pulsa ● o ■ para terminar.": [
+"Recording the mic onto track {0}. Press ● or ■ to finish.",
+"Gravant el micro a la pista {0}. Prem ● o ■ per acabar.",
+"Gravando o micro na pista {0}. Preme ● ou ■ para rematar.",
+"Mikroa {0}. pistan grabatzen. Sakatu ● edo ■ amaitzeko."
+],
+"Grabando lo que tocas en la pista {0}. Pulsa ● o ■ para terminar.": [
+"Recording what you play onto track {0}. Press ● or ■ to finish.",
+"Gravant el que toques a la pista {0}. Prem ● o ■ per acabar.",
+"Gravando o que tocas na pista {0}. Preme ● ou ■ para rematar.",
+"Jotzen duzuna {0}. pistan grabatzen. Sakatu ● edo ■ amaitzeko."
+],
+"No has tocado nada: la pista no cambia.": [
+"You didn't play anything: the track is unchanged.",
+"No has tocat res: la pista no canvia.",
+"Non tocaches nada: a pista non cambia.",
+"Ez duzu ezer jo: pista ez da aldatzen."
+],
+"Toma guardada en la pista {0} ({1} s). Puedes deshacerla desde el canal.": [
+"Take saved on track {0} ({1} s). You can undo it from the channel.",
+"Presa desada a la pista {0} ({1} s). La pots desfer des del canal.",
+"Toma gardada na pista {0} ({1} s). Podes desfacela desde a canle.",
+"Toma {0}. pistan gordeta ({1} s). Kanaletik desegin dezakezu."
+],
+"Toma guardada.": [
+"Take saved.",
+"Presa desada.",
+"Toma gardada.",
+"Toma gordeta."
+],
+"Ya estás grabando": [
+"You're already recording",
+"Ja estàs gravant",
+"Xa estás gravando",
+"Dagoeneko grabatzen ari zara"
 ]
 };
