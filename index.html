@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-X7mCs+xBFWDxhXvfEPWGCwJFkWJxf+UGhMbwRPdZ/4c='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-i59G/G2yl+lk1+6IsTq2wsLCfZ2QE8lFhk85AiQh7Ug='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -266,7 +266,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 const $=s=>document.querySelector(s),N=4,COLS=['var(--c0)','var(--c1)','var(--c2)','var(--c3)'];
 const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const TD={vol:.75,pan:0,hpf:20,cmp:0,lo:0,mid:0,hi:0,drv:0,tap:0,ech:0,mute:false,solo:false,st:false};
-const MD={vol:.8,vs:1,et:.32,efb:.3,eg:.55,spr:.25,ret:.55,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4,dr:false,drs:'rock',drp:'A',drf:4,drv:.75,dri:.5,drh:1};
+const MD={vol:.8,vs:1,et:.32,efb:.3,eg:.55,spr:.25,ret:.55,bpm:100,click:false,pre:true,loop:false,la:0,lb:8,sig:4,clv:.7,lbars:4,dr:false,drs:'rock',drp:'A',drf:4,drv:.75,dri:.5,drh:.7};
 const T=[...Array(N)].map((_,i)=>({i,data:null,data2:null,len:0,sr:48000,prev:null,buf:null,src:null,n:null,pk:null,an:null}));
 let ST={look:'riso',inMode:'mono',lat:null,mon:false,monfx:false,st2:false,keep:false,agc:false,gain:18,dbl:0,dev:''};try{Object.assign(ST,JSON.parse(localStorage.getItem('c4st')||'{}'))}catch(e){}
 if(ST.st2){ST.inMode='split';delete ST.st2}
@@ -844,7 +844,7 @@ $('#bkC').onclick=()=>blkDo(0);$('#bkI').onclick=()=>blkDo(1);$('#bkM').onclick=
 const DR={kit:null,buf:null,gr:null,ld:null,bus:null,rr:{},oh:null,vo:[],nb:0,end:null,cr:false,fills:0,lastPart:null};
 const DRS=[['rock','Rock',4],['punk','Punk',4],['pop','Pop',4],['folk','Folk',4],['balada','Balada',4],['shuffle','Shuffle',4],['68','6/8',6],['vals','Vals',3]];
 const DRART={K:'kick',S:'snare',R:'rim',X:'xstick',H:'hhc',O:'hho',P:'hhp',D:'ride',B:'bell',C:'crash',T1:'htom',T2:'htom',T3:'ltom'};
-const DRTRIM={kick:2,snare:0,rim:-3,xstick:0,hhc:2,hhh:1,hho:0,hhp:2,ride:2,bell:-1,crash:-3,htom:0,ltom:0};
+const DRTRIM={kick:2,snare:0,rim:-3,xstick:0,hhc:4,hhh:1,hho:3,hhp:2,ride:2,bell:-1,crash:-3,htom:0,ltom:0};
 const drOn=()=>!!(S&&S.m.dr&&DR.buf&&DR.gr);
 function drLoad(){if(DR.ld)return DR.ld;ensure();
   DR.ld=(async()=>{const [k,g,a]=await Promise.all([fetch('drums/kit1.json').then(r=>r.json()),fetch('drums/grooves.json').then(r=>r.json()),fetch('drums/kit1.flac').then(r=>r.arrayBuffer())]);
@@ -870,10 +870,10 @@ function drHit(ac,dest,p,v,at,vs){const K=DR.kit;let art=DRART[p];if(!art)return
   const zs=K.art[art],lv=K.lv[art],n=zs.length,q=(DR.gr.vq[p]||[40,64,90,115]),lo=q[0],hi=Math.max(q[3],lo+1);
   const r=Math.max(0,Math.min(1.15,(v-lo)/(hi-lo))),z=Math.min(n-1,Math.floor(Math.min(r,.999)*n));
   const gdb=Math.max(-30,Math.min(6,lv[n-1]+(r-1)*18-lv[z]))+DRTRIM[art];
-  const rr=zs[z],c=(DR.rr[art]=((DR.rr[art]||0)+1)),[o,l]=rr[c%rr.length],sr=DR.buf.sampleRate;
+  const rr=zs[z],c=(DR.rr[art]=((DR.rr[art]||0)+1)),[o,l]=rr[c%rr.length],sr=K.sr||44100; /* indizeak kit-aren laginetan (44,1 kHz); bufferra testuinguruaren tasara birlaginduta dago */
   const src=ac.createBufferSource(),gn=ac.createGain();src.buffer=DR.buf;src.playbackRate.value=(p==='T2'?.89:1)*vs;gn.gain.value=Math.pow(10,gdb/20);src.connect(gn);gn.connect(dest);
   src.start(Math.max(at,ac.currentTime),o/sr,l/sr);
-  if(art==='hhc'||art==='hhp'){if(DR.oh&&DR.oh.at<at){DR.oh.g.gain.setTargetAtTime(0,at,.015);DR.oh=null}}else if(art==='hho'||art==='hhh')DR.oh={g:gn,at};
+  if(art==='hhc'||art==='hhp'||art==='hho'||art==='hhh'){if(DR.oh&&DR.oh.at<at){DR.oh.g.gain.setTargetAtTime(0,at,.015);DR.oh=null}if(art==='hho'||art==='hhh')DR.oh={g:gn,at}}
   if(ac===ctx){DR.vo.push({src,at});if(DR.vo.length>64)DR.vo=DR.vo.filter(x=>x.at>ac.currentTime-3)}}
 /* programa un compás: tb = tiempo de canción de inicio del compás, at0 = tiempo de audio */
 function drSched(ac,dest,b,at0,vs,from,until){const TP=DR.gr.tpb,st=DR.gr.styles[S.m.drs]||DR.gr.styles.rock,gr=st.grid||120,sp=spb(),h=S.m.drh,I=.7+.6*S.m.dri;
