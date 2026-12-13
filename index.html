@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-1QDhbBVjjZCYljMin3YiUv9A35HDAGQ6P2zb/VxDMHY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-+6n3fNTfMwxHQIIP5zuEaY4ARWdwP4BmvVdTDwdN17k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -252,7 +252,7 @@ h1{font-size:30px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02e
 <p><b>Cinta:</b> toca o arrastra para mover el cabezal.</p>
 <p><b>Exportar:</b> mezcla en WAV o MP3, cada pista en WAV o la sesión entera.</p>
 <p><b>Privacidad:</b> tus grabaciones se quedan solo en este móvil. 4koZinta no envía nada a ningún servidor, no usa cuentas, anuncios ni estadísticas y funciona sin conexión. Solo salen del móvil cuando tú las exportas. Si borras los datos de Safari o la app, se borran también: exporta las sesiones importantes como copia de seguridad.</p>
-<p><b>Versión:</b> 1.19 (13 dic 2026).</p>
+<p><b>Versión:</b> 1.19.1 (13 dic 2026).</p>
 <p><b>Desde el iPod u otra grabadora:</b> en Sesiones, «Importar grabaciones» permite elegir varios archivos a la vez; cada uno se convierte en una idea con el audio en la pista 1.</p>
 <p><b>Aspecto:</b> en Ajustes eliges Riso (los colores del logo, el de por defecto), Automático (como el sistema), Claro u Oscuro.</p>
 <p><b>Idioma:</b> en Ajustes: español, English, català, galego o euskara. Al principio se elige según el idioma del móvil.</p>
@@ -316,16 +316,16 @@ async function openSession(id){await stop();blkU=null;const s=await dget('sess',
 const CURVE=(()=>{const c=new Float32Array(1024);for(let i=0;i<1024;i++){const x=i/511.5-1;c[i]=Math.tanh(x*3)/Math.tanh(3)}return c})();
 function chain(ac,dest,send){
   const B=ty=>{const f=ac.createBiquadFilter();f.type=ty;return f};
-  const n={in:B('highpass'),lo:B('lowshelf'),mi:B('peaking'),hi:B('highshelf'),cp:ac.createDynamicsCompressor(),mk:ac.createGain(),pre:ac.createGain(),ws:ac.createWaveShaper(),post:ac.createGain(),ts:ac.createWaveShaper(),bump:B('peaking'),tp:B('lowpass'),fd:ac.createGain(),pn:ac.createStereoPanner(),snd:ac.createGain(),ww:ac.createGain(),wf:ac.createGain()};
+  const n={in:B('highpass'),lo:B('lowshelf'),mi:B('peaking'),hi:B('highshelf'),cp:ac.createDynamicsCompressor(),mk:ac.createGain(),pre:ac.createGain(),ws:ac.createWaveShaper(),post:ac.createGain(),ts:ac.createWaveShaper(),bump:B('peaking'),tp:B('lowpass'),fd:ac.createGain(),pn:ac.createStereoPanner(),mo:ac.createGain(),snd:ac.createGain(),ww:ac.createGain(),wf:ac.createGain()};
   n.lo.frequency.value=150;n.mi.frequency.value=1000;n.mi.Q.value=.8;n.hi.frequency.value=5000;n.tp.Q.value=.5;
   n.bump.frequency.value=90;n.bump.Q.value=.8;n.bump.gain.value=0;n.ts.oversample='2x';n.ww.gain.value=0;n.wf.gain.value=0;
   [[.7,n.ww],[6,n.wf]].forEach(([f,g])=>{const o=ac.createOscillator();o.frequency.value=f;o.connect(g);o.start()});
   n.cp.knee.value=6;n.cp.attack.value=.005;n.cp.release.value=.12;n.ws.curve=CURVE;n.ws.oversample='2x';
-  [n.in,n.lo,n.mi,n.hi,n.cp,n.mk,n.pre,n.ws,n.post,n.ts,n.bump,n.tp,n.fd,n.pn].reduce((a,b)=>(a.connect(b),b));n.pn.connect(dest);n.fd.connect(n.snd);if(send)n.snd.connect(send);return n}
+  [n.in,n.lo,n.mi,n.hi,n.cp,n.mk,n.pre,n.ws,n.post,n.ts,n.bump,n.tp,n.fd,n.mo,n.pn].reduce((a,b)=>(a.connect(b),b));n.pn.connect(dest);n.fd.connect(n.snd);if(send)n.snd.connect(send);return n}
 function setN(n,p,aud){n.in.frequency.value=p.hpf;n.lo.gain.value=p.lo;n.mi.gain.value=p.mid;n.hi.gain.value=p.hi;
   n.cp.threshold.value=-p.cmp*36;n.cp.ratio.value=1+p.cmp*7;n.mk.gain.value=Math.pow(10,p.cmp*12/20);
   const k=.12+p.drv*2.5;n.pre.gain.value=k;n.post.gain.value=Math.tanh(3)/Math.tanh(k*3);
-  n.tp.frequency.value=20000*Math.pow(2800/20000,p.tap);n.fd.gain.value=aud?vg(p.vol):0;n.pn.pan.value=p.pan;n.pn.channelCountMode='explicit';n.pn.channelCount=p.st?2:1;n.snd.gain.value=p.ech*p.ech;
+  n.tp.frequency.value=20000*Math.pow(2800/20000,p.tap);n.fd.gain.value=aud?vg(p.vol):0;n.pn.pan.value=p.pan;n.mo.channelCountMode='explicit';n.mo.channelCount=p.st?2:1;n.snd.gain.value=p.ech*p.ech;
   const on=p.tap>.002;n.ts.curve=on?tapeCurve(1+p.tap*1.2):null;n.bump.gain.value=on?p.tap*3:0;
   const vs=(S&&S.m&&S.m.vs)||1;n.ww.gain.value=on?vs*p.tap*.0025:0;n.wf.gain.value=on?vs*p.tap*.0006:0}
 /* CINTA (1.16): casete de 4 pistas clásico. Saturación suave tanh(kx)/k, realce de cabeza ~90 Hz,
