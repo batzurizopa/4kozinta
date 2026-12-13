@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.26 (13 dic 2026).": [
-"1.26 (13 Dec 2026).",
-"1.26 (13 des 2026).",
-"1.26 (13 dec 2026).",
-"1.26 (2026ko abe. 13)."
+"1.26.1 (13 dic 2026).": [
+"1.26.1 (13 Dec 2026).",
+"1.26.1 (13 des 2026).",
+"1.26.1 (13 dec 2026).",
+"1.26.1 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2831,5 +2831,41 @@ self.L10N={
 "Toca un compàs i després, a l'instrument, la tecla de l'acord. Sona amb la cançó de bateria, o amb la part A/B triada a Bateria.",
 "Toca un compás e despois, no instrumento, a tecla do acorde. Soa coa canción de batería, ou coa parte A/B escollida en Batería.",
 "Ukitu konpas bat eta gero, instrumentuan, akordearen tekla. Bateria-kantarekin jotzen du, edo Bateria-n aukeratutako A/B zatiarekin."
+],
+"Apagar": [
+"Turn off",
+"Apaga",
+"Apagar",
+"Itzali"
+],
+"Encender": [
+"Turn on",
+"Encén",
+"Acender",
+"Piztu"
+],
+"Batería apagada": [
+"Drums off",
+"Bateria apagada",
+"Batería apagada",
+"Bateria itzalita"
+],
+"Batería apagada. Pulsa un patrón para volver a encenderla.": [
+"Drums off. Tap a pattern to turn them on again.",
+"Bateria apagada. Prem un patró per tornar-la a encendre.",
+"Batería apagada. Preme un patrón para acendela de novo.",
+"Bateria itzalita. Sakatu patroi bat berriro pizteko."
+],
+"Pulsa para abrir la batería": [
+"Tap to open the drums",
+"Prem per obrir la bateria",
+"Preme para abrir a batería",
+"Sakatu bateria irekitzeko"
+],
+"OFF": [
+"OFF",
+"OFF",
+"OFF",
+"OFF"
 ]
 };
