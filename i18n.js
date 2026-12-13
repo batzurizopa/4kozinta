@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.22 (13 dic 2026).": [
-"1.22 (13 Dec 2026).",
-"1.22 (13 des 2026).",
-"1.22 (13 dec 2026).",
-"1.22 (2026ko abe. 13)."
+"1.23 (13 dic 2026).": [
+"1.23 (13 Dec 2026).",
+"1.23 (13 des 2026).",
+"1.23 (13 dec 2026).",
+"1.23 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2303,5 +2303,119 @@ self.L10N={
 "Ja estàs gravant",
 "Xa estás gravando",
 "Dagoeneko grabatzen ari zara"
+],
+"m/M": [
+"m/M",
+"m/M",
+"m/M",
+"m/M"
+],
+"REC": [
+"REC",
+"REC",
+"REC",
+"REC"
+],
+"add9": [
+"add9",
+"add9",
+"add9",
+"add9"
+],
+"sus4": [
+"sus4",
+"sus4",
+"sus4",
+"sus4"
+],
+"PLAY": [
+"PLAY",
+"PLAY",
+"PLAY",
+"PLAY"
+],
+"PROG": [
+"PROG",
+"PROG",
+"PROG",
+"PROG"
+],
+"Ajustes de acordes": [
+"Chord settings",
+"Ajustos dels acords",
+"Axustes dos acordes",
+"Akordeen ezarpenak"
+],
+"Más grave": [
+"Lower",
+"Més greu",
+"Máis grave",
+"Baxuago"
+],
+"Más agudo": [
+"Higher",
+"Més agut",
+"Máis agudo",
+"Altuago"
+],
+"Agudo": [
+"High",
+"Agut",
+"Agudo",
+"Altua"
+],
+"Grave": [
+"Low",
+"Greu",
+"Grave",
+"Baxua"
+],
+"Grabar lo que tocas": [
+"Record what you play",
+"Grava el que toques",
+"Gravar o que tocas",
+"Jotzen duzuna grabatu"
+],
+"Reproducir o parar": [
+"Play or stop",
+"Reprodueix o atura",
+"Reproducir ou parar",
+"Erreproduzitu edo gelditu"
+],
+"Progresión y sonido": [
+"Progression and sound",
+"Progressió i so",
+"Progresión e son",
+"Progresioa eta soinua"
+],
+"Palanca: arriba séptima, derecha add9, abajo sus4, izquierda mayor o menor": [
+"Stick: up seventh, right add9, down sus4, left major or minor",
+"Palanca: amunt sèptima, dreta add9, avall sus4, esquerra major o menor",
+"Panca: arriba sétima, dereita add9, abaixo sus4, esquerda maior ou menor",
+"Palanka: gora zazpigarrena, eskuinera add9, behera sus4, ezkerrera maiorra edo minorra"
+],
+"Tocar acordes:": [
+"Playing chords:",
+"Tocar acords:",
+"Tocar acordes:",
+"Akordeak jo:"
+],
+"«Acordes» abre el instrumento a pantalla completa. Los siete botones grandes son los acordes de la tonalidad, pensados para el pulgar. Con el otro pulgar, la palanca los cambia mientras suenan: arriba séptima, derecha add9, abajo sus4 e izquierda cambia de mayor a menor (o al revés). ▲ y ▼ suben o bajan una octava (más agudo o más grave). ● graba lo que tocas, ▶ reproduce y ≡ abre la progresión y el sonido. Con teclado: 1–7 y las flechas.": [
+"“Chords” opens the full-screen instrument. The seven big buttons are the chords of the key, made for your thumb. With the other thumb, the stick changes them while they sound: up seventh, right add9, down sus4, and left switches major to minor (or back). ▲ and ▼ shift an octave up or down (higher or lower). ● records what you play, ▶ plays and ≡ opens progression and sound. On a keyboard: 1–7 and the arrows.",
+"«Acords» obre l'instrument a pantalla completa. Els set botons grans són els acords de la tonalitat, pensats per al polze. Amb l'altre polze, la palanca els canvia mentre sonen: amunt sèptima, dreta add9, avall sus4 i esquerra canvia de major a menor (o al revés). ▲ i ▼ pugen o baixen una octava (més agut o més greu). ● grava el que toques, ▶ reprodueix i ≡ obre la progressió i el so. Amb teclat: 1–7 i les fletxes.",
+"«Acordes» abre o instrumento a pantalla completa. Os sete botóns grandes son os acordes da tonalidade, pensados para o polgar. Co outro polgar, a panca cámbiaos mentres soan: arriba sétima, dereita add9, abaixo sus4 e esquerda cambia de maior a menor (ou ao revés). ▲ e ▼ soben ou baixan unha oitava (máis agudo ou máis grave). ● grava o que tocas, ▶ reproduce e ≡ abre a progresión e o son. Con teclado: 1–7 e as frechas.",
+"«Akordeak»-k instrumentua pantaila osoan irekitzen du. Zazpi botoi handiak tonalitateko akordeak dira, hatz lodiarentzat pentsatuak. Beste hatz lodiarekin, palankak aldatzen ditu jotzen ari diren bitartean: gora zazpigarrena, eskuinera add9, behera sus4 eta ezkerrera maiorretik minorrera (edo alderantziz). ▲ eta ▼ zortzidun bat igo edo jaisten dute (altuago edo baxuago). ●-k jotzen duzuna grabatzen du, ▶-k erreproduzitzen du eta ≡-k progresioa eta soinua irekitzen ditu. Teklatuarekin: 1–7 eta geziak."
+],
+"mayor": [
+"major",
+"major",
+"maior",
+"maiorra"
+],
+"menor": [
+"minor",
+"menor",
+"menor",
+"minorra"
 ]
 };
