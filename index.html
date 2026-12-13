@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-IrdYekKNZunpgeD/f/Dye6lgyyQ55m2CsRGGLa8ddt8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'sha256-X7mCs+xBFWDxhXvfEPWGCwJFkWJxf+UGhMbwRPdZ/4c='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>4koZinta</title>
 <meta name="claude:search" content="4koZinta es una grabadora multipista de cuatro pistas para el móvil, al estilo de una portaestudio de casete, pensada para capturar ideas musicales al momento. Se graba con el micrófono pista a pista con overdub, pinchado, bucle y cuenta previa, y se mezcla con faders, mute, solo y un canal con compresor, ecualizador de tres bandas, saturación, filtro de cinta y eco con reverb de muelle. Guarda varias sesiones y exporta la mezcla, las pistas o la sesión completa en WAV.">
@@ -889,12 +889,12 @@ async function drBounce(){const tr=+$('#drTr').value;await drLoad();if(playing)a
   const t=T[tr];if(t.len&&$('#drBnc').dataset.c!=='1'){const b=$('#drBnc');b.dataset.c='1';b.textContent=lf('¿Sustituir {0}?',tr+1);b.classList.add('dz');setTimeout(()=>{b.dataset.c='';b.textContent=lt('Grabar en la pista');b.classList.remove('dz')},3000);return}
   $('#drBnc').dataset.c='';$('#drBnc').textContent=lt('Grabar en la pista');$('#drBnc').classList.remove('dz');
   $('#drBt').textContent=lt('Grabando la batería…');
-  const sr=ctx.sampleRate,oc=new OfflineAudioContext(2,Math.ceil((L+2.5)*sr),sr),g=oc.createGain();g.gain.value=vg(S.m.drv)*1.0;g.connect(oc.destination);
+  const sr=ctx.sampleRate,oc=new OfflineAudioContext(2,Math.ceil((L+2.5)*sr),sr),g=oc.createGain();g.gain.value=vg(S.m.drv)*.6;g.connect(oc.destination);
   const keep={rr:DR.rr,oh:DR.oh,fills:DR.fills,end:DR.end};DR.rr={};DR.oh=null;DR.fills=0;DR.end=null;
   const pre=S.m.pre;for(let b=0;b<nb;b++)drSched(oc,g,b,b*bs,1,0,L);
   Object.assign(DR,keep);
   const out=await oc.startRendering(),n=Math.round(L*sr)+Math.round(1.5*sr),Lc=out.getChannelData(0).slice(0,n),Rc=out.getChannelData(1).slice(0,n);
-  t.prev=snap(t);setA(t,Lc,Rc,sr);S.t[tr]={...TD,st:true};S.m.dr=false;apply();saveAud(tr);refreshAll();paintDrum();
+  t.prev=snap(t);setA(t,Lc,Rc,sr);S.t[tr]={...TD,vol:.94,st:true};S.m.dr=false;apply();saveAud(tr);refreshAll();paintDrum();
   $('#drBt').textContent=lf('Batería grabada en la pista {0} ({1} compases). La caja de ritmos queda apagada para no oírla doble.',tr+1,nb);toast(lf('Batería en la pista {0}',tr+1))}
 function paintDrum(){const on=!!S.m.dr,b=$('#bDr');if(b){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
   const t=$('#drOn');if(!t)return;t.textContent=lt(on?'Sí':'No');t.classList.toggle('on',on);t.setAttribute('aria-pressed',on);
