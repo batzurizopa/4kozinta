@@ -1,0 +1,4 @@
+# Bateria / Drums — sources and licenses
+
+- **Kit (`kit1.flac`, `kit1.json`)**: built from *Virtuosity Drums* by Versilian Studios, recorded at Virtuosity Musical Instruments (Boston, MA), performed by Austin McMahon. **CC0 1.0** (public domain). Close (kick, snare), overhead and room mics mixed by `tools/drums/build_kit.py (4kozinta-pocket)`. Source: https://github.com/sfzinstruments/virtuosity_drums
+- **Grooves (`grooves.json`)**: extracted from the *Groove MIDI Dataset* by Google LLC (Jon Gillick, Adam Roberts, Jesse Engel, Douglas Eck, David Bamman, "Learning to Groove with Inverse Sequence Transformations", ICML 2019). **CC BY 4.0** — https://creativecommons.org/licenses/by/4.0/ — https://magenta.tensorflow.org/datasets/groove . Changes: bars selected and re-aligned, events converted to this format by `tools/drums/build_grooves.py (4kozinta-pocket)`. The 6/8 patterns are programmed.
