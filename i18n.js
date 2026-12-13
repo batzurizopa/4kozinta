@@ -2262,11 +2262,11 @@ self.L10N={
 "● Gravar",
 "● Grabatu"
 ],
-"● Parar grabación": [
-"● Stop recording",
-"● Atura la gravació",
-"● Parar gravación",
-"● Grabazioa gelditu"
+"● Parar": [
+"● Stop",
+"● Atura",
+"● Parar",
+"● Gelditu"
 ],
 "Grabando el micro en la pista {0}. Pulsa ● o ■ para terminar.": [
 "Recording the mic onto track {0}. Press ● or ■ to finish.",
