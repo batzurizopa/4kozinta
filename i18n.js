@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.18 (13 dic 2026).": [
-"1.18 (13 Dec 2026).",
-"1.18 (13 des 2026).",
-"1.18 (13 dec 2026).",
-"1.18 (2026ko abe. 13)."
+"1.19 (13 dic 2026).": [
+"1.19 (13 Dec 2026).",
+"1.19 (13 des 2026).",
+"1.19 (13 dec 2026).",
+"1.19 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -1709,5 +1709,191 @@ self.L10N={
 "A-B: compassos {0}–{1} ({2} s)",
 "A-B: compases {0}–{1} ({2} s)",
 "A-B: {0}–{1} konpasak ({2} s)"
+],
+"Batería": [
+"Drums",
+"Bateria",
+"Batería",
+"Bateria"
+],
+"Tocar la batería (en lugar del clic)": [
+"Play the drums (instead of the click)",
+"Toca la bateria (en lloc del clic)",
+"Tocar a batería (en lugar do clic)",
+"Bateria jo (klikaren ordez)"
+],
+"Estilo": [
+"Style",
+"Estil",
+"Estilo",
+"Estiloa"
+],
+"Parte": [
+"Part",
+"Part",
+"Parte",
+"Zatia"
+],
+"Redoble": [
+"Fill",
+"Redoble",
+"Redobre",
+"Betegarria"
+],
+"Final": [
+"Ending",
+"Final",
+"Final",
+"Amaiera"
+],
+"Grabar la batería en una pista": [
+"Record the drums onto a track",
+"Grava la bateria en una pista",
+"Gravar a batería nunha pista",
+"Bateria pista batean grabatu"
+],
+"Grabar en la pista": [
+"Record onto track",
+"Grava a la pista",
+"Gravar na pista",
+"Pistan grabatu"
+],
+"Kit: Virtuosity Drums (CC0, Versilian Studios), mezcla de micros cercanos, overheads y sala. Ritmos: interpretaciones reales de baterías del Groove MIDI Dataset (CC BY 4.0, Google LLC).": [
+"Kit: Virtuosity Drums (CC0, Versilian Studios), a mix of close, overhead and room mics. Grooves: real drummer performances from the Groove MIDI Dataset (CC BY 4.0, Google LLC).",
+"Kit: Virtuosity Drums (CC0, Versilian Studios), mescla de micròfons propers, overheads i sala. Ritmes: interpretacions reals de bateries del Groove MIDI Dataset (CC BY 4.0, Google LLC).",
+"Kit: Virtuosity Drums (CC0, Versilian Studios), mestura de micros próximos, overheads e sala. Ritmos: interpretacións reais de baterías do Groove MIDI Dataset (CC BY 4.0, Google LLC).",
+"Kit-a: Virtuosity Drums (CC0, Versilian Studios), gertuko mikroen, overhead-en eta gelaren nahasketa. Erritmoak: Groove MIDI Dataset-eko bateria-jotzaileen benetako jotzeak (CC BY 4.0, Google LLC)."
+],
+"Batería:": [
+"Drums:",
+"Bateria:",
+"Batería:",
+"Bateria:"
+],
+"el botón «Batería» abre la caja de ritmos: kit acústico real y ritmos tocados por baterías profesionales, en 8 estilos, con parte A (estrofa) o B (estribillo), redobles, final e intro en la cuenta. Sigue el tempo y el bucle. «Grabar en la pista» la pasa a una pista para mezclarla y exportarla.": [
+"the “Drums” button opens the drum machine: a real acoustic kit and grooves played by professional drummers, in 8 styles, with part A (verse) or B (chorus), fills, an ending and an intro on the count-in. It follows the tempo and the loop. “Record onto track” puts it on a track so you can mix and export it.",
+"el botó «Bateria» obre la caixa de ritmes: kit acústic real i ritmes tocats per bateries professionals, en 8 estils, amb part A (estrofa) o B (tornada), redobles, final i intro al compte. Segueix el tempo i el bucle. «Grava a la pista» la passa a una pista per mesclar-la i exportar-la.",
+"o botón «Batería» abre a caixa de ritmos: kit acústico real e ritmos tocados por baterías profesionais, en 8 estilos, con parte A (estrofa) ou B (estribillo), redobres, final e intro na conta. Segue o tempo e o bucle. «Gravar na pista» pásaa a unha pista para mesturala e exportala.",
+"«Bateria» botoiak erritmo-kaxa irekitzen du: benetako kit akustikoa eta bateria-jotzaile profesionalek jotako erritmoak, 8 estilotan, A zatia (bertsoa) edo B (leloa), betegarriak, amaiera eta sarrera kontaketan. Tenpoari eta bucle-ari jarraitzen die. «Pistan grabatu»-k pista batera pasatzen du, nahasteko eta esportatzeko."
+],
+"No se pudo cargar la batería": [
+"Could not load the drums",
+"No s'ha pogut carregar la bateria",
+"Non se puido cargar a batería",
+"Ezin izan da bateria kargatu"
+],
+"Rock": [
+"Rock",
+"Rock",
+"Rock",
+"Rock"
+],
+"Punk": [
+"Punk",
+"Punk",
+"Punk",
+"Punk"
+],
+"Pop": [
+"Pop",
+"Pop",
+"Pop",
+"Pop"
+],
+"Folk": [
+"Folk",
+"Folk",
+"Folk",
+"Folk"
+],
+"Balada": [
+"Ballad",
+"Balada",
+"Balada",
+"Balada"
+],
+"Shuffle": [
+"Shuffle",
+"Shuffle",
+"Shuffle",
+"Shuffle"
+],
+"Vals": [
+"Waltz",
+"Vals",
+"Valsa",
+"Valsa"
+],
+"A · estrofa": [
+"A · verse",
+"A · estrofa",
+"A · estrofa",
+"A · bertsoa"
+],
+"B · estribillo": [
+"B · chorus",
+"B · tornada",
+"B · estribillo",
+"B · leloa"
+],
+"Sin redobles": [
+"No fills",
+"Sense redobles",
+"Sen redobres",
+"Betegarririk gabe"
+],
+"Cada {0} compases": [
+"Every {0} bars",
+"Cada {0} compassos",
+"Cada {0} compases",
+"{0} konpasetik behin"
+],
+"INTENS.": [
+"INTENS.",
+"INTENS.",
+"INTENS.",
+"INDARRA"
+],
+"HUMANO": [
+"HUMAN",
+"HUMÀ",
+"HUMANO",
+"GIZATIAR"
+],
+"La batería termina en el próximo compás": [
+"The drums end on the next bar",
+"La bateria acaba al proper compàs",
+"A batería remata no próximo compás",
+"Bateria hurrengo konpasean amaituko da"
+],
+"No se pudo grabar la batería.": [
+"Could not record the drums.",
+"No s'ha pogut gravar la bateria.",
+"Non se puido gravar a batería.",
+"Ezin izan da bateria grabatu."
+],
+"Grabando la batería…": [
+"Recording the drums…",
+"Gravant la bateria…",
+"Gravando a batería…",
+"Bateria grabatzen…"
+],
+"Batería grabada en la pista {0} ({1} compases). La caja de ritmos queda apagada para no oírla doble.": [
+"Drums recorded onto track {0} ({1} bars). The drum machine is switched off so you don't hear it twice.",
+"Bateria gravada a la pista {0} ({1} compassos). La caixa de ritmes queda apagada per no sentir-la doble.",
+"Batería gravada na pista {0} ({1} compases). A caixa de ritmos queda apagada para non oíla dobre.",
+"Bateria {0}. pistan grabatuta ({1} konpas). Erritmo-kaxa itzalita geratzen da, bikoitza ez entzuteko."
+],
+"Batería en la pista {0}": [
+"Drums on track {0}",
+"Bateria a la pista {0}",
+"Batería na pista {0}",
+"Bateria {0}. pistan"
+],
+"Cargando el kit (3 MB, solo la primera vez)…": [
+"Loading the kit (3 MB, first time only)…",
+"Carregant el kit (3 MB, només la primera vegada)…",
+"Cargando o kit (3 MB, só a primeira vez)…",
+"Kit-a kargatzen (3 MB, lehen aldian bakarrik)…"
 ]
 };
