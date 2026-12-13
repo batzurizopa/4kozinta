@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.23 (13 dic 2026).": [
-"1.23 (13 Dec 2026).",
-"1.23 (13 des 2026).",
-"1.23 (13 dec 2026).",
-"1.23 (2026ko abe. 13)."
+"1.24 (13 dic 2026).": [
+"1.24 (13 Dec 2026).",
+"1.24 (13 des 2026).",
+"1.24 (13 dec 2026).",
+"1.24 (2026ko abe. 13)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2417,5 +2417,191 @@ self.L10N={
 "menor",
 "menor",
 "minorra"
+],
+"D": [
+"D",
+"D",
+"D",
+"D"
+],
+"Q": [
+"Q",
+"Q",
+"Q",
+"Q"
+],
+"R": [
+"R",
+"R",
+"R",
+"R"
+],
+"W": [
+"W",
+"W",
+"W",
+"W"
+],
+"F": [
+"F",
+"F",
+"F",
+"F"
+],
+"E": [
+"E",
+"E",
+"E",
+"E"
+],
+"S": [
+"S",
+"S",
+"S",
+"S"
+],
+"ON": [
+"ON",
+"ON",
+"ON",
+"ON"
+],
+"SONG": [
+"SONG",
+"SONG",
+"SONG",
+"SONG"
+],
+"Crash": [
+"Crash",
+"Crash",
+"Crash",
+"Crash"
+],
+"Ride": [
+"Ride",
+"Ride",
+"Ride",
+"Ride"
+],
+"FILL": [
+"FILL",
+"FILL",
+"FILL",
+"FILL"
+],
+"FIN": [
+"END",
+"FI",
+"FIN",
+"AMAI"
+],
+"Tom alto": [
+"High tom",
+"Tom agut",
+"Tom alto",
+"Tom altua"
+],
+"Tom bajo": [
+"Low tom",
+"Tom greu",
+"Tom baixo",
+"Tom baxua"
+],
+"Charles": [
+"Hi-hat",
+"Charles",
+"Charles",
+"Txarles"
+],
+"Charles abierto": [
+"Open hi-hat",
+"Charles obert",
+"Charles aberto",
+"Txarles irekia"
+],
+"Caja": [
+"Snare",
+"Caixa",
+"Caixa",
+"Kaxa"
+],
+"Bombo": [
+"Kick",
+"Bombo",
+"Bombo",
+"Bonboa"
+],
+"Ajustes de batería": [
+"Drum settings",
+"Ajustos de bateria",
+"Axustes da batería",
+"Bateriaren ezarpenak"
+],
+"Tocar la batería:": [
+"Playing the drums:",
+"Tocar la bateria:",
+"Tocar a batería:",
+"Bateria jo:"
+],
+"Afinar más grave": [
+"Tune lower",
+"Afina més greu",
+"Afinar máis grave",
+"Baxuago afinatu"
+],
+"Afinar más agudo": [
+"Tune higher",
+"Afina més agut",
+"Afinar máis agudo",
+"Altuago afinatu"
+],
+"Canción y ajustes": [
+"Song and settings",
+"Cançó i ajustos",
+"Canción e axustes",
+"Kanta eta ezarpenak"
+],
+"Palanca: arriba redoble, abajo final, izquierda parte A, derecha parte B; centro enciende o apaga el ritmo": [
+"Stick: up fill, down ending, left part A, right part B; centre turns the beat on or off",
+"Palanca: amunt redoble, avall final, esquerra part A, dreta part B; el centre encén o apaga el ritme",
+"Panca: arriba redobre, abaixo final, esquerda parte A, dereita parte B; o centro acende ou apaga o ritmo",
+"Palanka: gora betegarria, behera amaiera, ezkerrera A zatia, eskuinera B; erdikoak erritmoa piztu edo itzaltzen du"
+],
+"Afinación": [
+"Tuning",
+"Afinació",
+"Afinación",
+"Afinazioa"
+],
+"El redoble entra al tocar": [
+"The fill comes in while playing",
+"El redoble entra en reproduir",
+"O redobre entra ao reproducir",
+"Betegarria erreproduzitzean sartzen da"
+],
+"Redoble en el próximo compás": [
+"Fill on the next bar",
+"Redoble al proper compàs",
+"Redobre no próximo compás",
+"Betegarria hurrengo konpasean"
+],
+"Ritmo ON": [
+"Beat ON",
+"Ritme ON",
+"Ritmo ON",
+"Erritmoa ON"
+],
+"Ritmo OFF": [
+"Beat OFF",
+"Ritme OFF",
+"Ritmo OFF",
+"Erritmoa OFF"
+],
+"«Batería» abre la batería a pantalla completa. Los ocho pads tocan crash, ride, toms, bombo, caja y charles: más arriba en el pad suena más fuerte. La palanca maneja el ritmo: el centro lo enciende o apaga, arriba mete un redoble, abajo el final, izquierda la parte A y derecha la B. ▲ y ▼ afinan el kit más agudo o más grave. ● graba en una pista lo que tocas con los pads, ▶ reproduce y ≡ abre la canción y los ajustes. Con teclado: Q W E R / A S D F, las flechas y Intro.": [
+"“Drums” opens the full-screen drum kit. The eight pads play crash, ride, toms, kick, snare and hi-hat: hitting higher up on a pad plays louder. The stick runs the beat: the centre turns it on or off, up adds a fill, down the ending, left part A and right part B. ▲ and ▼ tune the kit higher or lower. ● records what you play on the pads onto a track, ▶ plays and ≡ opens the song and settings. On a keyboard: Q W E R / A S D F, the arrows and Enter.",
+"«Bateria» obre la bateria a pantalla completa. Els vuit pads toquen crash, ride, toms, bombo, caixa i charles: com més amunt toques el pad, més fort sona. La palanca porta el ritme: el centre l'encén o l'apaga, amunt fa un redoble, avall el final, esquerra la part A i dreta la B. ▲ i ▼ afinen el kit més agut o més greu. ● grava a una pista el que toques amb els pads, ▶ reprodueix i ≡ obre la cançó i els ajustos. Amb teclat: Q W E R / A S D F, les fletxes i Retorn.",
+"«Batería» abre a batería a pantalla completa. Os oito pads tocan crash, ride, toms, bombo, caixa e charles: canto máis arriba no pad, máis forte soa. A panca leva o ritmo: o centro acéndeo ou apágao, arriba mete un redobre, abaixo o final, esquerda a parte A e dereita a B. ▲ e ▼ afinan o kit máis agudo ou máis grave. ● grava nunha pista o que tocas cos pads, ▶ reproduce e ≡ abre a canción e os axustes. Con teclado: Q W E R / A S D F, as frechas e Intro.",
+"«Bateria»-k bateria pantaila osoan irekitzen du. Zortzi padek crash, ride, tomak, bonboa, kaxa eta txarlesa jotzen dituzte: padaren goialdean jo, gogorrago. Palankak erritmoa darama: erdikoak piztu edo itzali, gora betegarria, behera amaiera, ezkerrera A zatia eta eskuinera B. ▲ eta ▼ kit-a altuago edo baxuago afinatzen dute. ●-k padekin jotzen duzuna pista batean grabatzen du, ▶-k erreproduzitzen du eta ≡-k kanta eta ezarpenak irekitzen ditu. Teklatuarekin: Q W E R / A S D F, geziak eta Sartu."
 ]
 };
