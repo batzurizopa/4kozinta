@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.27 (14 dic 2026).": [
-"1.27 (14 Dec 2026).",
-"1.27 (14 des 2026).",
-"1.27 (14 dec 2026).",
-"1.27 (2026ko abe. 14)."
+"1.28 (14 dic 2026).": [
+"1.28 (14 Dec 2026).",
+"1.28 (14 des 2026).",
+"1.28 (14 dec 2026).",
+"1.28 (2026ko abe. 14)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2867,5 +2867,53 @@ self.L10N={
 "OFF",
 "OFF",
 "OFF"
+],
+"▷ Probar": [
+"▷ Try",
+"▷ Prova",
+"▷ Probar",
+"▷ Probatu"
+],
+"■ Parar prueba": [
+"■ Stop trying",
+"■ Atura la prova",
+"■ Parar proba",
+"■ Proba gelditu"
+],
+"PRUEBA": [
+"TRY",
+"PROVA",
+"PROBA",
+"PROBA"
+],
+"Para la reproducción para probar": [
+"Stop playback to try",
+"Atura la reproducció per provar",
+"Para a reprodución para probar",
+"Gelditu erreprodukzioa probatzeko"
+],
+"Probar sin grabar:": [
+"Try without recording:",
+"Provar sense gravar:",
+"Probar sen gravar:",
+"Grabatu gabe probatu:"
+],
+"en Batería y Acordes, «▷ Probar» hace sonar la batería y la progresión en bucle sin mover la cinta ni tocar las pistas, para elegir patrón, sonido y tempo con calma. Al pulsar un patrón con la cinta parada, también empieza la prueba. ▶ PLAY reproduce la canción de verdad y ● graba.": [
+"in Drums and Chords, “▷ Try” plays the drums and the progression in a loop without moving the tape or touching the tracks, so you can pick pattern, sound and tempo calmly. Tapping a pattern with the tape stopped also starts trying. ▶ PLAY plays the real song and ● records.",
+"a Bateria i Acords, «▷ Prova» fa sonar la bateria i la progressió en bucle sense moure la cinta ni tocar les pistes, per triar patró, so i tempo amb calma. En prémer un patró amb la cinta aturada, també comença la prova. ▶ PLAY reprodueix la cançó de veritat i ● grava.",
+"en Batería e Acordes, «▷ Probar» fai soar a batería e a progresión en bucle sen mover a cinta nin tocar as pistas, para escoller patrón, son e tempo con calma. Ao premer un patrón coa cinta parada, tamén empeza a proba. ▶ PLAY reproduce a canción de verdade e ● grava.",
+"Bateria-n eta Akordeak-en, «▷ Probatu»-k bateria eta progresioa begizta batean jotzen ditu zinta mugitu gabe eta pistak ukitu gabe, patroia, soinua eta tenpoa lasai aukeratzeko. Zinta geldirik dagoela patroi bat sakatzean ere proba hasten da. ▶ PLAY-k benetako kanta erreproduzitzen du eta ●-k grabatu."
+],
+"■ Parar": [
+"■ Stop",
+"■ Atura",
+"■ Parar",
+"■ Gelditu"
+],
+"Prog.": [
+"Prog.",
+"Prog.",
+"Prog.",
+"Prog."
 ]
 };
