@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.26.1 (13 dic 2026).": [
-"1.26.1 (13 Dec 2026).",
-"1.26.1 (13 des 2026).",
-"1.26.1 (13 dec 2026).",
-"1.26.1 (2026ko abe. 13)."
+"1.27 (14 dic 2026).": [
+"1.27 (14 Dec 2026).",
+"1.27 (14 des 2026).",
+"1.27 (14 dec 2026).",
+"1.27 (2026ko abe. 14)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
