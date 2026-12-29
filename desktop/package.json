@@ -1,7 +1,7 @@
 {
   "name": "4kozinta-desktop",
   "productName": "4koZinta",
-  "version": "1.29.0",
+  "version": "1.29.1",
   "description": "4koZinta: 4, 6 edo 8 pistako grabagailua ordenagailurako",
   "main": "main.js",
   "author": "batzurizopa",
@@ -37,11 +37,18 @@
       "artifactName": "4koZinta-${version}-instalatzailea.exe",
       "shortcutName": "4koZinta"
     },
-    "afterPack": "afterpack.js"
+    "afterPack": "afterpack.js",
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false
+    },
+    "publish": null
   },
   "devDependencies": {
-    "electron": "^33.2.0",
-    "electron-builder": "^25.1.8",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
     "resedit": "^2.0.3"
   },
   "repository": {
