@@ -1,0 +1,51 @@
+{
+  "name": "4kozinta-desktop",
+  "productName": "4koZinta",
+  "version": "1.29.0",
+  "description": "4koZinta: 4, 6 edo 8 pistako grabagailua ordenagailurako",
+  "main": "main.js",
+  "author": "batzurizopa",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "scripts": {
+    "web": "node copy-web.js",
+    "start": "node copy-web.js && electron .",
+    "dist:win": "node copy-web.js && electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "io.github.batzurizopa.4kozinta",
+    "productName": "4koZinta",
+    "files": [
+      "main.js",
+      "preload.js",
+      "web/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "artifactName": "4koZinta-${version}-${arch}-${target}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "4koZinta-${version}-portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "4koZinta-${version}-instalatzailea.exe",
+      "shortcutName": "4koZinta"
+    },
+    "afterPack": "afterpack.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "resedit": "^2.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/batzurizopa/4kozinta"
+  }
+}

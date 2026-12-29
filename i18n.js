@@ -678,11 +678,11 @@ self.L10N={
 "Versión:",
 "Bertsioa:"
 ],
-"1.28 (14 dic 2026).": [
-"1.28 (14 Dec 2026).",
-"1.28 (14 des 2026).",
-"1.28 (14 dec 2026).",
-"1.28 (2026ko abe. 14)."
+"1.29 (29 dic 2026).": [
+"1.29 (29 Dec 2026).",
+"1.29 (29 des 2026).",
+"1.29 (29 dec 2026).",
+"1.29 (2026ko abe. 29)."
 ],
 "Desde el iPod u otra grabadora:": [
 "From an iPod or another recorder:",
@@ -2915,5 +2915,59 @@ self.L10N={
 "Prog.",
 "Prog.",
 "Prog."
+],
+"Nueva idea": [
+"New idea",
+"Idea nova",
+"Nova idea",
+"Ideia berria"
+],
+"¿Cuántas pistas quieres? Puedes ampliarlas después en Ajustes.": [
+"How many tracks do you want? You can add more later in Settings.",
+"Quantes pistes vols? Les pots ampliar després a Ajustos.",
+"Cantas pistas queres? Podes ampliar despois en Axustes.",
+"Zenbat pista nahi dituzu? Gero Ezarpenak-en gehitu ditzakezu."
+],
+"pistas": [
+"tracks",
+"pistes",
+"pistas",
+"pista"
+],
+"cinta clásica": [
+"classic tape",
+"cinta clàssica",
+"cinta clásica",
+"zinta klasikoa"
+],
+"con batería y acordes": [
+"with drums and chords",
+"amb bateria i acords",
+"con batería e acordes",
+"bateria eta akordeekin"
+],
+"maqueta completa": [
+"full demo",
+"maqueta completa",
+"maqueta completa",
+"maketa osoa"
+],
+"Pistas de esta idea": [
+"Tracks in this idea",
+"Pistes d'aquesta idea",
+"Pistas desta idea",
+"Ideia honetako pistak"
+],
+"Ahora: {0} pistas. Solo se pueden quitar pistas vacías.": [
+"Now: {0} tracks. Only empty tracks can be removed.",
+"Ara: {0} pistes. Només es poden treure pistes buides.",
+"Agora: {0} pistas. Só se poden quitar pistas baleiras.",
+"Orain: {0} pista. Pista hutsak bakarrik ken daitezke."
+],
+"Primero vacía las pistas que sobran": [
+"First empty the tracks you want to remove",
+"Primer buida les pistes que sobren",
+"Primeiro baleira as pistas que sobran",
+"Lehenik hustu soberan dauden pistak"
 ]
 };

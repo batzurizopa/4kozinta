@@ -56,3 +56,7 @@ Si quieres usarla comercialmente, contacta con el autor a través de GitHub.
 - Fuentes [Archivo](https://github.com/Omnibus-Type/Archivo) y [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono): SIL Open Font License 1.1. Licencias en `LICENSE-Archivo-OFL-1.1.txt` y `LICENSE-JetBrainsMono-OFL-1.1.txt`.
 
 Estos componentes conservan sus propias licencias; la restricción no comercial se aplica solo al código de 4koZinta.
+
+## Ordenagailurako bertsioa (Windows)
+
+`desktop/` karpetan dago: weba bera Electron barruan, internetik gabe, eta ideia bakoitzak **4, 6 edo 8 pista** izan ditzake. Ikus [desktop/README.md](desktop/README.md).
