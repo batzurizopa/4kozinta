@@ -60,3 +60,18 @@ Estos componentes conservan sus propias licencias; la restricción no comercial 
 ## Ordenagailurako bertsioa (Windows)
 
 `desktop/` karpetan dago: weba bera Electron barruan, internetik gabe, eta ideia bakoitzak **4, 6 edo 8 pista** izan ditzake. Ikus [desktop/README.md](desktop/README.md).
+
+Pantaila bakarrean lan egiteko pentsatuta dago: zinta eta nahasmahaia ezkerrean, eta Bateria eta Akordeak eskuineko panelean (bil daiteke).
+
+| Tekla | Zer egiten du |
+|---|---|
+| Zuriunea | ▶ / ■ |
+| R | Ikusten den instrumentua grabatu (Shift+R: mikrofonoa) |
+| Home | Hasierara |
+| L | Begizta |
+| F1–F8 | Pista armatu |
+| º | Bateria ↔ Akordeak |
+| **Bateria:** A S D F G H J K | Bonboa, kaxa, txarlesa, txarles irekia, tom altua, tom baxua, crash, ride (Shift: indartsuago) |
+| **Bateria:** 1–8 | Patroiak |
+| **Akordeak:** 1–7 | Akordeak (geziak: aldaera) |
+| **Akordeak:** Z–M eta S D G H J | Piano-notak (RePág/AvPág: zortziduna; behean baxu soinua) |

@@ -2969,5 +2969,149 @@ self.L10N={
 "Primer buida les pistes que sobren",
 "Primeiro baleira as pistas que sobran",
 "Lehenik hustu soberan dauden pistak"
+],
+"Instrumentos": [
+"Instruments",
+"Instruments",
+"Instrumentos",
+"Instrumentuak"
+],
+"Recoger o abrir el panel": [
+"Collapse or open the panel",
+"Plegar o obrir el plafó",
+"Recoller ou abrir o panel",
+"Panela bildu edo ireki"
+],
+"patrones": [
+"patterns",
+"patrons",
+"patróns",
+"patroiak"
+],
+"más fuerte": [
+"louder",
+"més fort",
+"máis forte",
+"indartsuago"
+],
+"grabar": [
+"record",
+"gravar",
+"gravar",
+"grabatu"
+],
+"Espacio": [
+"Space",
+"Espai",
+"Espazo",
+"Zuriunea"
+],
+"octava": [
+"octave",
+"octava",
+"oitava",
+"zortziduna"
+],
+"acordes": [
+"chords",
+"acords",
+"acordes",
+"akordeak"
+],
+"variación": [
+"variation",
+"variació",
+"variación",
+"aldaera"
+],
+"notas": [
+"notes",
+"notes",
+"notas",
+"notak"
+],
+"nota": [
+"note",
+"nota",
+"nota",
+"nota"
+],
+"bajo": [
+"bass",
+"baix",
+"baixo",
+"baxua"
+],
+"Do": [
+"C",
+"Do",
+"Do",
+"Do"
+],
+"Do#": [
+"C#",
+"Do#",
+"Do#",
+"Do#"
+],
+"Re": [
+"D",
+"Re",
+"Re",
+"Re"
+],
+"Re#": [
+"D#",
+"Re#",
+"Re#",
+"Re#"
+],
+"Mi": [
+"E",
+"Mi",
+"Mi",
+"Mi"
+],
+"Fa": [
+"F",
+"Fa",
+"Fa",
+"Fa"
+],
+"Fa#": [
+"F#",
+"Fa#",
+"Fa#",
+"Fa#"
+],
+"Sol": [
+"G",
+"Sol",
+"Sol",
+"Sol"
+],
+"Sol#": [
+"G#",
+"Sol#",
+"Sol#",
+"Sol#"
+],
+"La": [
+"A",
+"La",
+"La",
+"La"
+],
+"La#": [
+"A#",
+"La#",
+"La#",
+"La#"
+],
+"Si": [
+"B",
+"Si",
+"Si",
+"Si"
 ]
 };

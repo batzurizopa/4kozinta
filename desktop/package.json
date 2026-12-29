@@ -1,7 +1,7 @@
 {
   "name": "4kozinta-desktop",
   "productName": "4koZinta",
-  "version": "1.29.1",
+  "version": "1.30.0",
   "description": "4koZinta: 4, 6 edo 8 pistako grabagailua ordenagailurako",
   "main": "main.js",
   "author": "batzurizopa",
